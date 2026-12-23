@@ -55,7 +55,7 @@ export function EncounterSection({
             <SafeArt
               src={encounter.heroArt}
               alt={encounter.name}
-              fallbackLabel={`Encounter ${encounter.index}`}
+              fallbackLabel={`${ui.encounter.encounterPrefix} ${encounter.index}`}
               className="w-full h-full object-cover object-center"
             />
             <div className="absolute inset-0 bg-gradient-to-t from-[#131115] via-[#131115]/55 to-[#0B0A0C]/25" />

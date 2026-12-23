@@ -160,9 +160,25 @@ export interface DocImageEntry {
 
 export type DocImageMap = Record<string, DocImageEntry>;
 
+export interface EpoptesChainStep {
+  caller: string;
+  sees: string;
+  calls: string;
+  note: string;
+}
+
+export interface KoregosTrackerStep {
+  id: string;
+  label: string;
+  title: string;
+  desc: string;
+}
+
 export interface UiStrings {
   brandShort: string;
   brandTag: string;
+  loadingTitle: string;
+  loadingBody: string;
   nav: {
     overview: string;
     agraios: string;
@@ -171,6 +187,9 @@ export interface UiStrings {
     koregos: string;
     search: string;
     searchShortcut: string;
+    ariaNav: string;
+    ariaLanguage: string;
+    ariaToggleMenu: string;
   };
   hero: {
     eyebrow: string;
@@ -186,6 +205,7 @@ export interface UiStrings {
     rosterTitle: string;
     rosterSubtitle: string;
     jumpToEncounter: string;
+    jumpArrow: string;
     roleSplitLabel: string;
     memoryLabel: string;
     recommendedBadge: string;
@@ -196,6 +216,7 @@ export interface UiStrings {
     whereLabel: string;
     whenLabel: string;
     syncedNote: string;
+    cleanBaseMechanics: string;
   };
   encounter: {
     bossTypeLabel: string;
@@ -210,42 +231,81 @@ export interface UiStrings {
     noBanes: string;
     clickToEnlarge: string;
     diagramMissing: string;
+    encounterPrefix: string;
     doLabel: string;
     dontLabel: string;
     previousPhase: string;
     nextPhase: string;
   };
   trackers: {
+    agraiosBadge: string;
     agraiosTitle: string;
     agraiosSubtitle: string;
     agraiosCycleHint: string;
     agraiosReset: string;
     agraiosParityOk: string;
     agraiosParityWait: string;
+    agraiosParityOver: string;
+    agraiosParitySoloTip: string;
     agraiosUnset: string;
+    agraiosRedLabel: string;
+    agraiosBlueLabel: string;
+    agraiosWhiteLabel: string;
+    agraiosPairTag: string;
+    agraiosSoloTag: string;
+    agraiosTooManyTag: string;
+    agraiosBossLabel: string;
+    agraiosMidLabel: string;
+    agraiosCoilPrefix: string;
+    agraiosSides: string[];
+    agraiosCalloutCode: string;
+    agraiosTriadAlt: string;
+    epoptesBadge: string;
     epoptesTitle: string;
     epoptesSubtitle: string;
+    epoptesGridHeader: string;
     epoptesGridStandard: string;
     epoptesGridTilted: string;
+    epoptesGridStandardNote: string;
+    epoptesGridTiltedNote: string;
+    epoptesFlipHeader: string;
     epoptesFlipFront: string;
     epoptesFlipBack: string;
+    epoptesFlipFrontTitle: string;
+    epoptesFlipBackTitle: string;
     epoptesFlipFrontDesc: string;
     epoptesFlipBackDesc: string;
     epoptesChainTitle: string;
     epoptesChainPrev: string;
     epoptesChainNext: string;
+    epoptesChainLooksAt: string;
+    epoptesChainSteps: EpoptesChainStep[];
+    iatrosBadge: string;
     iatrosTitle: string;
     iatrosSubtitle: string;
     iatrosOrderLabel: string;
     iatrosDunkTitle: string;
+    iatrosDunkNote: string;
     iatrosTowerTitle: string;
+    iatrosTierBottom: string;
+    iatrosTierMiddle: string;
+    iatrosTierTop: string;
+    iatrosLegendBottom: string;
+    iatrosLegendMiddle: string;
+    iatrosLegendTop: string;
     iatrosBeatTitle: string;
     iatrosBeatPlay: string;
     iatrosBeatPause: string;
+    iatrosBeatHit: string;
+    iatrosBeatNote: string;
+    iatrosTriadAlt: string;
+    koregosBadge: string;
     koregosTitle: string;
     koregosSubtitle: string;
     koregosSyncedFrom: string;
     koregosChangeOrder: string;
+    koregosEscapeAlt: string;
+    koregosSteps: KoregosTrackerStep[];
   };
   search: {
     placeholder: string;
@@ -253,6 +313,8 @@ export interface UiStrings {
     hint: string;
     close: string;
     resultCount: string;
+    memoryBadge: string;
+    baneBadge: string;
   };
   lightbox: {
     close: string;

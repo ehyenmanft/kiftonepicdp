@@ -76,7 +76,7 @@
           "whenItTriggers": "Agraios : à chaque fois que vous sautez dans une bobine OU à travers l'anneau du sablier avec des Chronons. Iatros : pendant la phase de dégâts (combiné à Diastole), en faisant apparaître des groupes de 3 à chaque réinitialisation de Diastole.",
           "tips": [
             "Évitez de faire Epoptes avant Agraios à moins que votre escouade soit prête à détruire constamment les drones de détention après chaque dépôt de Chronon.",
-            "Pendant le DPS d'Iatros, poser un Rempart d'aurore (Bulle) directement sur la plaque aide à tenir les drones de détention à l'écart."
+            "Pendant le DPS d'Iatros, poser un Rempart de l'aube (Bulle) directement sur la plaque aide à tenir les drones de détention à l'écart."
           ]
         },
         {
@@ -158,7 +158,7 @@
     {
       "id": "agraios",
       "index": "01",
-      "name": "Agraios, Inherent",
+      "name": "Agraios, l'Inhérent",
       "subtitle": "Chronons colorés, 5 bobines & Alignement Taycon",
       "bossType": "Hobgobelin",
       "recommendedSlot": "1re rencontre",
@@ -173,7 +173,7 @@
       ],
       "loadouts": [
         { "role": "DPS / Burst", "items": "Le burst à courte portée est idéal — infligez assez de dégâts pour éviter la phase à longue portée. Exemples : Wolfsbane, Barrage de lames, configurations Filobscur, fusils à pompe, lance-roquettes, etc." },
-        { "role": "Soutien", "items": "Un debuff et un Radiance du puits sont toujours une excellente idée." },
+        { "role": "Soutien", "items": "Un debuff et un Puits de radiance sont toujours une excellente idée." },
         { "role": "Survie", "items": "Résistance sniper + Résistance solaire (ou Résistance abyssale pour les Wyvernes) facilitent la survie." }
       ],
       "phases": [
@@ -185,7 +185,7 @@
             {
               "type": "image",
               "imgIndex": 6,
-              "caption": "Illustration du boss Agraios, Inherent par Federal."
+              "caption": "Illustration du boss Agraios, l'Inhérent par Federal."
             },
             {
               "type": "callout",
@@ -537,7 +537,7 @@
             },
             {
               "type": "paragraph",
-              "text": "Cette nouvelle grenade est à usage unique et vous entoure d'une bulle de détention (comme dans Hôte du Vesper — vous ne la lancez PAS). Ne la gaspillez pas ; en cas d'erreur, il faudra recharger les 5 bobines avec leurs couleurs respectives, se réaligner et les retraverser (en gardant à l'esprit la limite de 15 Minotaures / Chronons)."
+              "text": "Cette nouvelle grenade est à usage unique et vous entoure d'une bulle de détention (comme dans Hôte de Vesper — vous ne la lancez PAS). Ne la gaspillez pas ; en cas d'erreur, il faudra recharger les 5 bobines avec leurs couleurs respectives, se réaligner et les retraverser (en gardant à l'esprit la limite de 15 Minotaures / Chronons)."
             },
             {
               "type": "paragraph",
@@ -590,7 +590,7 @@
             },
             {
               "type": "paragraph",
-              "text": "Repérez votre clone du boss. Les 3 clones (peu importe lequel a été détruit pour lancer les dégâts) apparaissent sous la même plateforme qu'ils occupaient pendant la rencontre. Tuez le boss correspondant à votre buff — vous ne pouvez pas blesser les autres. Échouer provoque un wipe. Ils apparaissent brièvement avec toute leur vie, puis descendent à une barre réduite (~1 Impact foudroyant). Une fois les 3 vaincus, le boss principal redevient vulnérable sur la plaque centrale : achevez-le vite pour terminer la rencontre."
+              "text": "Repérez votre clone du boss. Les 3 clones (peu importe lequel a été détruit pour lancer les dégâts) apparaissent sous la même plateforme qu'ils occupaient pendant la rencontre. Tuez le boss correspondant à votre buff — vous ne pouvez pas blesser les autres. Échouer provoque un wipe. Ils apparaissent brièvement avec toute leur vie, puis descendent à une barre réduite (~1 Fulguration). Une fois les 3 vaincus, le boss principal redevient vulnérable sur la plaque centrale : achevez-le vite pour terminer la rencontre."
             },
             {
               "type": "image",
@@ -604,7 +604,7 @@
     {
       "id": "epoptes",
       "index": "02",
-      "name": "Epoptes, Lord of Quanta",
+      "name": "Epoptes, Seigneur des Quanta",
       "subtitle": "Calls d'yeux filtrés, mécanique du Triangle & 2:45 de DPS",
       "bossType": "Hydre",
       "recommendedSlot": "2e rencontre",
@@ -621,7 +621,7 @@
       ],
       "loadouts": [
         { "role": "Mécaniques (Tir des yeux)", "items": "Fusils à rayon / fusils automatiques recommandés. Toute arme à dégâts de zone risque de détruire des yeux supplémentaires et de provoquer un reset." },
-        { "role": "Dégâts (jusqu'à 2m 45s)", "items": "Les dégâts soutenus sur la durée excellent ici. Gardez en tête qu'il y a 4 boucliers avec de petits espaces pour tirer pendant le DPS. Un Radiance du puits est vivement recommandé." },
+        { "role": "Dégâts (jusqu'à 2m 45s)", "items": "Les dégâts soutenus sur la durée excellent ici. Gardez en tête qu'il y a 4 boucliers avec de petits espaces pour tirer pendant le DPS. Un Puits de radiance est vivement recommandé." },
         { "role": "Survie", "items": "Double Résistance abyssale + Amortisseur de chocs aide contre la majorité des dégâts. La Résistance solaire aide contre les Harpies et Gobelins." }
       ],
       "phases": [
@@ -633,7 +633,7 @@
             {
               "type": "image",
               "imgIndex": 35,
-              "caption": "Illustration du boss Epoptes, Lord of Quanta par Federal."
+              "caption": "Illustration du boss Epoptes, Seigneur des Quanta par Federal."
             },
             {
               "type": "callout",
@@ -947,7 +947,7 @@
     {
       "id": "iatros",
       "index": "03",
-      "name": "Iatros, Inward Turned",
+      "name": "Iatros, Tourné vers l'intérieur",
       "subtitle": "Rythme Diastole, Oculus temporel & Ascension des tours",
       "bossType": "Wyverne",
       "recommendedSlot": "3e rencontre",
@@ -964,7 +964,7 @@
       "loadouts": [
         { "role": "Mécaniques (Tir des tours)", "items": "Fusil à rayon ou fusil automatique. ÉVITEZ les armes à projectiles (impulsion à roquettes, pistolet à roquettes) — le délai de trajet peut vous faire rater le temps même si le tir semble bon." },
         { "role": "Dégâts (Courte portée recommandée)", "items": "Wolfsbane, Légende d'Acrius, Stryker's Sure-Hand ou rotations au fusil à pompe. La longue portée (Vérité ou explosifs) est aussi viable. Un lance-grenades lourd à armature ondulée (ou Messager de la mort) peut étourdir en boucle le boss pendant le DPS." },
-        { "role": "Supers & Mods de résistance", "items": "Rempart d'aurore (Bulle) à courte portée (bloque les mécaniques de souvenir), ou Radiance du puits à longue portée. Barrage de lames et supers de burst fonctionnent très bien. Double Résistance abyssale + Amortisseur de chocs ; la Résistance cryo-électrique aide le grimpeur." }
+        { "role": "Supers & Mods de résistance", "items": "Rempart de l'aube (Bulle) à courte portée (bloque les mécaniques de souvenir), ou Puits de radiance à longue portée. Barrage de lames et supers de burst fonctionnent très bien. Double Résistance abyssale + Amortisseur de chocs ; la Résistance cryo-électrique aide le grimpeur." }
       ],
       "phases": [
         {
@@ -975,7 +975,7 @@
             {
               "type": "image",
               "imgIndex": 50,
-              "caption": "Illustration du boss Iatros, Inward Turned par Federal."
+              "caption": "Illustration du boss Iatros, Tourné vers l'intérieur par Federal."
             },
             {
               "type": "callout",
@@ -1242,7 +1242,7 @@
             },
             {
               "type": "paragraph",
-              "text": "L'orbe de souvenir apparaît au-dessus et derrière le boss. Dans l'ordre recommandé, des Drones de détention apparaissent par groupes de 3 à chaque réinitialisation de Diastole. Poser un Rempart d'aurore (Bulle) directement sur la plaque aide à les tenir à distance."
+              "text": "L'orbe de souvenir apparaît au-dessus et derrière le boss. Dans l'ordre recommandé, des Drones de détention apparaissent par groupes de 3 à chaque réinitialisation de Diastole. Poser un Rempart de l'aube (Bulle) directement sur la plaque aide à les tenir à distance."
             },
             {
               "type": "image",
@@ -1270,7 +1270,7 @@
     {
       "id": "koregos",
       "index": "04",
-      "name": "Koregos, Fractured In Time",
+      "name": "Koregos, Fracturé dans le Temps",
       "subtitle": "Bannissement, Locus temporel, 3 Expériences ratées & Ascension finale",
       "bossType": "Boss monumental",
       "recommendedSlot": "4e rencontre (Boss final)",
@@ -1285,8 +1285,8 @@
         { "name": "Time's Burden (Wyverne)", "effect": "Hypernova" }
       ],
       "loadouts": [
-        { "role": "Dégâts (toute la sphère est critique)", "items": "Ce que vous voulez — toute la sphère centrale compte comme un critique. Au moment d'écrire ce guide, la rotation « Good Shout + Heirloom » est très forte. Radiance du puits et/ou Rempart d'aurore sont utiles." },
-        { "role": "Avertissement debuff", "items": "La Flèche (Tir de l'ombre) N'applique PAS de debuff sur Koregos (boss de décor, comme le Verrou zoétique dans Doctrine déchirée). Fafnir, Canon tracteur et Bulle fonctionnent toujours." },
+        { "role": "Dégâts (toute la sphère est critique)", "items": "Ce que vous voulez — toute la sphère centrale compte comme un critique. Au moment d'écrire ce guide, la rotation « Good Shout + Heirloom » est très forte. Puits de radiance et/ou Rempart de l'aube sont utiles." },
+        { "role": "Avertissement debuff", "items": "La Flèche (Tir de l'ombre) N'applique PAS de debuff sur Koregos (boss de décor, comme le Verrou zoétique dans Doctrine déchirée). Fafnir, Canon à tracteur et Bulle fonctionnent toujours." },
         { "role": "Modificateur Limite de phases", "items": "Avec Limite de phases active, vous disposez de 15 minutes au total — pas d'un nombre de phases fixe." }
       ],
       "phases": [
@@ -1298,7 +1298,7 @@
             {
               "type": "image",
               "imgIndex": 68,
-              "caption": "Illustration du boss Koregos, Fractured In Time par Federal."
+              "caption": "Illustration du boss Koregos, Fracturé dans le Temps par Federal."
             },
             {
               "type": "paragraph",

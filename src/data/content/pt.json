@@ -1,8 +1,8 @@
 {
   "lang": "pt",
   "meta": {
-    "title": "Guia Completo de Epic Desert Perpetual",
-    "subtitle": "Cada encontro explicado do zero — mecânicas, Chronons coloridos, Fading Memories, loadouts, callouts e recuperação de bugs.",
+    "title": "Guia Completo de O Deserto Perpétuo Épico",
+    "subtitle": "Cada encontro explicado do zero — mecânicas, Cronons coloridos, Memórias Esmaecentes, loadouts, callouts e recuperação de bugs.",
     "author": "Kifton",
     "graphicsBy": "Federal",
     "shoutouts": [
@@ -20,7 +20,7 @@
       },
       {
         "value": "3",
-        "label": "Cores de Chronon"
+        "label": "Cores de Cronon"
       },
       {
         "value": "70",
@@ -34,8 +34,8 @@
   },
   "overview": {
     "introParagraphs": [
-      "Bem-vindo ao Guia Completo de Epic Desert Perpetual. Todos os encontros são explicados do zero, com notas iniciais no topo de cada encontro trazendo um resumo rápido do que permaneceu igual e do que mudou em relação à Desert Perpetual normal.",
-      "Uma das primeiras grandes mudanças que você vai notar ao iniciar esta raid é a possibilidade de escolher a ordem dos encontros. A raid carrega modificadores específicos de encontros anteriores chamados Fading Memories."
+      "Bem-vindo ao Guia Completo de O Deserto Perpétuo Épico. Todos os encontros são explicados do zero, com notas iniciais no topo de cada encontro trazendo um resumo rápido do que permaneceu igual e do que mudou em relação à Deserto Perpétuo normal.",
+      "Uma das primeiras grandes mudanças que você vai notar ao iniciar esta raid é a possibilidade de escolher a ordem dos encontros. A raid carrega modificadores específicos de encontros anteriores chamados Memórias Esmaecentes."
     ],
     "keyNotesTitle": "Notas-Chave & FAQ",
     "keyNotes": [
@@ -46,7 +46,7 @@
       },
       {
         "title": "Delta -20 Removido em Monument of Triumph",
-        "body": "O Delta (-20) foi removido em Monument of Triumph. Por causa disso, a vida dos bosses é menor do que na Desert Perpetual normal.",
+        "body": "O Delta (-20) foi removido em Monument of Triumph. Por causa disso, a vida dos bosses é menor do que na Deserto Perpétuo normal.",
         "tag": "Mudanças"
       },
       {
@@ -61,8 +61,8 @@
       }
     ],
     "fadingMemories": {
-      "title": "Fading Memories & Ordem dos Encontros",
-      "description": "Uma das primeiras grandes mudanças que você vai notar ao iniciar esta raid é a possibilidade de escolher seus encontros. A raid carrega certos modificadores para o próximo encontro, chamados Fading Memories. O primeiro encontro que você fizer sempre começará com o ataque de laser que Koregos faz durante a fase de DPS da Desert Perpetual normal. Essas modificações aparecem durante mecânicas de lockout / wipe (por exemplo, o Triângulo em Epoptes) e também durante a fase de dano. Elas vêm de uma orbe com visual Vex / Arc flutuando perto das áreas de dano ou mecânica do boss.",
+      "title": "Memórias Esmaecentes & Ordem dos Encontros",
+      "description": "Uma das primeiras grandes mudanças que você vai notar ao iniciar esta raid é a possibilidade de escolher seus encontros. A raid carrega certos modificadores para o próximo encontro, chamados Memórias Esmaecentes. O primeiro encontro que você fizer sempre começará com o ataque de laser que Koregos faz durante a fase de DPS da Deserto Perpétuo normal. Essas modificações aparecem durante mecânicas de lockout / wipe (por exemplo, o Triângulo em Epoptes) e também durante a fase de dano. Elas vêm de uma orbe com visual Vex / Arc flutuando perto das áreas de dano ou mecânica do boss.",
       "recommendedOrder": [
         "agraios",
         "epoptes",
@@ -73,38 +73,38 @@
         {
           "source": "koregos",
           "memoryName": "Laser de Koregos",
-          "summary": "Sempre ativo durante o encontro que você escolher primeiro. Dispara o ataque de laser varredor da fase de DPS de Koregos na Desert Perpetual normal.",
+          "summary": "Sempre ativo durante o encontro que você escolher primeiro. Dispara o ataque de laser varredor da fase de DPS de Koregos na Deserto Perpétuo normal.",
           "whereItAppears": "Agraios: Acima do plate do meio, perto / dentro do anel da ampulheta. Epoptes: Perto de cada boss, dentro e fora (não ao redor do triângulo). Iatros: Acima da área do plate de dano, levemente atrás do boss.",
-          "whenItTriggers": "Epoptes: Durante a mecânica do triângulo e a fase de dano, dentro das duas salas e do lado de fora. Agraios: Durante a 2ª fase (Variable / Recharge), vindo de cima do plate do meio. Iatros: Durante a fase de dano, acima e atrás do boss (junto com Diastole).",
+          "whenItTriggers": "Epoptes: Durante a mecânica do triângulo e a fase de dano, dentro das duas salas e do lado de fora. Agraios: Durante a 2ª fase (Variable / Recharge), vindo de cima do plate do meio. Iatros: Durante a fase de dano, acima e atrás do boss (junto com Diástole).",
           "tips": [
             "Em Epoptes, a orbe do laser de Koregos nasce perto do boss em vez de ao redor do triângulo."
           ]
         },
         {
           "source": "agraios",
-          "memoryName": "Variable Elimination",
+          "memoryName": "Eliminação de Variáveis",
           "summary": "Um laser com contagem regressiva que mira nos jogadores como as torres Seraph. Quebrar a linha de visão reseta a contagem para 10.",
           "whereItAppears": "Epoptes: Acima de cada boss, ao redor da mecânica do triângulo por dentro. Iatros: Acima da área do plate de dano, levemente atrás do boss.",
-          "whenItTriggers": "Epoptes: Durante as mecânicas do triângulo dentro e fora; durante o dano apenas por dentro. Iatros: Durante a fase de dano (junto com Diastole).",
+          "whenItTriggers": "Epoptes: Durante as mecânicas do triângulo dentro e fora; durante o dano apenas por dentro. Iatros: Durante a fase de dano (junto com Diástole).",
           "tips": [
-            "Em Epoptes por dentro, ficar perto do escudo da Hydra quebra a linha de visão. Por fora, agache contra a borda elevada ao redor do fosso.",
+            "Em Epoptes por dentro, ficar perto do escudo da Hidra quebra a linha de visão. Por fora, agache contra a borda elevada ao redor do fosso.",
             "Como ela só aparece por dentro durante o dano de Epoptes, os jogadores de DPS do lado de fora ficam totalmente livres."
           ]
         },
         {
           "source": "epoptes",
-          "memoryName": "Detain Drones",
+          "memoryName": "Drones de Detenção",
           "summary": "Faz nascer 3 drones de detenção que perseguem e prendem os jogadores em bolhas de detenção. Você não consegue se soltar sozinho quando detido pelos drones estilo Epoptes, salvo indicação em contrário.",
-          "whereItAppears": "Agraios: Acima do plate do meio / ampulheta e perto das bobinas ao depositar Chronon. Iatros: Acima da área do plate de dano, levemente atrás do boss.",
-          "whenItTriggers": "Agraios: Sempre que você pular em uma bobina OU pular pelo aro da ampulheta com Chronons. Iatros: Durante a fase de dano (junto com Diastole), gerando grupos de 3 toda vez que Diastole reseta.",
+          "whereItAppears": "Agraios: Acima do plate do meio / ampulheta e perto das bobinas ao depositar Cronon. Iatros: Acima da área do plate de dano, levemente atrás do boss.",
+          "whenItTriggers": "Agraios: Sempre que você pular em uma bobina OU pular pelo aro da ampulheta com Cronons. Iatros: Durante a fase de dano (junto com Diástole), gerando grupos de 3 toda vez que Diástole reseta.",
           "tips": [
-            "Evite fazer Epoptes antes de Agraios, a menos que seu time esteja pronto para limpar drones de detenção constantemente após cada depósito de Chronon.",
-            "No dano de Iatros, colocar uma Ward of Dawn (Bubble) diretamente no plate ajuda a manter os drones de detenção do lado de fora."
+            "Evite fazer Epoptes antes de Agraios, a menos que seu time esteja pronto para limpar drones de detenção constantemente após cada depósito de Cronon.",
+            "No dano de Iatros, colocar uma Proteção da Aurora (Bolha) diretamente no plate ajuda a manter os drones de detenção do lado de fora."
           ]
         },
         {
           "source": "iatros",
-          "memoryName": "Diastole (Agora com Suspend)",
+          "memoryName": "Diástole (Agora com Suspend)",
           "summary": "Um indicador de 4 batidas aparece no topo da tela. Quem estiver no chão quando chegar em 4 é lançado para cima e suspenso por alguns segundos.",
           "whereItAppears": "Agraios: Acima do plate do meio, perto / dentro do anel da ampulheta. Epoptes: Perto de cada boss, dentro e fora.",
           "whenItTriggers": "Epoptes: Durante a mecânica do triângulo e a fase de dano, dentro das duas salas e do lado de fora. Agraios: Durante a 2ª fase (Variable / Recharge) e a fase de dano.",
@@ -118,7 +118,7 @@
       {
         "type": "image",
         "imgIndex": 1,
-        "caption": "Banner do Guia Completo de Epic Desert Perpetual por Federal."
+        "caption": "Banner do Guia Completo de O Deserto Perpétuo Épico por Federal."
       },
       {
         "type": "heading",
@@ -131,9 +131,9 @@
           "Encontro",
           "Local da Orbe de Memory",
           "Se Laser de Koregos",
-          "Se Diastole",
-          "Se Variable Elimination",
-          "Se Detain Drones"
+          "Se Diástole",
+          "Se Eliminação de Variáveis",
+          "Se Drones de Detenção"
         ],
         "rows": [
           [
@@ -142,7 +142,7 @@
             "2ª fase (Variable / Recharge), vindo de cima do plate do meio.",
             "2ª fase (Variable / Recharge) e fase de dano.",
             "N/A (mecânica nativa de Agraios)",
-            "Sempre que você pular em uma bobina ou pelo aro da ampulheta com Chronons."
+            "Sempre que você pular em uma bobina ou pelo aro da ampulheta com Cronons."
           ],
           [
             "Epoptes",
@@ -155,10 +155,10 @@
           [
             "Iatros",
             "Acima da área do plate de dano, levemente atrás do boss.",
-            "Fase de dano, acima e atrás do boss (junto com Diastole).",
+            "Fase de dano, acima e atrás do boss (junto com Diástole).",
             "N/A (mecânica nativa de Iatros)",
-            "Fase de dano (junto com Diastole).",
-            "Fase de dano (junto com Diastole)."
+            "Fase de dano (junto com Diástole).",
+            "Fase de dano (junto com Diástole)."
           ]
         ]
       },
@@ -189,39 +189,39 @@
       "id": "agraios",
       "index": "01",
       "name": "Agraios, Inherent",
-      "subtitle": "Chronons Coloridos, 5 Bobinas & Alinhamento Taycon",
+      "subtitle": "Cronons Coloridos, 5 Bobinas & Alinhamento Taquiônico",
       "bossType": "Hobgoblin",
       "recommendedSlot": "1º Encontro",
-      "memoryGranted": "Variable Elimination",
-      "roleSplit": "3 Corredores de Chronon / 3 Buffs de Plate",
+      "memoryGranted": "Eliminação de Variáveis",
+      "roleSplit": "3 Corredores de Cronon / 3 Buffs de Plate",
       "heroArt": "./art/boss-agraios.png",
-      "summary": "A base do encontro permanece a mesma: encher todas as 5 bobinas, matar as Wyverns, subir nos plates, evitar Variable Elimination enquanto alinha e iniciar o dano. A principal diferença são os Chronons coloridos — Cinnabar (Vermelho), Cobalt (Azul) e Antimony (Branco). Agora cada bobina exige uma cor específica para ligar; depositar a cor errada mata você, ou dá wipe no time durante a fase de Recharge / Variable.",
+      "summary": "A base do encontro permanece a mesma: encher todas as 5 bobinas, matar as Serpes, subir nos plates, evitar Eliminação de Variáveis enquanto alinha e iniciar o dano. A principal diferença são os Cronons coloridos — Cinábrio (Vermelho), Cobalto (Azul) e Antimônio (Branco). Agora cada bobina exige uma cor específica para ligar; depositar a cor errada mata você, ou dá wipe no time durante a fase de Recharge / Variable.",
       "banes": [
         {
-          "name": "Hydra",
+          "name": "Hidra",
           "effect": "Hypernova"
         },
         {
-          "name": "Goblins / Fanatics",
+          "name": "Goblins / Fanáticos",
           "effect": "Caltrops"
         },
         {
-          "name": "Wyverns",
+          "name": "Serpes",
           "effect": "Slow (eles correm para o meio e não usam o ataque de pulo com tanta frequência)"
         }
       ],
       "loadouts": [
         {
           "role": "DPS / Burst",
-          "items": "Burst de curta distância é ótimo — causando dano suficiente, você evita o dano de longa distância. Exemplos: Wolfsbane, Blade Barrage, builds de Strand, builds de shotgun, foguetes, etc."
+          "items": "Burst de curta distância é ótimo — causando dano suficiente, você evita o dano de longa distância. Exemplos: Wolfsbane, Barragem de Lâminas, builds de Strand, builds de shotgun, foguetes, etc."
         },
         {
           "role": "Suporte",
-          "items": "Um debuff e Well of Radiance são sempre uma boa ideia."
+          "items": "Um debuff e Poço do Resplendor são sempre uma boa ideia."
         },
         {
           "role": "Sobrevivência",
-          "items": "Sniper Resist + Solar Resist (ou Void Resist para as Wyverns) ajudam na sobrevivência."
+          "items": "Sniper Resist + Solar Resist (ou Void Resist para as Serpes) ajudam na sobrevivência."
         }
       ],
       "phases": [
@@ -238,23 +238,23 @@
             {
               "type": "callout",
               "variant": "info",
-              "title": "O que Mudou da Desert Perpetual Normal",
-              "body": "A base do encontro permanece a mesma: encher todas as 5 bobinas, matar Wyverns, subir nos plates, evitar Variable Elimination enquanto alinha e iniciar o dano. A principal diferença são os Chronons coloridos: Cinnabar (Vermelho), Cobalt (Azul) e Antimony (Branco). Agora cada bobina exige uma cor específica para ligar. Você morre se depositar a cor errada, ou dá wipe se fizer isso durante a fase de Recharge / Variable."
+              "title": "O que Mudou da Deserto Perpétuo Normal",
+              "body": "A base do encontro permanece a mesma: encher todas as 5 bobinas, matar Serpes, subir nos plates, evitar Eliminação de Variáveis enquanto alinha e iniciar o dano. A principal diferença são os Cronons coloridos: Cinábrio (Vermelho), Cobalto (Azul) e Antimônio (Branco). Agora cada bobina exige uma cor específica para ligar. Você morre se depositar a cor errada, ou dá wipe se fizer isso durante a fase de Recharge / Variable."
             },
             {
               "type": "image",
               "imgIndex": 7,
-              "caption": "Referência do Chronon Cinnabar (Vermelho)."
+              "caption": "Referência do Cronon Cinábrio (Vermelho)."
             },
             {
               "type": "image",
               "imgIndex": 8,
-              "caption": "Referência do Chronon Antimony (Branco)."
+              "caption": "Referência do Cronon Antimônio (Branco)."
             },
             {
               "type": "image",
               "imgIndex": 9,
-              "caption": "Referência do Chronon Cobalt (Azul)."
+              "caption": "Referência do Cronon Cobalto (Azul)."
             },
             {
               "type": "heading",
@@ -263,7 +263,7 @@
             },
             {
               "type": "paragraph",
-              "text": "Divida-se em 2 times: 3 corredores de Chronon e 3 buffs de Plate. Essa divisão é necessária para a 2ª fase, e uma comunicação clara sobre quem vai para onde nesse momento ajuda bastante."
+              "text": "Divida-se em 2 times: 3 corredores de Cronon e 3 buffs de Plate. Essa divisão é necessária para a 2ª fase, e uma comunicação clara sobre quem vai para onde nesse momento ajuda bastante."
             },
             {
               "type": "paragraph",
@@ -276,12 +276,12 @@
             },
             {
               "type": "paragraph",
-              "text": "Nas áreas externas da arena existem 5 plataformas flutuantes — 3 à esquerda e 2 à direita. Elas costumam seguir a mesma numeração das bobinas para facilitar a comunicação. Debaixo de cada plataforma há um portal Vex e um pilar cilíndrico com um pequeno nó Vex embutido. Nessas áreas nascem os Minotaurs para avançar a mecânica, sendo o pilar o objeto com o qual um jogador do time de Plate deve interagir (Aligning)."
+              "text": "Nas áreas externas da arena existem 5 plataformas flutuantes — 3 à esquerda e 2 à direita. Elas costumam seguir a mesma numeração das bobinas para facilitar a comunicação. Debaixo de cada plataforma há um portal Vex e um pilar cilíndrico com um pequeno nó Vex embutido. Nessas áreas nascem os Minotauroos para avançar a mecânica, sendo o pilar o objeto com o qual um jogador do time de Plate deve interagir (Aligning)."
             },
             {
               "type": "image",
               "imgIndex": 11,
-              "caption": "Plataforma flutuante e área do portal de spawn do Minotaur."
+              "caption": "Plataforma flutuante e área do portal de spawn do Minotauro."
             },
             {
               "type": "image",
@@ -290,7 +290,7 @@
             },
             {
               "type": "paragraph",
-              "text": "Em cada bobina você vai notar um canister na parte externa dos anéis. Esses canisters também ficam perto de cada área de spawn de Minotaur e mostram qual cor de Chronon o Minotaur que saiu do portal está carregando."
+              "text": "Em cada bobina você vai notar um canister na parte externa dos anéis. Esses canisters também ficam perto de cada área de spawn de Minotauro e mostram qual cor de Cronon o Minotauro que saiu do portal está carregando."
             },
             {
               "type": "image",
@@ -300,23 +300,23 @@
             {
               "type": "image",
               "imgIndex": 14,
-              "caption": "Canister de spawn do Minotaur mostrando Cinnabar (Vermelho)."
+              "caption": "Canister de spawn do Minotauro mostrando Cinábrio (Vermelho)."
             },
             {
               "type": "image",
               "imgIndex": 15,
-              "caption": "Canister de spawn do Minotaur mostrando Cobalt (Azul)."
+              "caption": "Canister de spawn do Minotauro mostrando Cobalto (Azul)."
             },
             {
               "type": "image",
               "imgIndex": 16,
-              "caption": "Canister de spawn do Minotaur mostrando Antimony (Branco)."
+              "caption": "Canister de spawn do Minotauro mostrando Antimônio (Branco)."
             },
             {
               "type": "callout",
               "variant": "warning",
               "title": "Comportamento Importante dos Canisters",
-              "body": "Quando os canisters dos Minotaurs mudam de cor, isso altera a cor que o Minotaur está segurando mesmo se ele estiver vivo. Se o Chronon já estiver no chão, ele NÃO muda."
+              "body": "Quando os canisters dos Minotauroos mudam de cor, isso altera a cor que o Minotauro está segurando mesmo se ele estiver vivo. Se o Cronon já estiver no chão, ele NÃO muda."
             }
           ]
         },
@@ -331,16 +331,16 @@
             },
             {
               "type": "paragraph",
-              "text": "Assim que começar o encontro, observe duas coisas. Primeiro, o novo aro giratório que aparece no topo do relógio de sol — esta é a “Hourglass” (ampulheta), presente em mais 2 encontros e sempre usada pulando nela com um Chronon. Segundo, o boss se divide e teleporta para as plataformas flutuantes ao redor da arena."
+              "text": "Assim que começar o encontro, observe duas coisas. Primeiro, o novo aro giratório que aparece no topo do relógio de sol — esta é a “Ampulheta”, presente em mais 2 encontros e sempre usada pulando nela com um Cronon. Segundo, o boss se divide e teleporta para as plataformas flutuantes ao redor da arena."
             },
             {
               "type": "image",
               "imgIndex": 17,
-              "caption": "Agraios se dividindo e o anel da Hourglass surgindo no topo do relógio de sol."
+              "caption": "Agraios se dividindo e o anel da Ampulheta surgindo no topo do relógio de sol."
             },
             {
               "type": "paragraph",
-              "text": "Se você olhar para as versões do boss, 3 delas têm nomes únicos e uma não tem nome acima da cabeça (esse é o boss principal). Elas correspondem aos 3 buffs de Plate que você verá durante a raid: Agraios Made Constant (Constant Temporality), Agraios Made Cyclical (Cyclical Temporality) e Agraios Made Absolute (Absolute Temporality). Elas se espalham aleatoriamente."
+              "text": "Se você olhar para as versões do boss, 3 delas têm nomes únicos e uma não tem nome acima da cabeça (esse é o boss principal). Elas correspondem aos 3 buffs de Plate que você verá durante a raid: Agraios Made Constant (Temporalidade Constante), Agraios Made Cyclical (Temporalidade Cíclica) e Agraios Made Absolute (Temporalidade Absoluta). Elas se espalham aleatoriamente."
             },
             {
               "type": "image",
@@ -363,21 +363,21 @@
             },
             {
               "type": "paragraph",
-              "text": "Debaixo de cada plataforma haverá alguns Goblins para eliminar. Ao matá-los, uma Hydra nasce na parte de trás do mapa, na nave caída. Essa Hydra controla o spawn dos Minotaurs e, consequentemente, dos Chronons."
+              "text": "Debaixo de cada plataforma haverá alguns Goblins para eliminar. Ao matá-los, uma Hidra nasce na parte de trás do mapa, na nave caída. Essa Hidra controla o spawn dos Minotauroos e, consequentemente, dos Cronons."
             },
             {
               "type": "steps",
-              "title": "Gerenciando o Limite de 15 Chronons (3 Ondas)",
+              "title": "Gerenciando o Limite de 15 Cronons (3 Ondas)",
               "steps": [
                 {
                   "label": "Onda 1",
                   "title": "Reconhecimento & Ciclo",
-                  "detail": "Todos os 5 Chronons são pegos e usados para descobrir as cores das bobinas."
+                  "detail": "Todos os 5 Cronons são pegos e usados para descobrir as cores das bobinas."
                 },
                 {
                   "label": "Onda 2",
                   "title": "Carregar Bobinas Necessárias",
-                  "detail": "Apenas os Minotaurs necessários são eliminados para pegar seus Chronons."
+                  "detail": "Apenas os Minotauroos necessários são eliminados para pegar seus Cronons."
                 },
                 {
                   "label": "Onda 3",
@@ -388,31 +388,31 @@
             },
             {
               "type": "paragraph",
-              "text": "Você sempre começa com 3 de uma cor e 2 de outra. Digamos que a Onda 1 dê 2 Chronons Vermelhos e 3 Azuis. Todos são coletados; uma pessoa passa qualquer uma das cores pela Hourglass. Isso consome o seu Chronon, gira todos os canisters de Minotaur para as outras duas cores diferentes da que você colocou, e mostra sua cor em 2 ou 1 dos canisters externos das bobinas."
+              "text": "Você sempre começa com 3 de uma cor e 2 de outra. Digamos que a Onda 1 dê 2 Cronons Vermelhos e 3 Azuis. Todos são coletados; uma pessoa passa qualquer uma das cores pela Ampulheta. Isso consome o seu Cronon, gira todos os canisters de Minotauro para as outras duas cores diferentes da que você colocou, e mostra sua cor em 2 ou 1 dos canisters externos das bobinas."
             },
             {
               "type": "image",
               "imgIndex": 21,
-              "caption": "Testando um Chronon Vermelho na Hourglass e vendo a bobina 4 ativar."
+              "caption": "Testando um Cronon Vermelho na Ampulheta e vendo a bobina 4 ativar."
             },
             {
               "type": "callout",
               "variant": "warning",
-              "title": "Passe Apenas Um Chronon por Vez",
-              "body": "Se duas pessoas passarem ao mesmo tempo, isso vai consumir um Chronon extra sem dar informação. Olhe para o anel da Hourglass: se houver uma animação de areia colorida caindo dele, espere terminar antes de testar outra cor."
+              "title": "Passe Apenas Um Cronon por Vez",
+              "body": "Se duas pessoas passarem ao mesmo tempo, isso vai consumir um Cronon extra sem dar informação. Olhe para o anel da Ampulheta: se houver uma animação de areia colorida caindo dele, espere terminar antes de testar outra cor."
             },
             {
               "type": "callout",
               "variant": "example",
               "title": "Lógica de Dedução (2 Pares + 1 Solo)",
-              "body": "As cores exigidas são sempre divididas em 2 pares de 2 e 1 solo. Se você jogar um Chronon Vermelho na Hourglass, a bobina 4 acende Vermelha por 5 segundos e todos os canisters dos Minotaurs giram para Branco ou Azul. Em seguida, testar um Chronon Azul gira os canisters para Vermelho e Branco e revela que as bobinas 1 e 2 precisam de Cobalt. Portanto, as bobinas 3 e 5 OBRIGATORIAMENTE são Brancas."
+              "body": "As cores exigidas são sempre divididas em 2 pares de 2 e 1 solo. Se você jogar um Cronon Vermelho na Ampulheta, a bobina 4 acende Vermelha por 5 segundos e todos os canisters dos Minotauroos giram para Branco ou Azul. Em seguida, testar um Cronon Azul gira os canisters para Vermelho e Branco e revela que as bobinas 1 e 2 precisam de Cobalto. Portanto, as bobinas 3 e 5 OBRIGATORIAMENTE são Brancas."
             },
             {
               "type": "list",
               "ordered": true,
               "items": [
-                "Você pode pegar um novo Chronon se for 100% necessário, porém isso apaga o Chronon que está na sua mão.",
-                "Se este for o seu segundo encontro e você começou a raid por Epoptes, toda vez que você depositar um Chronon na Hourglass ou em uma bobina nascerão 3 Detain Drones.",
+                "Você pode pegar um novo Cronon se for 100% necessário, porém isso apaga o Cronon que está na sua mão.",
+                "Se este for o seu segundo encontro e você começou a raid por Epoptes, toda vez que você depositar um Cronon na Ampulheta ou em uma bobina nascerão 3 Drones de Detenção.",
                 "As cores exigidas são aleatórias e predefinidas em cada fase de carga.",
                 "Você pode depositar nas bobinas a qualquer momento durante a fase de carga, desde que elas estejam inativas.",
                 "Se você precisa de um Azul em campo e só tem Vermelho e Branco disponíveis, cicle o que você não precisa mais. Uma forma fácil de não ficar sem spawns é começar ciclando a cor que só tem dois spawns em campo."
@@ -420,13 +420,13 @@
             },
             {
               "type": "comparison",
-              "doTitle": "Faça (Preservando Spawns de Chronon)",
+              "doTitle": "Faça (Preservando Spawns de Cronon)",
               "doItems": [
-                "3 e 4 estão carregadas, alguém está segurando um Chronon Branco e outro está disponível. Mate 1 Minotaur Branco e pule com ele na Hourglass. Agora você tem um Branco sobrando guardado para a Fase 2."
+                "3 e 4 estão carregadas, alguém está segurando um Cronon Branco e outro está disponível. Mate 1 Minotauro Branco e pule com ele na Ampulheta. Agora você tem um Branco sobrando guardado para a Fase 2."
               ],
               "dontTitle": "Não faça (Desperdiçando Spawns da Onda 3)",
               "dontItems": [
-                "3 e 4 estão carregadas, você segura um Branco e mata outro Minotaur Branco. Você pula na Hourglass com Branco, deixa o que está no chão desaparecer e vai procurar Azul. Se você matou Minotaurs em 1 e 5 e deixou os Chronons desaparecerem, 1 e 5 não estarão mais disponíveis quando Azul e Vermelho entrarem no ciclo — arriscando faltar spawns para terminar a Fase 1 na Onda 3."
+                "3 e 4 estão carregadas, você segura um Branco e mata outro Minotauro Branco. Você pula na Ampulheta com Branco, deixa o que está no chão desaparecer e vai procurar Azul. Se você matou Minotauroos em 1 e 5 e deixou os Cronons desaparecerem, 1 e 5 não estarão mais disponíveis quando Azul e Vermelho entrarem no ciclo — arriscando faltar spawns para terminar a Fase 1 na Onda 3."
               ]
             },
             {
@@ -436,19 +436,19 @@
             },
             {
               "type": "paragraph",
-              "text": "Assim que todas as 5 bobinas estiverem carregadas, cuide das Wyverns que nascem debaixo de todas as 4 cópias do boss e comece a se preparar para a Fase 2."
+              "text": "Assim que todas as 5 bobinas estiverem carregadas, cuide das Serpes que nascem debaixo de todas as 4 cópias do boss e comece a se preparar para a Fase 2."
             },
             {
               "type": "callout",
               "variant": "warning",
-              "title": "“Agraios grows impatient with this test”",
+              "title": "“Agraios fica impaciente com este teste”",
               "body": "Se você ver essa mensagem na tela, faltam 30 segundos para o time ser forçado para a Fase 2, estando as 5 bobinas carregadas ou não. Nesse caso, suba nos plates o mais rápido possível."
             },
             {
               "type": "callout",
               "variant": "tip",
-              "title": "Preparando os Chronons da Fase 2",
-              "body": "Tente fazer seu time designado de Chronon da Fase 2 segurar um de cada cor: um jogador segura Branco, um segura Azul e um segura Vermelho. Não é estritamente obrigatório, mas garante pelo menos 2 cargas imediatas de bobina — e possivelmente 3 se a cor solo for chamada."
+              "title": "Preparando os Cronons da Fase 2",
+              "body": "Tente fazer seu time designado de Cronon da Fase 2 segurar um de cada cor: um jogador segura Branco, um segura Azul e um segura Vermelho. Não é estritamente obrigatório, mas garante pelo menos 2 cargas imediatas de bobina — e possivelmente 3 se a cor solo for chamada."
             }
           ]
         },
@@ -459,12 +459,12 @@
           "blocks": [
             {
               "type": "paragraph",
-              "text": "Objetivo principal: Recarregar as bobinas com as mesmas cores descobertas na Fase 1 enquanto evita Variable Elimination. Há um cronômetro."
+              "text": "Objetivo principal: Recarregar as bobinas com as mesmas cores descobertas na Fase 1 enquanto evita Eliminação de Variáveis. Há um cronômetro."
             },
             {
               "type": "image",
               "imgIndex": 22,
-              "caption": "Local da orbe de memory acima do plate do meio. Nesta run Agraios foi o 1º, então o laser de Koregos aparece. Depois de Iatros você veria Diastole; se Epoptes foi antes, Detain Drones disparam toda vez que você deposita um Chronon."
+              "caption": "Local da orbe de memory acima do plate do meio. Nesta run Agraios foi o 1º, então o laser de Koregos aparece. Depois de Iatros você veria Diástole; se Epoptes foi antes, Drones de Detenção disparam toda vez que você deposita um Cronon."
             },
             {
               "type": "callout",
@@ -480,20 +480,20 @@
               "type": "table",
               "headers": [
                 "Posição do Plate",
-                "Buff de Temporality"
+                "Buff de Temporalidade"
               ],
               "rows": [
                 [
                   "Plate da direita",
-                  "Constant Temporality"
+                  "Temporalidade Constante"
                 ],
                 [
                   "Plate do meio",
-                  "Absolute Temporality"
+                  "Temporalidade Absoluta"
                 ],
                 [
                   "Plate da esquerda",
-                  "Cyclical Temporality"
+                  "Temporalidade Cíclica"
                 ]
               ]
             },
@@ -501,12 +501,12 @@
               "type": "callout",
               "variant": "warning",
               "title": "Regras do Buff de Plate & Reset do Timer",
-              "body": "NÃO deposite um Chronon em nenhum portal enquanto estiver com buff de plate — isso vai matar você (ainda conta para a mecânica, então use apenas em último caso para evitar wipe). Seu buff tem um timer; chegar a 0 mata você. Resete-o de uma das duas formas: (1) Passando qualquer Chronon pelo aro giratório da Hourglass (mesmo se a orbe de memory estiver dentro do aro), ou (2) Raramente, se o dano der errado e vocês precisarem encher todas as 5 bobinas do zero com buff de plate."
+              "body": "NÃO deposite um Cronon em nenhum portal enquanto estiver com buff de plate — isso vai matar você (ainda conta para a mecânica, então use apenas em último caso para evitar wipe). Seu buff tem um timer; chegar a 0 mata você. Resete-o de uma das duas formas: (1) Passando qualquer Cronon pelo aro giratório da Ampulheta (mesmo se a orbe de memory estiver dentro do aro), ou (2) Raramente, se o dano der errado e vocês precisarem encher todas as 5 bobinas do zero com buff de plate."
             },
             {
               "type": "image",
               "imgIndex": 23,
-              "caption": "Visão geral das posições do time de Plate e dos buffs de Temporality."
+              "caption": "Visão geral das posições do time de Plate e dos buffs de Temporalidade."
             },
             {
               "type": "steps",
@@ -515,12 +515,12 @@
                 {
                   "label": "1",
                   "title": "Forçar o Alinhamento",
-                  "detail": "Encontre o boss que corresponde ao seu buff de plate (ex.: Agraios Made Constant), corra até debaixo da plataforma flutuante dele e interaja com o pilar (“Align”). Isso inicia imediatamente a Fase 2 com Variable Elimination vindo daquele boss."
+                  "detail": "Encontre o boss que corresponde ao seu buff de plate (ex.: Agraios Made Constant), corra até debaixo da plataforma flutuante dele e interaja com o pilar (“Align”). Isso inicia imediatamente a Fase 2 com Eliminação de Variáveis vindo daquele boss."
                 },
                 {
                   "label": "2",
                   "title": "Esperar o Aviso de Impaciência",
-                  "detail": "Espere por “Agraios grows impatient with this test.” O boss começará aleatoriamente a mirar Variable Elimination em todos. Qualquer clone que estiver mirando, o jogador com o buff de plate correspondente corre até a torre dele e interage para dar Align. Não há cronômetro obrigatório para alinhar."
+                  "detail": "Espere por “Agraios fica impaciente com este teste.” O boss começará aleatoriamente a mirar Eliminação de Variáveis em todos. Qualquer clone que estiver mirando, o jogador com o buff de plate correspondente corre até a torre dele e interage para dar Align. Não há cronômetro obrigatório para alinhar."
                 }
               ]
             },
@@ -532,7 +532,7 @@
             {
               "type": "heading",
               "level": 3,
-              "text": "Time de Chronon & Variable Elimination"
+              "text": "Time de Cronon & Eliminação de Variáveis"
             },
             {
               "type": "paragraph",
@@ -540,12 +540,12 @@
             },
             {
               "type": "paragraph",
-              "text": "Uma cópia de Agraios mira Variable Elimination em todos (como as torres Seraph). Quebrar a linha de visão antes de chegar a 0 salva você — o raio corta imediatamente e reseta para 10 na próxima vez que você entrar na linha de visão. Fique atento a qual clone está mirando, pois o nome dele corresponde ao buff do time de Plate."
+              "text": "Uma cópia de Agraios mira Eliminação de Variáveis em todos (como as torres Seraph). Quebrar a linha de visão antes de chegar a 0 salva você — o raio corta imediatamente e reseta para 10 na próxima vez que você entrar na linha de visão. Fique atento a qual clone está mirando, pois o nome dele corresponde ao buff do time de Plate."
             },
             {
               "type": "image",
               "imgIndex": 25,
-              "caption": "Visual do feixe de Variable Elimination e da bobina piscando em vermelho na Fase 2."
+              "caption": "Visual do feixe de Eliminação de Variáveis e da bobina piscando em vermelho na Fase 2."
             },
             {
               "type": "heading",
@@ -554,7 +554,7 @@
             },
             {
               "type": "paragraph",
-              "text": "Limpe os ads e ajude a localizar as cores para o time de Chronon. Tente não matar Minotaurs, pois um Chronon sumindo pode causar wipe. Assim que correr até a torre e interagir com ela (Align), você recebe o buff “Alignment” mostrando 5 quadrados vazios."
+              "text": "Limpe os ads e ajude a localizar as cores para o time de Cronon. Tente não matar Minotauroos, pois um Cronon sumindo pode causar wipe. Assim que correr até a torre e interagir com ela (Align), você recebe o buff “Alignment” mostrando 5 quadrados vazios."
             },
             {
               "type": "image",
@@ -589,16 +589,16 @@
               "type": "callout",
               "variant": "example",
               "title": "Exemplo de Callout e Recarga da Fase 2",
-              "body": "Cores da Fase 1: 1 = Azul, 2 & 4 = Vermelho, 3 & 5 = Branco. O time de Plate sobe e Agraios Made Cyclical começa a mirar Variable Elimination. Os jogadores de Absolute Temporality e Constant Temporality chamam as bobinas que não estão piscando em vermelho: 2, 3, 4, 5. O time de Chronon deposita: 2 (Vermelho), 3 (Branco), 4 (Vermelho), 5 (Branco) em qualquer ordem. Avise o que você vai depositar para evitar depósito duplo! Como 1 não foi chamada, Azul não é necessário — troque para Vermelho ou Branco. Enquanto isso, Cyclical Temporality alinha no pilar debaixo de Agraios Made Cyclical (pode ser durante ou depois da recarga; não tem tempo). Qualquer cor incorreta ou call errada causa wipe imediato."
+              "body": "Cores da Fase 1: 1 = Azul, 2 & 4 = Vermelho, 3 & 5 = Branco. O time de Plate sobe e Agraios Made Cyclical começa a mirar Eliminação de Variáveis. Os jogadores de Temporalidade Absoluta e Temporalidade Constante chamam as bobinas que não estão piscando em vermelho: 2, 3, 4, 5. O time de Cronon deposita: 2 (Vermelho), 3 (Branco), 4 (Vermelho), 5 (Branco) em qualquer ordem. Avise o que você vai depositar para evitar depósito duplo! Como 1 não foi chamada, Azul não é necessário — troque para Vermelho ou Branco. Enquanto isso, Temporalidade Cíclica alinha no pilar debaixo de Agraios Made Cyclical (pode ser durante ou depois da recarga; não tem tempo). Qualquer cor incorreta ou call errada causa wipe imediato."
             },
             {
               "type": "heading",
               "level": 3,
-              "text": "Obtendo Taycon Alignment & Defletindo o Tiro"
+              "text": "Obtendo Alinhamento Taquiônico & Defletindo o Tiro"
             },
             {
               "type": "paragraph",
-              "text": "Assim que as 4 bobinas forem recarregadas, todas as 5 voltam ao estado azul original e o cronômetro de wipe acaba. Quem estiver com o buff de plate correspondente (Aligned) agora corre por todas as 5 bobinas em qualquer ordem. Cada bobina desativa e preenche um quadrado do seu buff. Passar pelas 5 concede “Taycon Alignment”, que dá imunidade a Variable Elimination e substitui sua granada."
+              "text": "Assim que as 4 bobinas forem recarregadas, todas as 5 voltam ao estado azul original e o cronômetro de wipe acaba. Quem estiver com o buff de plate correspondente (Aligned) agora corre por todas as 5 bobinas em qualquer ordem. Cada bobina desativa e preenche um quadrado do seu buff. Passar pelas 5 concede “Alinhamento Taquiônico”, que dá imunidade a Eliminação de Variáveis e substitui sua granada."
             },
             {
               "type": "image",
@@ -613,20 +613,20 @@
             {
               "type": "image",
               "imgIndex": 32,
-              "caption": "Buff Taycon Alignment substituindo sua granada."
+              "caption": "Buff Alinhamento Taquiônico substituindo sua granada."
             },
             {
               "type": "paragraph",
-              "text": "Essa nova granada é de uso único e cerca você em uma bolha de detenção (como em Vesper's Host — você NÃO a arremessa). Não desperdice; se desperdiçar, você precisará se recuperar enchendo todas as 5 bobinas novamente com suas respectivas cores, alinhando e passando por elas de novo (lembrando do limite de 15 Minotaurs / Chronons)."
+              "text": "Essa nova granada é de uso único e cerca você em uma bolha de detenção (como em Vesper's Host — você NÃO a arremessa). Não desperdice; se desperdiçar, você precisará se recuperar enchendo todas as 5 bobinas novamente com suas respectivas cores, alinhando e passando por elas de novo (lembrando do limite de 15 Minotauroos / Cronons)."
             },
             {
               "type": "paragraph",
-              "text": "Quando você tiver a granada, alguém fica em local aberto e faz a contagem regressiva de Variable Elimination. Em 3 segundos, ative sua granada ficando ao lado dessa pessoa — tome cuidado, porque a bolha de detenção puxa outros jogadores na sua direção. Se você puxar a isca para um ponto que quebre a linha de visão, terá que fazer a recuperação acima. Se feito corretamente, o boss atira na sua bolha, o tiro rebate, quebra o clone que estava mirando em vocês e inicia a fase de dano."
+              "text": "Quando você tiver a granada, alguém fica em local aberto e faz a contagem regressiva de Eliminação de Variáveis. Em 3 segundos, ative sua granada ficando ao lado dessa pessoa — tome cuidado, porque a bolha de detenção puxa outros jogadores na sua direção. Se você puxar a isca para um ponto que quebre a linha de visão, terá que fazer a recuperação acima. Se feito corretamente, o boss atira na sua bolha, o tiro rebate, quebra o clone que estava mirando em vocês e inicia a fase de dano."
             },
             {
               "type": "image",
               "imgIndex": 33,
-              "caption": "Defletindo Variable Elimination com a bolha de Taycon Alignment para quebrar o clone."
+              "caption": "Defletindo Eliminação de Variáveis com a bolha de Alinhamento Taquiônico para quebrar o clone."
             }
           ]
         },
@@ -637,7 +637,7 @@
           "blocks": [
             {
               "type": "paragraph",
-              "text": "Logo após defletir o tiro, você ouvirá um aviso sonoro e verá “Agraios loses track of variables,” indicando que o boss está prestes a teleportar para o plate de Absolute Temporality (meio). Cause dano!"
+              "text": "Logo após defletir o tiro, você ouvirá um aviso sonoro e verá “Agraios loses track of variables,” indicando que o boss está prestes a teleportar para o plate de Temporalidade Absoluta (meio). Cause dano!"
             },
             {
               "type": "steps",
@@ -659,7 +659,7 @@
               "type": "callout",
               "variant": "warning",
               "title": "Como Estender (Janela de 15 Segundos)",
-              "body": "Garanta que pelo menos um jogador permaneça no feixe de Variable Elimination. Todos receberão Alignment e poderão correr pelas 5 bobinas, então garanta que APENAS UM jogador faça isso. Isso concede a granada e permite defletir o feixe de volta. Vocês têm 15 segundos desde quando ele começa a mirar para defletir o tiro, ou o dano acaba e vocês recomeçam na Fase 1 precisando descobrir as cores de novo."
+              "body": "Garanta que pelo menos um jogador permaneça no feixe de Eliminação de Variáveis. Todos receberão Alignment e poderão correr pelas 5 bobinas, então garanta que APENAS UM jogador faça isso. Isso concede a granada e permite defletir o feixe de volta. Vocês têm 15 segundos desde quando ele começa a mirar para defletir o tiro, ou o dano acaba e vocês recomeçam na Fase 1 precisando descobrir as cores de novo."
             },
             {
               "type": "paragraph",
@@ -674,11 +674,11 @@
           "blocks": [
             {
               "type": "paragraph",
-              "text": "O Final Stand é fácil, mas rápido e às vezes caótico. O jeito mais simples de lidar com ele: o time de Plate volta aos seus plates originais e cada jogador do time de Chronon se junta a uma pessoa — assim, 2 pessoas ficam com cada buff de Temporality."
+              "text": "O Final Stand é fácil, mas rápido e às vezes caótico. O jeito mais simples de lidar com ele: o time de Plate volta aos seus plates originais e cada jogador do time de Cronon se junta a uma pessoa — assim, 2 pessoas ficam com cada buff de Temporalidade."
             },
             {
               "type": "paragraph",
-              "text": "Procure o seu clone do boss. Todos os 3 clones (independentemente de qual foi destruído para iniciar o dano) aparecem debaixo da mesma plataforma em que ficaram durante o encontro. Mate o boss que corresponde ao seu buff — você não consegue causar dano nos que não correspondem. Se falharem, é wipe. Eles nascem brevemente com a vida cheia e depois caem para uma barra menor (~1 Thundercrash de vida). Depois que os 3 morrerem, o boss principal fica vulnerável novamente no plate do meio — finalize-o rápido para concluir o encontro."
+              "text": "Procure o seu clone do boss. Todos os 3 clones (independentemente de qual foi destruído para iniciar o dano) aparecem debaixo da mesma plataforma em que ficaram durante o encontro. Mate o boss que corresponde ao seu buff — você não consegue causar dano nos que não correspondem. Se falharem, é wipe. Eles nascem brevemente com a vida cheia e depois caem para uma barra menor (~1 Queda Trovejante de vida). Depois que os 3 morrerem, o boss principal fica vulnerável novamente no plate do meio — finalize-o rápido para concluir o encontro."
             },
             {
               "type": "image",
@@ -694,31 +694,31 @@
       "index": "02",
       "name": "Epoptes, Lord of Quanta",
       "subtitle": "Calls de Olhos Filtrados, Mecânica de Wipe do Triângulo & Dano de 2:45",
-      "bossType": "Hydra",
+      "bossType": "Hidra",
       "recommendedSlot": "2º Encontro",
-      "memoryGranted": "Detain Drones",
+      "memoryGranted": "Drones de Detenção",
       "roleSplit": "Interno E/D + Externo E/D + 2 Limpeza de Ads / Controle de Detenção",
       "heroArt": "./art/boss-epoptes.png",
       "summary": "O objetivo principal continua o mesmo: comunicar quais olhos quebrar para o lado oposto, sobreviver à mecânica de lockout/wipe, finalizar os escudos e causar dano. A principal mudança é que os jogadores internos chamam dois olhos acesos e o parceiro externo os filtra em sua própria grade no pilar — qualquer tiro errado por fora reseta os escudos.",
       "banes": [
         {
-          "name": "Minotaurs",
+          "name": "Minotauroos",
           "effect": "Rage"
         },
         {
-          "name": "Fanatics",
+          "name": "Fanáticos",
           "effect": "Drain"
         },
         {
-          "name": "Harpy",
+          "name": "Harpia",
           "effect": "Mines"
         },
         {
-          "name": "Harpy (Interna)",
+          "name": "Harpia (Interna)",
           "effect": "Uma harpia boss nasce por dentro após as mecânicas de wipe"
         },
         {
-          "name": "Cyclops",
+          "name": "Ciclope",
           "effect": "2 extras nascem no topo do mapa"
         }
       ],
@@ -729,11 +729,11 @@
         },
         {
           "role": "Dano (Até 2m 45s)",
-          "items": "Dano sustentado longo é excelente aqui. Lembre-se de que há 4 escudos com pequenas frestas para atirar durante o dano. Well of Radiance é uma recomendação sólida."
+          "items": "Dano sustentado longo é excelente aqui. Lembre-se de que há 4 escudos com pequenas frestas para atirar durante o dano. Poço do Resplendor é uma recomendação sólida."
         },
         {
           "role": "Sobrevivência",
-          "items": "Duplo Void Resist + Concussive Dampener ajudam na maior parte do dano. Solar Resist ajuda contra Harpies e Goblins."
+          "items": "Duplo Void Resist + Concussive Dampener ajudam na maior parte do dano. Solar Resist ajuda contra Harpias e Goblins."
         }
       ],
       "phases": [
@@ -751,7 +751,7 @@
               "type": "callout",
               "variant": "info",
               "title": "O que Mudou & Timing da Orbe de Memory",
-              "body": "Agora os times internos chamam duas posições de olhos e seu parceiro externo as filtra na própria grade de olhos. Qualquer coisa atirada errada pelo time externo reseta os escudos. Seguindo a ordem recomendada (Agraios primeiro), você terá o feixe de Variable Elimination de Agraios acima de cada boss: ele aparece em todo lugar durante a fase de wipe/lockout, e nas salas internas APENAS durante o dano (lado de fora livre). Se as memories de Iatros ou Koregos estiverem ativas aqui, elas ESTARÃO ativas do lado de fora durante o dano."
+              "body": "Agora os times internos chamam duas posições de olhos e seu parceiro externo as filtra na própria grade de olhos. Qualquer coisa atirada errada pelo time externo reseta os escudos. Seguindo a ordem recomendada (Agraios primeiro), você terá o feixe de Eliminação de Variáveis de Agraios acima de cada boss: ele aparece em todo lugar durante a fase de wipe/lockout, e nas salas internas APENAS durante o dano (lado de fora livre). Se as memories de Iatros ou Koregos estiverem ativas aqui, elas ESTARÃO ativas do lado de fora durante o dano."
             },
             {
               "type": "callout",
@@ -775,7 +775,7 @@
             },
             {
               "type": "paragraph",
-              "text": "Você verá 3 versões do boss no fosso central e um pilar voltado para o fosso. Debaixo desse pilar é o ponto mais comum de DPS (alternativamente, a tenda amarela no fundo da arena). Quando o encontro começar, 2 Hydras se separam para suas respectivas salas (esquerda e direita). Mate a onda de ads no fundo perto da tenda para fazer nascer 2 Cyclops chamados “Time's Magistrate”. Eles controlam os plates que concedem o buff de Temporality necessário para as mecânicas."
+              "text": "Você verá 3 versões do boss no fosso central e um pilar voltado para o fosso. Debaixo desse pilar é o ponto mais comum de DPS (alternativamente, a tenda amarela no fundo da arena). Quando o encontro começar, 2 Hidras se separam para suas respectivas salas (esquerda e direita). Mate a onda de ads no fundo perto da tenda para fazer nascer 2 Ciclopess chamados “Time's Magistrate”. Eles controlam os plates que concedem o buff de Temporalidade necessário para as mecânicas."
             },
             {
               "type": "paragraph",
@@ -785,9 +785,9 @@
               "type": "list",
               "ordered": false,
               "items": [
-                "Os buffs de Temporality (Constant e Cyclical) têm timers de 45 segundos que NÃO podem ser aumentados. Fique na frente do holofote do escudo do boss para pausar seu timer. Você PRECISA estar no holofote do escudo para interagir com qualquer mecânica.",
+                "Os buffs de Temporalidade (Constant e Cyclical) têm timers de 45 segundos que NÃO podem ser aumentados. Fique na frente do holofote do escudo do boss para pausar seu timer. Você PRECISA estar no holofote do escudo para interagir com qualquer mecânica.",
                 "Os times internos têm 1 escudo; o externo tem 2. Jogadores externos: procurem o escudo em que o olho central é branco sólido (às vezes difícil de ver, mas também há um aviso sonoro ao entrar na sua luz).",
-                "As Hydras boss param de atirar enquanto todos permanecerem em sua luz.",
+                "As Hidras boss param de atirar enquanto todos permanecerem em sua luz.",
                 "Os bugs de detenção são bem inconsistentes e ocasionalmente ficam presos atrás do escudo ou do cenário. Se você for detido, alguém PRECISA soltar você — não dá para se soltar sozinho. Eles têm pouca vida e são fáceis de quebrar.",
                 "Os dois jogadores de cada lado compartilham o mesmo buff e podem cobrir o papel um do outro (esquerda funciona dentro e fora; direita funciona dentro e fora), o que pode salvar uma mecânica de wipe no último segundo se um aliado morrer."
               ]
@@ -807,9 +807,9 @@
               "type": "list",
               "ordered": false,
               "items": [
-                "Ao quebrar olhos, 3 Detain Drones nascem em todo lugar diretamente acima do boss, um de cada vez (total de 9: 3 esquerda, 3 meio, 3 direita). Primeiro conjunto de olhos: interno direita aciona o spawn global. Segundo conjunto: interno esquerda aciona. Eles alternam direita, esquerda, direita, esquerda pelo encontro inteiro. Atirem nos escudos ao mesmo tempo para evitar surpresas.",
+                "Ao quebrar olhos, 3 Drones de Detenção nascem em todo lugar diretamente acima do boss, um de cada vez (total de 9: 3 esquerda, 3 meio, 3 direita). Primeiro conjunto de olhos: interno direita aciona o spawn global. Segundo conjunto: interno esquerda aciona. Eles alternam direita, esquerda, direita, esquerda pelo encontro inteiro. Atirem nos escudos ao mesmo tempo para evitar surpresas.",
                 "Se aparecer “Epoptes seeks a different state,” alguém chamou errado ou atirou no olho errado. TODO o progresso é perdido e as calls resetam (vale tanto para os times internos quanto externos).",
-                "O time interno agora tem um Cyclops nascendo ocasionalmente dentro das salas, com ou sem banes."
+                "O time interno agora tem um Ciclope nascendo ocasionalmente dentro das salas, com ou sem banes."
               ]
             },
             {
@@ -819,7 +819,7 @@
             },
             {
               "type": "paragraph",
-              "text": "A esquerda entra na caverna no lado esquerdo da arena; a direita entra no prédio no lado direito. Siga o holofote do escudo da Hydra e faça as calls para seu parceiro externo."
+              "text": "A esquerda entra na caverna no lado esquerdo da arena; a direita entra no prédio no lado direito. Siga o holofote do escudo da Hidra e faça as calls para seu parceiro externo."
             },
             {
               "type": "list",
@@ -846,7 +846,7 @@
             {
               "type": "image",
               "imgIndex": 38,
-              "caption": "Matando os Detain Drones que nascem acima do boss."
+              "caption": "Matando os Drones de Detenção que nascem acima do boss."
             },
             {
               "type": "heading",
@@ -863,8 +863,8 @@
               "type": "list",
               "ordered": false,
               "items": [
-                "Externo Esquerda: Corra até a Hydra central e ache seu escudo (sempre começa no lado da tenda). Filtre as calls do interno esquerda e atire nelas no pilar do lado esquerdo da arena (essa grade é INCLINADA — veja a imagem). Depois de atirar nos dois, os olhos reaparecem e um acende por 3 segundos. Chame esse único olho aceso para o INTERNO DIREITA.",
-                "Externo Direita: Corra até a Hydra central e ache seu escudo (sempre começa no lado do pilar de wipe). Filtre as calls do interno direita e atire nelas na grade do prédio do lado direito da arena. Depois de atirar nos dois, os olhos reaparecem e um acende por 3 segundos. Chame esse único olho aceso para o INTERNO ESQUERDA."
+                "Externo Esquerda: Corra até a Hidra central e ache seu escudo (sempre começa no lado da tenda). Filtre as calls do interno esquerda e atire nelas no pilar do lado esquerdo da arena (essa grade é INCLINADA — veja a imagem). Depois de atirar nos dois, os olhos reaparecem e um acende por 3 segundos. Chame esse único olho aceso para o INTERNO DIREITA.",
+                "Externo Direita: Corra até a Hidra central e ache seu escudo (sempre começa no lado do pilar de wipe). Filtre as calls do interno direita e atire nelas na grade do prédio do lado direito da arena. Depois de atirar nos dois, os olhos reaparecem e um acende por 3 segundos. Chame esse único olho aceso para o INTERNO ESQUERDA."
               ]
             },
             {
@@ -885,7 +885,7 @@
               "type": "callout",
               "variant": "example",
               "title": "Exemplo de Fluxo de Callout da Fase 1",
-              "body": "Cadeia da direita: Froggy (IR) > Sav (OR) > Kronk (IL). Cadeia da esquerda: Kronk (IL) > Kifton (OL) > Froggy (IR). Kronk vê 2 e 6, chama “Kifton 2 6”. Froggy vê 2 e 3, chama “Sav 2 3”. Kifton atira em 2 e 6 no externo esquerdo — 6 acende — chama “Froggy 6”. Sav atira em 2 e 3 no externo direito — 3 acende — chama “Kronk 3”. Kronk e Froggy confirmam que estão prontos, atiram nos escudos simultaneamente, observam os Detain Drones e continuam."
+              "body": "Cadeia da direita: Froggy (IR) > Sav (OR) > Kronk (IL). Cadeia da esquerda: Kronk (IL) > Kifton (OL) > Froggy (IR). Kronk vê 2 e 6, chama “Kifton 2 6”. Froggy vê 2 e 3, chama “Sav 2 3”. Kifton atira em 2 e 6 no externo esquerdo — 6 acende — chama “Froggy 6”. Sav atira em 2 e 3 no externo direito — 3 acende — chama “Kronk 3”. Kronk e Froggy confirmam que estão prontos, atiram nos escudos simultaneamente, observam os Drones de Detenção e continuam."
             },
             {
               "type": "image",
@@ -907,10 +907,10 @@
               "type": "list",
               "ordered": false,
               "items": [
-                "Ativa automaticamente após girar ao redor do boss 3 vezes OU quebrar o 4º olho em qualquer escudo. Pare no 3 — você precisa fazer uma mecânica de wipe de qualquer jeito, e quebrar 4 faz nascer Detain Drones bem no local do triângulo da mecânica de wipe.",
+                "Ativa automaticamente após girar ao redor do boss 3 vezes OU quebrar o 4º olho em qualquer escudo. Pare no 3 — você precisa fazer uma mecânica de wipe de qualquer jeito, e quebrar 4 faz nascer Drones de Detenção bem no local do triângulo da mecânica de wipe.",
                 "Vocês têm TRÊS mecânicas de wipe no TOTAL (seu contador de enrage). Chegar na 4ª dá wipe imediato.",
                 "Os escudos externos desaparecem e reaparecem em suas posições iniciais originais.",
-                "A mecânica de Memory aparece aqui. Com Agraios primeiro, a orbe cerca o triângulo de wipe (dá para atirar através dela). Interno: fique perto do escudo da Hydra para quebrar a linha de visão. Externo: agache contra a borda elevada ao redor do fosso. Com Koregos primeiro você terá o laser de Koregos; depois de Iatros você terá Diastole.",
+                "A mecânica de Memory aparece aqui. Com Agraios primeiro, a orbe cerca o triângulo de wipe (dá para atirar através dela). Interno: fique perto do escudo da Hidra para quebrar a linha de visão. Externo: agache contra a borda elevada ao redor do fosso. Com Koregos primeiro você terá o laser de Koregos; depois de Iatros você terá Diástole.",
                 "Atirar no olho errado durante a mecânica de wipe dá wipe imediato (“Function collapse imminent”). Vocês têm uma rotação completa ao redor do boss para concluí-la."
               ]
             },
@@ -969,7 +969,7 @@
             },
             {
               "type": "paragraph",
-              "text": "Quando ambos os times atirarem nos olhos corretos, aparece “Functions collapse suppressed”, todos os buffs de Temporality somem e a orbe de memory do laser de Agraios desaparece imediatamente."
+              "text": "Quando ambos os times atirarem nos olhos corretos, aparece “Functions collapse suppressed”, todos os buffs de Temporalidade somem e a orbe de memory do laser de Agraios desaparece imediatamente."
             }
           ]
         },
@@ -989,8 +989,8 @@
                 "Não importa quão longe você esteja, qualquer olho errado reseta tudo de volta à estaca zero.",
                 "Calls repetidas podem pular o externo (ex.: interno direita já atirou em 5, interno esquerda vê 2 e 5, então só pode ser 2). Só faça isso se tiver certeza de que seu parceiro externo ainda não atirou em nenhum desses olhos, senão a call muda enquanto quebra e aciona reset de estado diferente.",
                 "Mantenha os times internos sincronizados — confirme que ambos têm o mesmo número de olhos restantes antes de continuar. Quebrar um escudo inteiro enquanto o outro ainda tem 2 olhos é um 50/50 para wipe.",
-                "Se você morrer com o buff Prophetic Lancet, precisa pegar o buff no plate de novo antes de quebrar os escudos externos (o time externo é baixa prioridade durante a recuperação).",
-                "Se uma mecânica de wipe começar enquanto alguém tem Prophetic Lancet, dá para ignorar e cancelar a mecânica de wipe imediatamente quebrando o centro do escudo."
+                "Se você morrer com o buff Lanceta Profética, precisa pegar o buff no plate de novo antes de quebrar os escudos externos (o time externo é baixa prioridade durante a recuperação).",
+                "Se uma mecânica de wipe começar enquanto alguém tem Lanceta Profética, dá para ignorar e cancelar a mecânica de wipe imediatamente quebrando o centro do escudo."
               ]
             },
             {
@@ -1001,7 +1001,7 @@
               "type": "callout",
               "variant": "example",
               "title": "Exemplo de Início de Dano",
-              "body": "Interno Esquerda tem 1 e 4 sobrando e precisa atirar em 2. Interno Direita tem 1 e 4 e precisa atirar em 2. Ambos confirmam que estão prontos, atiram em 2 e depois em 4. Ambos ganham “Prophetic Lancet” e “Player sees through a lens clearly”, permitindo atirar no olho central tipo lanterna por dentro (nota: atirar nos últimos 2 olhos rápido gera 6 Detain Drones em todo lugar). Ambos correm para fora e quebram os escudos externos que seus parceiros estavam seguindo o mais rápido possível (timer de 1 rotação completa)."
+              "body": "Interno Esquerda tem 1 e 4 sobrando e precisa atirar em 2. Interno Direita tem 1 e 4 e precisa atirar em 2. Ambos confirmam que estão prontos, atiram em 2 e depois em 4. Ambos ganham “Lanceta Profética” e “Player sees through a lens clearly”, permitindo atirar no olho central tipo lanterna por dentro (nota: atirar nos últimos 2 olhos rápido gera 6 Drones de Detenção em todo lugar). Ambos correm para fora e quebram os escudos externos que seus parceiros estavam seguindo o mais rápido possível (timer de 1 rotação completa)."
             },
             {
               "type": "image",
@@ -1021,7 +1021,7 @@
             },
             {
               "type": "paragraph",
-              "text": "Alguns segundos após começar o dano, quatro escudos cercam a Hydra (anti-barreira NÃO funciona — atire pelas frestas). O boss então invoca dois jogadores aleatoriamente para as salas da esquerda ou direita. Ads e a orbe de memory podem estar presentes lá dentro. Com Koregos primeiro, o laser de Koregos fica dentro e fora. Com Iatros primeiro, Diastole fica dentro e fora. Com Agraios primeiro, Variable Elimination fica apenas dentro."
+              "text": "Alguns segundos após começar o dano, quatro escudos cercam a Hidra (anti-barreira NÃO funciona — atire pelas frestas). O boss então invoca dois jogadores aleatoriamente para as salas da esquerda ou direita. Ads e a orbe de memory podem estar presentes lá dentro. Com Koregos primeiro, o laser de Koregos fica dentro e fora. Com Iatros primeiro, Diástole fica dentro e fora. Com Agraios primeiro, Eliminação de Variáveis fica apenas dentro."
             },
             {
               "type": "callout",
@@ -1040,7 +1040,7 @@
             },
             {
               "type": "paragraph",
-              "text": "Para estender o dano: fique dentro da luz após ser teleportado para sua sala e espere 6 olhos aparecerem no escudo. Quebre todos os 6 o mais rápido possível e depois destrua o olho central. Isso teleporta você de volta para fora e permite quebrar dois dos quatro escudos ao redor do boss. Se todos os quatro escudos forem quebrados pelos dois jogadores invocados, “Epoptes lenses crack” estende o dano em 15 segundos (e faz nascer 3 Detain Drones). Falhar na extensão exibe “Epoptes conceals a vulnerability” e o próximo time é puxado."
+              "text": "Para estender o dano: fique dentro da luz após ser teleportado para sua sala e espere 6 olhos aparecerem no escudo. Quebre todos os 6 o mais rápido possível e depois destrua o olho central. Isso teleporta você de volta para fora e permite quebrar dois dos quatro escudos ao redor do boss. Se todos os quatro escudos forem quebrados pelos dois jogadores invocados, “Epoptes lenses crack” estende o dano em 15 segundos (e faz nascer 3 Drones de Detenção). Falhar na extensão exibe “Epoptes conceals a vulnerability” e o próximo time é puxado."
             },
             {
               "type": "image",
@@ -1060,13 +1060,13 @@
       "id": "iatros",
       "index": "03",
       "name": "Iatros, Inward Turned",
-      "subtitle": "Ritmo de Diastole, Temporal Oculus & Escalada das Torres",
-      "bossType": "Wyvern",
+      "subtitle": "Ritmo de Diástole, Óculo Temporal & Escalada das Torres",
+      "bossType": "Serpe",
       "recommendedSlot": "3º Encontro",
-      "memoryGranted": "Diastole (com Suspend)",
-      "roleSplit": "3 Atiradores de Torre / 1 Escalador / 2 Depositadores de Chronon",
+      "memoryGranted": "Diástole (com Suspend)",
+      "roleSplit": "3 Atiradores de Torre / 1 Escalador / 2 Depositadores de Cronon",
       "heroArt": "./art/boss-iatros.png",
-      "summary": "Este boss Wyvern recebe pouco dano crítico. Um time de 3 atira nas torres em sincronia com Diastole para construir plataformas para 1 escalador (que também faz as calls), enquanto 2 jogadores depositam Chronons coloridos na Hourglass em uma ordem repetitiva.",
+      "summary": "Este boss Serpe recebe pouco dano crítico. Um time de 3 atira nas torres em sincronia com Diástole para construir plataformas para 1 escalador (que também faz as calls), enquanto 2 jogadores depositam Cronons coloridos na Ampulheta em uma ordem repetitiva.",
       "banes": [
         {
           "name": "Hobgoblin",
@@ -1077,11 +1077,11 @@
           "effect": "Shock"
         },
         {
-          "name": "Imp Swarm (Hourglass)",
+          "name": "Imp Swarm (Ampulheta)",
           "effect": "Campo de Stasis"
         },
         {
-          "name": "Harpy",
+          "name": "Harpia",
           "effect": "Zealous"
         }
       ],
@@ -1096,14 +1096,14 @@
         },
         {
           "role": "Supers & Mods de Resistência",
-          "items": "Ward of Dawn (Bubble) para curta distância (bloqueia mecânicas de memory), ou Well of Radiance para longa distância. Blade Barrage e supers de burst funcionam muito bem. Duplo Void Resist + Concussive Dampener; Arc Resist ajuda o escalador."
+          "items": "Proteção da Aurora (Bolha) para curta distância (bloqueia mecânicas de memory), ou Poço do Resplendor para longa distância. Barragem de Lâminas e supers de burst funcionam muito bem. Duplo Void Resist + Concussive Dampener; Arc Resist ajuda o escalador."
         }
       ],
       "phases": [
         {
           "id": "setup",
           "tabLabel": "Preparação",
-          "title": "Notas Iniciais e Mecânica de Diastole",
+          "title": "Notas Iniciais e Mecânica de Diástole",
           "blocks": [
             {
               "type": "image",
@@ -1113,13 +1113,13 @@
             {
               "type": "callout",
               "variant": "info",
-              "title": "Nova Mecânica do Boss: Diastole",
-              "body": "Diastole exibe um conjunto de 4 caixas no topo da tela. Se você estiver no chão quando chegar em 4, você é lançado para cima e suspenso por alguns segundos. Continue pulando quando a 4ª batida estiver chegando para evitar o suspend."
+              "title": "Nova Mecânica do Boss: Diástole",
+              "body": "Diástole exibe um conjunto de 4 caixas no topo da tela. Se você estiver no chão quando chegar em 4, você é lançado para cima e suspenso por alguns segundos. Continue pulando quando a 4ª batida estiver chegando para evitar o suspend."
             },
             {
               "type": "image",
               "imgIndex": 51,
-              "caption": "Indicador de 4 caixas de Diastole no topo da tela."
+              "caption": "Indicador de 4 caixas de Diástole no topo da tela."
             },
             {
               "type": "callout",
@@ -1132,59 +1132,59 @@
         {
           "id": "phase-1",
           "tabLabel": "Fase 1",
-          "title": "Iniciando o Encontro: Ordem dos Chronons & Hourglass",
+          "title": "Iniciando o Encontro: Ordem dos Cronons & Ampulheta",
           "blocks": [
             {
               "type": "paragraph",
-              "text": "Objetivo principal: Descobrir a ordem de depósito dos Chronons e encher a Hourglass."
+              "text": "Objetivo principal: Descobrir a ordem de depósito dos Cronons e encher a Ampulheta."
             },
             {
               "type": "paragraph",
-              "text": "Note imediatamente a grande orbe transparente com um anel giratório — essa é a Hourglass. Ao lado dela fica uma das torres com uma poça Vex no chão chamada “Temporal Oculus.” Ficar nessa poça concede o buff Temporal Oculus, permitindo ver a cor exigida pela Hourglass (Vermelho, Branco ou Azul)."
+              "text": "Note imediatamente a grande orbe transparente com um anel giratório — essa é a Ampulheta. Ao lado dela fica uma das torres com uma poça Vex no chão chamada “Óculo Temporal.” Ficar nessa poça concede o buff Óculo Temporal, permitindo ver a cor exigida pela Ampulheta (Vermelho, Branco ou Azul)."
             },
             {
               "type": "image",
               "imgIndex": 52,
-              "caption": "Checando a poça de Temporal Oculus do topo mostrando Azul."
+              "caption": "Checando a poça de Óculo Temporal do topo mostrando Azul."
             },
             {
               "type": "list",
               "ordered": false,
               "items": [
-                "Você pode coletar o Oculus perto da área de spawn antes de iniciar o encontro.",
-                "Vocês têm apenas 4 poças de Oculus no total — só precisam de 2, então não desperdicem."
+                "Você pode coletar o Óculo perto da área de spawn antes de iniciar o encontro.",
+                "Vocês têm apenas 4 poças de Óculo no total — só precisam de 2, então não desperdicem."
               ]
             },
             {
               "type": "image",
               "imgIndex": 53,
-              "caption": "Hourglass vazia."
+              "caption": "Ampulheta vazia."
             },
             {
               "type": "image",
               "imgIndex": 54,
-              "caption": "Hourglass cheia."
+              "caption": "Ampulheta cheia."
             },
             {
               "type": "paragraph",
-              "text": "Divida-se em 3 duplas. Cada dupla vai até uma torre matar Minotaurs (“Time's Burden”), que dropam Chronons Antimony (Branco), Cobalt (Azul) ou Cinnabar (Vermelho). Anote qual torre gera qual cor (topo, meio ou baixo) — esses locais de spawn ficam fixos na Fase 2. Os dois jogadores pegam seus Chronons e voltam para a bandeira/Hourglass (6 Chronons segurados no total, 2 de cada cor)."
+              "text": "Divida-se em 3 duplas. Cada dupla vai até uma torre matar Minotauroos (“Time's Burden”), que dropam Cronons Antimônio (Branco), Cobalto (Azul) ou Cinábrio (Vermelho). Anote qual torre gera qual cor (topo, meio ou baixo) — esses locais de spawn ficam fixos na Fase 2. Os dois jogadores pegam seus Cronons e voltam para a bandeira/Ampulheta (6 Cronons segurados no total, 2 de cada cor)."
             },
             {
               "type": "paragraph",
-              "text": "Leia a cor inicial com Temporal Oculus e essa dupla pula junta na Hourglass. Você pode depositar no máximo 5 Chronons de uma vez (o jogo bloqueia depositar todos os 6 de uma só cor para obrigar você a descobrir a ordem). Se um jogador perder a janela apertada: ou vocês recebem “Chronons misaligned” (inofensivo, sigam para a próxima cor) ou ele morre. Dá para depositar mais de 2 de uma vez com a próxima dupla para recuperar. Use uma segunda poça de Oculus para ler a próxima cor."
+              "text": "Leia a cor inicial com Óculo Temporal e essa dupla pula junta na Ampulheta. Você pode depositar no máximo 5 Cronons de uma vez (o jogo bloqueia depositar todos os 6 de uma só cor para obrigar você a descobrir a ordem). Se um jogador perder a janela apertada: ou vocês recebem “Cronons misaligned” (inofensivo, sigam para a próxima cor) ou ele morre. Dá para depositar mais de 2 de uma vez com a próxima dupla para recuperar. Use uma segunda poça de Óculo para ler a próxima cor."
             },
             {
               "type": "callout",
               "variant": "example",
               "title": "Exemplo de Ordem: RBW",
-              "body": "Vermelho é o primeiro — o time Vermelho deposita 2, checa o Oculus e vê que Azul é o próximo. Azul deposita 2, deixando Branco como única cor restante. Branco deposita 2. A ordem repetitiva é RBW (Vermelho → Azul → Branco → Vermelho...). Quando encher, atire no diamante/oráculo Vex debaixo da Hourglass para iniciar a Fase 2."
+              "body": "Vermelho é o primeiro — o time Vermelho deposita 2, checa o Óculo e vê que Azul é o próximo. Azul deposita 2, deixando Branco como única cor restante. Branco deposita 2. A ordem repetitiva é RBW (Vermelho → Azul → Branco → Vermelho...). Quando encher, atire no diamante/oráculo Vex debaixo da Ampulheta para iniciar a Fase 2."
             },
             {
               "type": "list",
               "ordered": false,
               "items": [
                 "Se aparecer “Neomutation,” atire no diamante antes que chegue a 0 ou é wipe.",
-                "Se você NÃO está no time de Chronon na Fase 2, tente não segurar um Chronon após o depósito inicial — isso desacelera o spawn dos Minotaurs."
+                "Se você NÃO está no time de Cronon na Fase 2, tente não segurar um Cronon após o depósito inicial — isso desacelera o spawn dos Minotauroos."
               ]
             }
           ]
@@ -1196,23 +1196,23 @@
           "blocks": [
             {
               "type": "paragraph",
-              "text": "Objetivo principal: O time da torre atira no ritmo de Diastole em uma combinação específica para gerar plataformas para o escalador. Repita três vezes para iniciar o dano."
+              "text": "Objetivo principal: O time da torre atira no ritmo de Diástole em uma combinação específica para gerar plataformas para o escalador. Repita três vezes para iniciar o dano."
             },
             {
               "type": "heading",
               "level": 3,
-              "text": "Time de Chronon (2 Jogadores)"
+              "text": "Time de Cronon (2 Jogadores)"
             },
             {
               "type": "paragraph",
-              "text": "Continue pulando com Chronons na Hourglass na ordem repetitiva da Fase 1. O spawn de Minotaurs cai para um por área. Alternar depósitos funciona melhor (ex.: para RBW: Jogador 1 faz R, W, B, R, W, B; Jogador 2 faz B, R, W, B, R, W)."
+              "text": "Continue pulando com Cronons na Ampulheta na ordem repetitiva da Fase 1. O spawn de Minotauroos cai para um por área. Alternar depósitos funciona melhor (ex.: para RBW: Jogador 1 faz R, W, B, R, W, B; Jogador 2 faz B, R, W, B, R, W)."
             },
             {
               "type": "list",
               "ordered": false,
               "items": [
-                "Toda vez que Diastole chega em 4, um Chronon é removido da Hourglass. Não desperdice depósitos quando ela estiver cheia.",
-                "Se o time da torre errar o tiro (“Chronons dissipate due to instability”), isso também drena um Chronon."
+                "Toda vez que Diástole chega em 4, um Cronon é removido da Ampulheta. Não desperdice depósitos quando ela estiver cheia.",
+                "Se o time da torre errar o tiro (“Cronons dissipate due to instability”), isso também drena um Cronon."
               ]
             },
             {
@@ -1222,7 +1222,7 @@
             },
             {
               "type": "paragraph",
-              "text": "Quando a Fase 2 começar, canisters de Chronon aparecem em um plate aleatório — esse é o seu plate inicial e primeira call. Garanta que você NÃO pegue buff de plate (se pegar, pule do mapa ou troque com um aliado da torre)."
+              "text": "Quando a Fase 2 começar, canisters de Cronon aparecem em um plate aleatório — esse é o seu plate inicial e primeira call. Garanta que você NÃO pegue buff de plate (se pegar, pule do mapa ou troque com um aliado da torre)."
             },
             {
               "type": "table",
@@ -1233,17 +1233,17 @@
               ],
               "rows": [
                 [
-                  "Azul (Cobalt)",
+                  "Azul (Cobalto)",
                   "Topo",
                   "Areia sobe"
                 ],
                 [
-                  "Branco (Antimony)",
+                  "Branco (Antimônio)",
                   "Meio",
                   "Areia sobe e desce"
                 ],
                 [
-                  "Vermelho (Cinnabar)",
+                  "Vermelho (Cinábrio)",
                   "Baixo",
                   "Areia desce"
                 ]
@@ -1273,7 +1273,7 @@
                 "Se os enxames de Imps sobrecarregarem você, deixe o primeiro grupo vivo; isso impede que os enxames das plataformas 2 e 3 nasçam.",
                 "Suba e colete o nó Vex na 3ª plataforma ANTES de o próximo conjunto nascer. Chame a próxima combinação APÓS coletar o nó.",
                 "O nó Vex usa reset de interação estilo Trials: tomar dano reseta a barra de interação. Esconda-se atrás dos canisters enquanto interage.",
-                "Coletar o nó Vex concede brevemente Temporal Oculus."
+                "Coletar o nó Vex concede brevemente Óculo Temporal."
               ]
             },
             {
@@ -1306,17 +1306,17 @@
               ],
               "rows": [
                 [
-                  "Cyclical Temporality",
+                  "Temporalidade Cíclica",
                   "Plate do spawn",
                   "Torre mais alta (à direita do spawn olhando para o boss)"
                 ],
                 [
-                  "Absolute Temporality",
+                  "Temporalidade Absoluta",
                   "Plate do meio",
-                  "Torre do meio (perto da Hourglass, à esquerda do spawn olhando para o boss)"
+                  "Torre do meio (perto da Ampulheta, à esquerda do spawn olhando para o boss)"
                 ],
                 [
-                  "Constant Temporality",
+                  "Temporalidade Constante",
                   "Plate mais baixo",
                   "Torre mais baixa (pilar central olhando para o boss a partir do spawn)"
                 ]
@@ -1325,36 +1325,36 @@
             {
               "type": "image",
               "imgIndex": 58,
-              "caption": "Cyclical Temporality — plate do spawn."
+              "caption": "Temporalidade Cíclica — plate do spawn."
             },
             {
               "type": "image",
               "imgIndex": 59,
-              "caption": "Cyclical Temporality — torre mais alta."
+              "caption": "Temporalidade Cíclica — torre mais alta."
             },
             {
               "type": "image",
               "imgIndex": 60,
-              "caption": "Absolute Temporality — plate do meio."
+              "caption": "Temporalidade Absoluta — plate do meio."
             },
             {
               "type": "image",
               "imgIndex": 61,
-              "caption": "Absolute Temporality — torre do meio."
+              "caption": "Temporalidade Absoluta — torre do meio."
             },
             {
               "type": "image",
               "imgIndex": 62,
-              "caption": "Constant Temporality — plate mais baixo."
+              "caption": "Temporalidade Constante — plate mais baixo."
             },
             {
               "type": "image",
               "imgIndex": 63,
-              "caption": "Constant Temporality — torre mais baixa."
+              "caption": "Temporalidade Constante — torre mais baixa."
             },
             {
               "type": "paragraph",
-              "text": "Vá para o seu plate designado após o depósito inicial da Fase 1 (os plates ficam inativos até a Fase 2). Pegue seu buff, saia do plate e localize sua torre. Atirar na torre errada mostra imune. Concluir um conjunto de torre com sucesso reseta o timer do seu buff — e pode TROCAR seu buff de Temporality!"
+              "text": "Vá para o seu plate designado após o depósito inicial da Fase 1 (os plates ficam inativos até a Fase 2). Pegue seu buff, saia do plate e localize sua torre. Atirar na torre errada mostra imune. Concluir um conjunto de torre com sucesso reseta o timer do seu buff — e pode TROCAR seu buff de Temporalidade!"
             },
             {
               "type": "callout",
@@ -1364,12 +1364,12 @@
             },
             {
               "type": "paragraph",
-              "text": "Os três jogadores precisam atirar na posição de sua torre simultaneamente na 4ª batida de Diastole (“3, 2, 1, ATIRA”). Pule e atire ao mesmo tempo para evitar ser suspenso. No tempo certo transforma a caixa em um diamante; cedo ou tarde demais gera uma nuvem vermelha. Designe um jogador para avisar “atira nessa” ou “atira na próxima”. NÃO fique espamando uma caixa — atirar errado ou faltar um atirador drena a Hourglass."
+              "text": "Os três jogadores precisam atirar na posição de sua torre simultaneamente na 4ª batida de Diástole (“3, 2, 1, ATIRA”). Pule e atire ao mesmo tempo para evitar ser suspenso. No tempo certo transforma a caixa em um diamante; cedo ou tarde demais gera uma nuvem vermelha. Designe um jogador para avisar “atira nessa” ou “atira na próxima”. NÃO fique espamando uma caixa — atirar errado ou faltar um atirador drena a Ampulheta."
             },
             {
               "type": "image",
               "imgIndex": 64,
-              "caption": "Atirando em “Top” na torre Constant no tempo de Diastole."
+              "caption": "Atirando em “Top” na torre Constant no tempo de Diástole."
             },
             {
               "type": "image",
@@ -1379,7 +1379,7 @@
             {
               "type": "image",
               "imgIndex": 66,
-              "caption": "Tiro cedo ou tarde demais — nuvem vermelha aparece e drena a Hourglass."
+              "caption": "Tiro cedo ou tarde demais — nuvem vermelha aparece e drena a Ampulheta."
             }
           ]
         },
@@ -1390,11 +1390,11 @@
           "blocks": [
             {
               "type": "paragraph",
-              "text": "Objetivo principal: Matar o boss, evitar a mecânica de memory e completar a Hourglass se necessário. Assim que o escalador pega o nó na 3ª plataforma, o dano começa com “Inimical dark matter disorders radiolaria.” O dano começa diretamente no plate onde o escalador iniciou."
+              "text": "Objetivo principal: Matar o boss, evitar a mecânica de memory e completar a Ampulheta se necessário. Assim que o escalador pega o nó na 3ª plataforma, o dano começa com “Inimical dark matter disorders radiolaria.” O dano começa diretamente no plate onde o escalador iniciou."
             },
             {
               "type": "paragraph",
-              "text": "Time de Chronon: cheque a Hourglass imediatamente. Se estiver abaixo da metade, esteja pronto para depositar 1 Chronon extra para evitar wipe. O boss segue um de três caminhos dependendo do spawn:"
+              "text": "Time de Cronon: cheque a Ampulheta imediatamente. Se estiver abaixo da metade, esteja pronto para depositar 1 Cronon extra para evitar wipe. O boss segue um de três caminhos dependendo do spawn:"
             },
             {
               "type": "list",
@@ -1407,7 +1407,7 @@
             },
             {
               "type": "paragraph",
-              "text": "A orbe de memory aparece acima e atrás do boss. Na ordem recomendada, Detain Drones nascem em grupos de 3 toda vez que Diastole reseta. Colocar uma Ward of Dawn (Bubble) diretamente no plate ajuda a mantê-los fora."
+              "text": "A orbe de memory aparece acima e atrás do boss. Na ordem recomendada, Drones de Detenção nascem em grupos de 3 toda vez que Diástole reseta. Colocar uma Proteção da Aurora (Bolha) diretamente no plate ajuda a mantê-los fora."
             },
             {
               "type": "image",
@@ -1418,15 +1418,15 @@
               "type": "list",
               "ordered": false,
               "items": [
-                "Se Neomutation começar, pule com o próximo Chronon da ordem na Hourglass para evitar wipe.",
-                "Se não der one-phase, volte às duplas/trios enchendo a Hourglass. A ordem reseta para o INÍCIO independentemente do que foi depositado antes (e continua a mesma ordem)."
+                "Se Neomutation começar, pule com o próximo Cronon da ordem na Ampulheta para evitar wipe.",
+                "Se não der one-phase, volte às duplas/trios enchendo a Ampulheta. A ordem reseta para o INÍCIO independentemente do que foi depositado antes (e continua a mesma ordem)."
               ]
             },
             {
               "type": "callout",
               "variant": "bug",
-              "title": "Hourglass Recusa Todas as 3 Cores",
-              "body": "Um bug incomum pode fazer a Hourglass recusar todas as 3 cores. Se isso acontecer, apenas dê wipe."
+              "title": "Ampulheta Recusa Todas as 3 Cores",
+              "body": "Um bug incomum pode fazer a Ampulheta recusar todas as 3 cores. Se isso acontecer, apenas dê wipe."
             }
           ]
         }
@@ -1436,39 +1436,39 @@
       "id": "koregos",
       "index": "04",
       "name": "Koregos, Fractured In Time",
-      "subtitle": "Banishment, Temporal Locus, 3 Failed Experiments & Escalada Final",
+      "subtitle": "Banimento, Locus Temporal, 3 Experimentos Falhos & Escalada Final",
       "bossType": "Boss de Cenário",
       "recommendedSlot": "4º Encontro (Boss Final)",
       "memoryGranted": "Laser de Koregos (ao iniciar a raid)",
       "roleSplit": "2 Internos (por fase) / 4 Externos (Time de Caixas)",
       "heroArt": "./art/boss-koregos.png",
-      "summary": "Um enorme encontro final em várias fases onde toda a esfera central é área de crítico. Limpe o Banishment, entre na sala ligada ao Temporal Locus ativo, derrote cada Failed Experiment na ordem dos encontros da sua raid e sobreviva a todas as Fading Memories durante o DPS de longa distância da Fase 3 e a Fase Final.",
+      "summary": "Um enorme encontro final em várias fases onde toda a esfera central é área de crítico. Limpe o Banimento, entre na sala ligada ao Locus Temporal ativo, derrote cada Experimento Falho na ordem dos encontros da sua raid e sobreviva a todas as Memórias Esmaecentes durante o DPS de longa distância da Fase 3 e a Fase Final.",
       "banes": [
         {
-          "name": "Epoptes, Failed Experiment",
+          "name": "Epoptes, Experimento Falho",
           "effect": "Meteor"
         },
         {
-          "name": "Iatros, Failed Experiment",
+          "name": "Iatros, Experimento Falho",
           "effect": "Meteor"
         },
         {
-          "name": "Agraios, Failed Experiment",
+          "name": "Agraios, Experimento Falho",
           "effect": "Meteor"
         },
         {
-          "name": "Time's Burden (Wyvern)",
+          "name": "Time's Burden (Serpe)",
           "effect": "Hypernova"
         }
       ],
       "loadouts": [
         {
           "role": "Dano (Toda a Hitbox é Crítico)",
-          "items": "O que você quiser — a esfera central inteira é crítico. No momento em que escrevo, a rotação “Good Shout + Heirloom” é muito forte. Well of Radiance e/ou Ward of Dawn ajudam."
+          "items": "O que você quiser — a esfera central inteira é crítico. No momento em que escrevo, a rotação “Good Shout + Heirloom” é muito forte. Poço do Resplendor e/ou Proteção da Aurora ajudam."
         },
         {
           "role": "Aviso de Debuff",
-          "items": "Tether NÃO aplica debuff em Koregos (boss de cenário, igual a Zoetic Lockset em Sundered Doctrine). Fafnir, Tractor Cannon e Bubble ainda funcionam."
+          "items": "Âncora NÃO aplica debuff em Koregos (boss de cenário, igual a Zoetic Lockset em Sundered Doctrine). Fafnir, Tractor Cannon e Bubble ainda funcionam."
         },
         {
           "role": "Modificador Phase Limit",
@@ -1479,7 +1479,7 @@
         {
           "id": "setup",
           "tabLabel": "Preparação",
-          "title": "Iniciando o Encontro: Banishment & Primeiro Locus",
+          "title": "Iniciando o Encontro: Banimento & Primeiro Locus",
           "blocks": [
             {
               "type": "image",
@@ -1488,17 +1488,17 @@
             },
             {
               "type": "paragraph",
-              "text": "Objetivo principal: Limpar o Banishment, pegar seu buff e quebrar o Temporal Locus."
+              "text": "Objetivo principal: Limpar o Banimento, pegar seu buff e quebrar o Locus Temporal."
             },
             {
               "type": "list",
               "ordered": false,
               "items": [
                 "3 portas triangulares ao redor da arena: fechada mostra quadrados Vex subindo; aberta mostra espaço aberto estrelado.",
-                "3 “galhos” no meio conectam à estrutura principal, abrigando o cristal verde Temporal Locus e um canister vazio por galho.",
+                "3 “galhos” no meio conectam à estrutura principal, abrigando o cristal verde Locus Temporal e um canister vazio por galho.",
                 "1 canister colorido por cor ao redor do mapa: abaixo/direita do spawn = Azul; mais à esquerda = Vermelho; em frente ao spawn = Branco (ignorado bem no início).",
                 "Atrás do canister Branco há uma plataforma com 3 plates — ignore até a Fase 3.",
-                "Ao lado do canister Vermelho fica a Hourglass (começa com 2 Chronons já dentro).",
+                "Ao lado do canister Vermelho fica a Ampulheta (começa com 2 Cronons já dentro).",
                 "O chão e as asas do boss são totalmente sólidos e dá para andar sobre eles."
               ]
             },
@@ -1510,21 +1510,21 @@
             {
               "type": "image",
               "imgIndex": 70,
-              "caption": "Local da Hourglass ao lado do canister Vermelho."
+              "caption": "Local da Ampulheta ao lado do canister Vermelho."
             },
             {
               "type": "paragraph",
-              "text": "Quando o encontro começar, um galho gera um Temporal Locus verde com um feixe conectando à porta mais próxima — essa porta é a ÚNICA que importa. A barra “Worldline Stability” aparece na sua área de buffs e funciona como seu cronômetro."
+              "text": "Quando o encontro começar, um galho gera um Locus Temporal verde com um feixe conectando à porta mais próxima — essa porta é a ÚNICA que importa. A barra “Estabilidade da Linha de Mundo” aparece na sua área de buffs e funciona como seu cronômetro."
             },
             {
               "type": "image",
               "imgIndex": 71,
-              "caption": "Cristal Temporal Locus com feixe apontando para a porta ativa."
+              "caption": "Cristal Locus Temporal com feixe apontando para a porta ativa."
             },
             {
               "type": "image",
               "imgIndex": 72,
-              "caption": "Barra de cronômetro Worldline Stability."
+              "caption": "Barra de cronômetro Estabilidade da Linha de Mundo."
             },
             {
               "type": "callout",
@@ -1534,7 +1534,7 @@
             },
             {
               "type": "paragraph",
-              "text": "Conforme Worldline Stability cai, o boss escolhe 2 jogadores aleatoriamente para “excluir da realidade” com um debuff “Banishment” de 30 segundos e abre uma das 3 portas."
+              "text": "Conforme Estabilidade da Linha de Mundo cai, o boss escolhe 2 jogadores aleatoriamente para “excluir da realidade” com um debuff “Banimento” de 30 segundos e abre uma das 3 portas."
             },
             {
               "type": "image",
@@ -1549,11 +1549,11 @@
             {
               "type": "image",
               "imgIndex": 75,
-              "caption": "Indicador do debuff Banishment."
+              "caption": "Indicador do debuff Banimento."
             },
             {
               "type": "paragraph",
-              "text": "Se uma porta SEM o Locus abrir, pegue UM cubo no meio para limpar o Banishment. Quando ambos os jogadores banidos limparem, a próxima dupla é banida. Se a porta COM o Locus abrir, ambos os jogadores banidos entram na sala — isso limpa o Banishment e fecha a porta atrás deles. A ordem dos encontros define qual sala aparece primeiro (começar diretamente por Koregos randomiza a ordem das salas a cada wipe)."
+              "text": "Se uma porta SEM o Locus abrir, pegue UM cubo no meio para limpar o Banimento. Quando ambos os jogadores banidos limparem, a próxima dupla é banida. Se a porta COM o Locus abrir, ambos os jogadores banidos entram na sala — isso limpa o Banimento e fecha a porta atrás deles. A ordem dos encontros define qual sala aparece primeiro (começar diretamente por Koregos randomiza a ordem das salas a cada wipe)."
             },
             {
               "type": "image",
@@ -1564,7 +1564,7 @@
               "type": "callout",
               "variant": "bug",
               "title": "Recuperação de Cubo Faltando",
-              "body": "Se alguém pegou um cubo extra sem querer e você não encontra um enquanto está banido, entre em qualquer porta aberta para limpar o Banishment, mate o Cyclops lá dentro e saia pela porta dos fundos."
+              "body": "Se alguém pegou um cubo extra sem querer e você não encontra um enquanto está banido, entre em qualquer porta aberta para limpar o Banimento, mate o Ciclope lá dentro e saia pela porta dos fundos."
             },
             {
               "type": "heading",
@@ -1573,11 +1573,11 @@
             },
             {
               "type": "paragraph",
-              "text": "Externo: Mate todos os Cyclops, priorizando o que guarda a porta ligada ao Locus (ele mantém o time interno trancado lá dentro)."
+              "text": "Externo: Mate todos os Ciclopesss, priorizando o que guarda a porta ligada ao Locus (ele mantém o time interno trancado lá dentro)."
             },
             {
               "type": "paragraph",
-              "text": "Interno (Agraios): Suba pelo lado esquerdo da colina evitando Variable Elimination. Um ou ambos os jogadores podem pegar o buff de plate de ativação solo na esquerda. Mate o Cyclops no topo da colina para abrir a porta de saída (assim que o Cyclops de fora também morrer). Quando todos os banimentos forem limpos, um enxame de Imps chamado “Harbinger of Burdens” nasce (pode ser ignorado na Preparação; matá-lo faz nascer uma Wyvern Time's Burden lá fora)."
+              "text": "Interno (Agraios): Suba pelo lado esquerdo da colina evitando Eliminação de Variáveis. Um ou ambos os jogadores podem pegar o buff de plate de ativação solo na esquerda. Mate o Ciclope no topo da colina para abrir a porta de saída (assim que o Ciclope de fora também morrer). Quando todos os banimentos forem limpos, um enxame de Imps chamado “Harbinger of Burdens” nasce (pode ser ignorado na Preparação; matá-lo faz nascer uma Serpe Time's Burden lá fora)."
             },
             {
               "type": "image",
@@ -1586,12 +1586,12 @@
             },
             {
               "type": "paragraph",
-              "text": "Saia de volta para a arena principal. Quem estiver com o buff Temporality olha para cima no Temporal Locus e interage (“Destroy temporal locus”). Ficar mais para trás com visão limpa do meio ajuda no ângulo estranho de interação. Destruí-lo concede “Bound to Worldline” e acelera a queda de Worldline Stability."
+              "text": "Saia de volta para a arena principal. Quem estiver com o buff Temporalidade olha para cima no Locus Temporal e interage (“Destroy temporal locus”). Ficar mais para trás com visão limpa do meio ajuda no ângulo estranho de interação. Destruí-lo concede “Bound to Worldline” e acelera a queda de Estabilidade da Linha de Mundo."
             },
             {
               "type": "image",
               "imgIndex": 78,
-              "caption": "Interagindo com o Temporal Locus para quebrá-lo."
+              "caption": "Interagindo com o Locus Temporal para quebrá-lo."
             },
             {
               "type": "image",
@@ -1600,33 +1600,33 @@
             },
             {
               "type": "paragraph",
-              "text": "Com 20% de Worldline Stability, a orbe de memory aparece (Agraios = Variable Elimination). Esconda-se dela e anote a cor exibida nos três canisters dos galhos — todos acendem com a MESMA cor. Lembre-se dessa cor para a Fase 1 e espere Worldline Stability acabar."
+              "text": "Com 20% de Estabilidade da Linha de Mundo, a orbe de memory aparece (Agraios = Eliminação de Variáveis). Esconda-se dela e anote a cor exibida nos três canisters dos galhos — todos acendem com a MESMA cor. Lembre-se dessa cor para a Fase 1 e espere Estabilidade da Linha de Mundo acabar."
             },
             {
               "type": "image",
               "imgIndex": 80,
-              "caption": "Todos os 3 canisters dos galhos brilhando em Branco com 20% de Worldline Stability."
+              "caption": "Todos os 3 canisters dos galhos brilhando em Branco com 20% de Estabilidade da Linha de Mundo."
             }
           ]
         },
         {
           "id": "phase-1",
           "tabLabel": "Fase 1",
-          "title": "Fase 1: Failed Experiment de Agraios & Dano",
+          "title": "Fase 1: Experimento Falho de Agraios & Dano",
           "blocks": [
             {
               "type": "paragraph",
-              "text": "Objetivo principal: Depositar Chronons, completar o minigame de Agraios, matar o Failed Experiment e causar dano em Koregos."
+              "text": "Objetivo principal: Depositar Cronons, completar o minigame de Agraios, matar o Experimento Falho e causar dano em Koregos."
             },
             {
               "type": "callout",
               "variant": "info",
-              "title": "Worldline Stability & Alinhamento",
-              "body": "Worldline Stability é o seu tempo TOTAL para esta fase, INCLUINDO o dano — comece mais rápido para ter mais tempo de DPS. Quando a estabilidade acaba, vocês resetam na bandeira (a menos que Phase Limit esteja ativo com relógio contínuo de 15 minutos). Fichas de revive NÃO resetam. Interaja com o canister da cor correspondente da Preparação (“Align”). Se disser “Locked,” ou já está alinhado, a fase não começou ou Time's Burden (Wyvern) está vivo (mate a Wyvern para realinhar se precisar)."
+              "title": "Estabilidade da Linha de Mundo & Alinhamento",
+              "body": "Estabilidade da Linha de Mundo é o seu tempo TOTAL para esta fase, INCLUINDO o dano — comece mais rápido para ter mais tempo de DPS. Quando a estabilidade acaba, vocês resetam na bandeira (a menos que Phase Limit esteja ativo com relógio contínuo de 15 minutos). Fichas de revive NÃO resetam. Interaja com o canister da cor correspondente da Preparação (“Align”). Se disser “Locked,” ou já está alinhado, a fase não começou ou Time's Burden (Serpe) está vivo (mate a Serpe para realinhar se precisar)."
             },
             {
               "type": "paragraph",
-              "text": "As calls de Banishment seguem EXATAMENTE a mesma ordem da Preparação. Lembre-se: o externo pega apenas UM cubo por jogador; o interno pega ZERO cubos."
+              "text": "As calls de Banimento seguem EXATAMENTE a mesma ordem da Preparação. Lembre-se: o externo pega apenas UM cubo por jogador; o interno pega ZERO cubos."
             },
             {
               "type": "heading",
@@ -1635,16 +1635,16 @@
             },
             {
               "type": "paragraph",
-              "text": "Pegue seu único cubo quando for banido e mate todos os Cyclops que guardam as portas. Quando o time interno matar seu enxame de Imps, uma Wyvern Time's Burden nasce lá fora — mate-a e colete os Chronons (se não dropar nenhum, você ainda não alinhou em uma cor). Deposite todos os 4 Chronons na Hourglass à esquerda (cor errada mata você) e atire imediatamente no diamante embaixo para iniciar o minigame interno."
+              "text": "Pegue seu único cubo quando for banido e mate todos os Ciclopesss que guardam as portas. Quando o time interno matar seu enxame de Imps, uma Serpe Time's Burden nasce lá fora — mate-a e colete os Cronons (se não dropar nenhum, você ainda não alinhou em uma cor). Deposite todos os 4 Cronons na Ampulheta à esquerda (cor errada mata você) e atire imediatamente no diamante embaixo para iniciar o minigame interno."
             },
             {
               "type": "image",
               "imgIndex": 81,
-              "caption": "Enchendo a Hourglass e atirando no diamante embaixo para iniciar o minigame interno."
+              "caption": "Enchendo a Ampulheta e atirando no diamante embaixo para iniciar o minigame interno."
             },
             {
               "type": "paragraph",
-              "text": "Wyverns extras nascem depois disso, embora Agraios raramente precise de mais Chronons a menos que a Hourglass esvazie antes de o interno terminar. A Hourglass só habilita o minigame — ela NÃO aumenta o tempo da fase. Quando o interno sair e abrir o Temporal Locus, atire na parte interna do cristal para iniciar o dano."
+              "text": "Serpes extras nascem depois disso, embora Agraios raramente precise de mais Cronons a menos que a Ampulheta esvazie antes de o interno terminar. A Ampulheta só habilita o minigame — ela NÃO aumenta o tempo da fase. Quando o interno sair e abrir o Locus Temporal, atire na parte interna do cristal para iniciar o dano."
             },
             {
               "type": "heading",
@@ -1659,7 +1659,7 @@
             },
             {
               "type": "paragraph",
-              "text": "Suba a colina, mate o Cyclops e mate o enxame de Imps à esquerda para fazer nascer Wyverns Time's Burden lá fora. Espere perto da base da colina evitando Variable Elimination. Quando o externo encher e atirar na Hourglass, 3 olhos de Epoptes aparecem na borda logo abaixo de Agraios. Quem tem o buff chama o olho aceso (Left, Middle ou Right); o parceiro sem buff atira nele. Repita para os 3."
+              "text": "Suba a colina, mate o Ciclope e mate o enxame de Imps à esquerda para fazer nascer Serpes Time's Burden lá fora. Espere perto da base da colina evitando Eliminação de Variáveis. Quando o externo encher e atirar na Ampulheta, 3 olhos de Epoptes aparecem na borda logo abaixo de Agraios. Quem tem o buff chama o olho aceso (Left, Middle ou Right); o parceiro sem buff atira nele. Repita para os 3."
             },
             {
               "type": "image",
@@ -1668,12 +1668,12 @@
             },
             {
               "type": "paragraph",
-              "text": "Quebrar os 3 olhos concede “Undoing of Agraios,” permitindo matar “Agraios, Failed Experiment” na colina (pouca vida; pesada/especial derruba rápido). Quem der o golpe final recebe o buff Temporality (tudo bem, só significa que não pode atirar na parte interna do Locus lá fora). Corra pela porta dos fundos, quebre o Temporal Locus ligado com Temporality e faça um jogador sem buff atirar dentro para começar o dano."
+              "text": "Quebrar os 3 olhos concede “Undoing of Agraios,” permitindo matar “Agraios, Experimento Falho” na colina (pouca vida; pesada/especial derruba rápido). Quem der o golpe final recebe o buff Temporalidade (tudo bem, só significa que não pode atirar na parte interna do Locus lá fora). Corra pela porta dos fundos, quebre o Locus Temporal ligado com Temporalidade e faça um jogador sem buff atirar dentro para começar o dano."
             },
             {
               "type": "image",
               "imgIndex": 83,
-              "caption": "Boss Agraios, Failed Experiment."
+              "caption": "Boss Agraios, Experimento Falho."
             },
             {
               "type": "image",
@@ -1687,7 +1687,7 @@
             },
             {
               "type": "paragraph",
-              "text": "Descarregue dano na enorme esfera central — toda a hitbox é crítico. Bubble + curta distância são recomendados (Tether NÃO enfraquece Koregos). A orbe de memory do PRÓXIMO failed experiment aparece (Detain Drones de Epoptes na ordem recomendada; Variable Elimination se Agraios for o próximo; Diastole se Iatros for o próximo). Observe os canisters dos galhos durante o dano para a cor de Chronon necessária na Fase 2! É possível dar one-phase direto para o Final Stand se você alcançar a barra de Final Stand."
+              "text": "Descarregue dano na enorme esfera central — toda a hitbox é crítico. Bubble + curta distância são recomendados (Âncora NÃO enfraquece Koregos). A orbe de memory do PRÓXIMO failed experiment aparece (Drones de Detenção de Epoptes na ordem recomendada; Eliminação de Variáveis se Agraios for o próximo; Diástole se Iatros for o próximo). Observe os canisters dos galhos durante o dano para a cor de Cronon necessária na Fase 2! É possível dar one-phase direto para o Final Stand se você alcançar a barra de Final Stand."
             },
             {
               "type": "image",
@@ -1699,19 +1699,19 @@
         {
           "id": "phase-2",
           "tabLabel": "Fase 2",
-          "title": "Fase 2: Failed Experiment de Epoptes & Dano",
+          "title": "Fase 2: Experimento Falho de Epoptes & Dano",
           "blocks": [
             {
               "type": "paragraph",
-              "text": "Objetivo principal: Matar o primeiro Failed Experiment novamente na arena principal, depositar Chronons, completar o minigame de Epoptes e causar dano."
+              "text": "Objetivo principal: Matar o primeiro Experimento Falho novamente na arena principal, depositar Cronons, completar o minigame de Epoptes e causar dano."
             },
             {
               "type": "paragraph",
-              "text": "O time interno da Fase 1 começa com “Undoing of Agraios” (ou qual boss vocês fizeram primeiro). Mate esse Failed Experiment na arena principal imediatamente — o golpe final concede Temporality. Use-o para abrir o mesmo Temporal Locus que você quebrou na fase passada (agora existem DOIS cristais Locus; abra o que NÃO tem laser de porta). Alinhe na cor de Chronon da Fase 2 o mais cedo possível. Se o Failed Experiment teleportar para longe antes de morrer, entre na porta dele de novo, pegue o buff e finalize-o lá dentro."
+              "text": "O time interno da Fase 1 começa com “Undoing of Agraios” (ou qual boss vocês fizeram primeiro). Mate esse Experimento Falho na arena principal imediatamente — o golpe final concede Temporalidade. Use-o para abrir o mesmo Locus Temporal que você quebrou na fase passada (agora existem DOIS cristais Locus; abra o que NÃO tem laser de porta). Alinhe na cor de Cronon da Fase 2 o mais cedo possível. Se o Experimento Falho teleportar para longe antes de morrer, entre na porta dele de novo, pegue o buff e finalize-o lá dentro."
             },
             {
               "type": "paragraph",
-              "text": "O externo faz exatamente o mesmo papel: pegar um único cubo quando banido, matar Cyclops da porta, matar Wyvern e depositar Chronons para iniciar o minigame."
+              "text": "O externo faz exatamente o mesmo papel: pegar um único cubo quando banido, matar Ciclope da porta, matar Serpe e depositar Cronons para iniciar o minigame."
             },
             {
               "type": "heading",
@@ -1722,20 +1722,20 @@
               "type": "callout",
               "variant": "warning",
               "title": "NÃO Corra Pelos Anéis!",
-              "body": "Correr por qualquer um dos 3 anéis de Agraios ao redor da Hydra mata você, e seu revive fica como uma armadilha de morte instantânea até todos saírem da sala (o que teleporta o revive para fora)."
+              "body": "Correr por qualquer um dos 3 anéis de Agraios ao redor da Hidra mata você, e seu revive fica como uma armadilha de morte instantânea até todos saírem da sala (o que teleporta o revive para fora)."
             },
             {
               "type": "paragraph",
-              "text": "Vá para a direita, mate o Cyclops e o enxame de Imps (fazendo nascer Time's Burden lá fora) e espere lá dentro pelo minigame. Quem estiver com Temporality fica no holofote do escudo e segue a rotação (os dois terem buff não tem problema aqui). Você verá um cubo Vex no topo de cada anel: dois anéis são azul sólido e um pisca vermelho. Método pretendido: quem tem o buff chama o anel azul e o parceiro interage com o cubo dele. Atalho: não há penalidade nenhuma por interagir com a caixa errada, então apenas interaja com OS DOIS anéis azuis (desde que um portador de buff esteja na luz para as caixas aparecerem)."
+              "text": "Vá para a direita, mate o Ciclope e o enxame de Imps (fazendo nascer Time's Burden lá fora) e espere lá dentro pelo minigame. Quem estiver com Temporalidade fica no holofote do escudo e segue a rotação (os dois terem buff não tem problema aqui). Você verá um cubo Vex no topo de cada anel: dois anéis são azul sólido e um pisca vermelho. Método pretendido: quem tem o buff chama o anel azul e o parceiro interage com o cubo dele. Atalho: não há penalidade nenhuma por interagir com a caixa errada, então apenas interaja com OS DOIS anéis azuis (desde que um portador de buff esteja na luz para as caixas aparecerem)."
             },
             {
               "type": "paragraph",
-              "text": "Assim que a caixa certa for coletada, todos os anéis ficam azuis. Quem tem o buff quebra o escudo de Epoptes e o mata, depois corre para fora para quebrar o Temporal Locus ligado. Um jogador sem buff atira por dentro para iniciar o dano. Observe os canisters dos galhos durante o dano para a cor de Chronon da Fase 3. A orbe de memory durante o DPS da Fase 2 é do seu 3º encontro (Diastole na ordem recomendada)."
+              "text": "Assim que a caixa certa for coletada, todos os anéis ficam azuis. Quem tem o buff quebra o escudo de Epoptes e o mata, depois corre para fora para quebrar o Locus Temporal ligado. Um jogador sem buff atira por dentro para iniciar o dano. Observe os canisters dos galhos durante o dano para a cor de Cronon da Fase 3. A orbe de memory durante o DPS da Fase 2 é do seu 3º encontro (Diástole na ordem recomendada)."
             },
             {
               "type": "image",
               "imgIndex": 86,
-              "caption": "Dentro da sala do Failed Experiment de Epoptes com os 3 anéis ao redor."
+              "caption": "Dentro da sala do Experimento Falho de Epoptes com os 3 anéis ao redor."
             }
           ]
         },
@@ -1746,21 +1746,21 @@
           "blocks": [
             {
               "type": "paragraph",
-              "text": "Objetivo principal: Matar os dois Failed Experiments anteriores, limpar ambos os cristais Temporal Locus, completar o minigame final (Iatros) e causar o máximo de dano de longa distância."
+              "text": "Objetivo principal: Matar os dois Experimentos Falhos anteriores, limpar ambos os cristais Locus Temporal, completar o minigame final (Iatros) e causar o máximo de dano de longa distância."
             },
             {
               "type": "list",
               "ordered": false,
               "items": [
-                "Jogadores segurando Undoing of Agraios / Undoing of Epoptes (ou quaisquer dois que vocês fizeram) matam seus respectivos Failed Experiments na arena principal. O golpe final concede Temporality para abrir o Temporal Locus correspondente (se deixar interagir, é o correto).",
-                "Todos sem Temporality atiram na parte interna dos cristais Temporal Locus abertos.",
-                "Na Fase 3, Worldline Stability NÃO está mais ligada ao seu cronômetro de dano — ela é apenas o cronômetro de preparação da fase. O dano vai para os 3 plates atrás do canister Branco e tem seu próprio cronômetro."
+                "Jogadores segurando Undoing of Agraios / Undoing of Epoptes (ou quaisquer dois que vocês fizeram) matam seus respectivos Experimentos Falhos na arena principal. O golpe final concede Temporalidade para abrir o Locus Temporal correspondente (se deixar interagir, é o correto).",
+                "Todos sem Temporalidade atiram na parte interna dos cristais Locus Temporal abertos.",
+                "Na Fase 3, Estabilidade da Linha de Mundo NÃO está mais ligada ao seu cronômetro de dano — ela é apenas o cronômetro de preparação da fase. O dano vai para os 3 plates atrás do canister Branco e tem seu próprio cronômetro."
               ]
             },
             {
               "type": "image",
               "imgIndex": 87,
-              "caption": "Os 3 plates de dano de longa distância localizados atrás do canister de Chronon Branco."
+              "caption": "Os 3 plates de dano de longa distância localizados atrás do canister de Cronon Branco."
             },
             {
               "type": "heading",
@@ -1769,7 +1769,7 @@
             },
             {
               "type": "paragraph",
-              "text": "O externo coleta cubos, mata Cyclops e enche a Hourglass (depositar Chronons extras ajuda o interno porque tiros errados drenam a Hourglass). O interno corre passando por Iatros descendo a colina, pega Temporality no plate da direita (ambos pegarem não tem problema) e mata o Cyclops e o Imp Harbinger of Burdens. Quando o minigame começar, Diastole ativa e duas caixas flutuantes aparecem. Atire nas duas caixas ao MESMO tempo quando Diastole chegar em 4 (gera 3 Detain Drones dos quais você PODE se soltar sozinho). Complete 3 conjuntos, mate Iatros e saia."
+              "text": "O externo coleta cubos, mato Ciclope e enche a Ampulheta (depositar Cronons extras ajuda o interno porque tiros errados drenam a Ampulheta). O interno corre passando por Iatros descendo a colina, pega Temporalidade no plate da direita (ambos pegarem não tem problema) e mata o Ciclope e o Imp Harbinger of Burdens. Quando o minigame começar, Diástole ativa e duas caixas flutuantes aparecem. Atire nas duas caixas ao MESMO tempo quando Diástole chegar em 4 (gera 3 Drones de Detenção dos quais você PODE se soltar sozinho). Complete 3 conjuntos, mate Iatros e saia."
             },
             {
               "type": "image",
@@ -1785,11 +1785,11 @@
               "type": "callout",
               "variant": "warning",
               "title": "Saia do Centro da Arena!",
-              "body": "Vá para os plates do canister Branco ANTES de atirar no último Locus — se você estiver no meio da arena quando Koregos teleportar, pode cair pelo chão. Atire no Locus aberto antes que Worldline Stability chegue a 0."
+              "body": "Vá para os plates do canister Branco ANTES de atirar no último Locus — se você estiver no meio da arena quando Koregos teleportar, pode cair pelo chão. Atire no Locus aberto antes que Estabilidade da Linha de Mundo chegue a 0."
             },
             {
               "type": "paragraph",
-              "text": "Fique 1 jogador por plate para deixar Koregos vulnerável imediatamente enquanto ele dispara um laser na direção dos plates. Koregos então invoca cristais Temporal Locus nos plates e alterna entre as Fading Memories na ordem dos encontros da sua raid: quebre o primeiro Locus (Temporality abre, sem buff atira) para estender o DPS, desvie de Variable Elimination (1ª memory), quebre mais dois cristais Locus, depois desvie de Detain Drones (2ª memory) e assim por diante. Não quebrar os cristais de extensão aciona “Enraged” e força o Final Stand imediatamente, independentemente da vida restante."
+              "text": "Fique 1 jogador por plate para deixar Koregos vulnerável imediatamente enquanto ele dispara um laser na direção dos plates. Koregos então invoca cristais Locus Temporal nos plates e alterna entre as Memórias Esmaecentes na ordem dos encontros da sua raid: quebre o primeiro Locus (Temporalidade abre, sem buff atira) para estender o DPS, desvie de Eliminação de Variáveis (1ª memory), quebre mais dois cristais Locus, depois desvie de Drones de Detenção (2ª memory) e assim por diante. Não quebrar os cristais de extensão aciona “Enraged” e força o Final Stand imediatamente, independentemente da vida restante."
             },
             {
               "type": "image",
@@ -1799,14 +1799,14 @@
             {
               "type": "image",
               "imgIndex": 90,
-              "caption": "Dano contínuo enquanto alterna entre orbes de memory e cristais Temporal Locus que surgem."
+              "caption": "Dano contínuo enquanto alterna entre orbes de memory e cristais Locus Temporal que surgem."
             }
           ]
         },
         {
           "id": "final-phase",
           "tabLabel": "Fase Final",
-          "title": "Fase Final: Subida de Parkour & Decoherence",
+          "title": "Fase Final: Subida de Parkour & Decoerência",
           "blocks": [
             {
               "type": "paragraph",
@@ -1814,7 +1814,7 @@
             },
             {
               "type": "paragraph",
-              "text": "Mate a Harpy flutuando no centro onde Koregos estava e siga pela porta agora aberta diretamente em frente ao spawn."
+              "text": "Mate a Harpia flutuando no centro onde Koregos estava e siga pela porta agora aberta diretamente em frente ao spawn."
             },
             {
               "type": "callout",
@@ -1829,32 +1829,32 @@
             },
             {
               "type": "paragraph",
-              "text": "Vá na ordem 1–6 ou livre (só não morra para o Banishment). Entrar bane você para uma plataforma com 1 cubo. Colete-o — a plataforma some e a próxima aparece na direção em que o cubo estava. Continue subindo até pousar no topo de Koregos."
+              "text": "Vá na ordem 1–6 ou livre (só não morra para o Banimento). Entrar bane você para uma plataforma com 1 cubo. Colete-o — a plataforma some e a próxima aparece na direção em que o cubo estava. Continue subindo até pousar no topo de Koregos."
             },
             {
               "type": "image",
               "imgIndex": 92,
-              "caption": "Subida de plataforma com cubos de Banishment até o topo de Koregos."
+              "caption": "Subida de plataforma com cubos de Banimento até o topo de Koregos."
             },
             {
               "type": "paragraph",
-              "text": "No topo do boss, 3 jogadores recebem buffs de Temporality aleatoriamente e precisam abrir todos os 3 cristais Temporal Locus o mais rápido possível. Os 3 jogadores sem buff atiram neles assim que abrirem. Destruir os 3 inicia o dano enquanto Koregos alterna entre as mecânicas de memory na ordem da sua run. Se não terminarem rápido o bastante, os cristais Temporal Locus reaparecem e precisam ser destruídos de novo; falhar depois disso dá wipe."
+              "text": "No topo do boss, 3 jogadores recebem buffs de Temporalidade aleatoriamente e precisam abrir todos os 3 cristais Locus Temporal o mais rápido possível. Os 3 jogadores sem buff atiram neles assim que abrirem. Destruir os 3 inicia o dano enquanto Koregos alterna entre as mecânicas de memory na ordem da sua run. Se não terminarem rápido o bastante, os cristais Locus Temporal reaparecem e precisam ser destruídos de novo; falhar depois disso dá wipe."
             },
             {
               "type": "image",
               "imgIndex": 93,
-              "caption": "Abrindo e atirando em todos os 3 cristais Temporal Locus no topo de Koregos."
+              "caption": "Abrindo e atirando em todos os 3 cristais Locus Temporal no topo de Koregos."
             },
             {
               "type": "callout",
               "variant": "warning",
-              "title": "Fuja de “Decoherence imminent!”",
-              "body": "Quando Koregos morrer, pule para baixo e corra até a base da colina. Se você vir o cronômetro “Decoherence imminent!” no topo, ainda está no raio da explosão e vai morrer quando ele tombar e explodir. Entre na porta e pegue seu loot."
+              "title": "Fuja de “Decoerência iminente!”",
+              "body": "Quando Koregos morrer, pule para baixo e corra até a base da colina. Se você vir o cronômetro “Decoerência iminente!” no topo, ainda está no raio da explosão e vai morrer quando ele tombar e explodir. Entre na porta e pegue seu loot."
             },
             {
               "type": "image",
               "imgIndex": 94,
-              "caption": "Sala final de loot após escapar de Decoherence imminent!"
+              "caption": "Sala final de loot após escapar de Decoerência iminente!"
             }
           ]
         }

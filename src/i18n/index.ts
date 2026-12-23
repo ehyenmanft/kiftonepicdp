@@ -5,91 +5,50 @@ export { LANG_LIST };
 
 const STORAGE_KEY = 'epicdp_lang';
 
-// Shape produced by content-en & i18n-{es,de,fr,pt} in src/data/ui/*.json
+// Supports both legacy flat-nested src/data/ui/*.json keys and full UiStrings keys.
 interface RawUiJson {
   siteTitle?: string;
-  nav?: Partial<{
-    overview: string;
-    agraios: string;
-    epoptes: string;
-    iatros: string;
-    koregos: string;
-    tools: string;
-    memories: string;
-    faq: string;
-    tracker: string;
-    simulator: string;
-  }>;
-  search?: Partial<{
-    placeholder: string;
-    noResults: string;
-    clear: string;
-    resultsCount: string;
-  }>;
-  hero?: Partial<{
-    readGuide: string;
-    jumpToEncounters: string;
-    authorLabel: string;
-    graphicsLabel: string;
-    webByLabel: string;
-    shoutoutsLabel: string;
-    recommendedOrderLabel: string;
-  }>;
+  brandShort?: string;
+  brandTag?: string;
+  loadingTitle?: string;
+  loadingBody?: string;
+  nav?: Partial<UiStrings['nav']>;
+  search?: Partial<UiStrings['search']> & { resultsCount?: string; clear?: string };
+  hero?: Partial<UiStrings['hero']> & {
+    readGuide?: string;
+    jumpToEncounters?: string;
+    authorLabel?: string;
+    graphicsLabel?: string;
+    shoutoutsLabel?: string;
+  };
+  overview?: Partial<UiStrings['overview']>;
   controls?: Partial<{
     language: string;
     expandAll: string;
     collapseAll: string;
-    openMenu: string;
-    closeMenu: string;
     backToTop: string;
     viewImage: string;
     closeModal: string;
-    showImages: string;
-    hideImages: string;
     previousPhase: string;
     nextPhase: string;
     jumpToBoss: string;
   }>;
-  encounter?: Partial<{
-    overviewTab: string;
-    banesTitle: string;
-    loadoutsTitle: string;
-    bossTypeLabel: string;
-    recommendedSlotLabel: string;
-    memoryGrantedLabel: string;
-    roleSplitLabel: string;
-    doLabel: string;
-    dontLabel: string;
-    phaseProgress: string;
-    completedLabel: string;
-    markComplete: string;
-  }>;
+  encounter?: Partial<UiStrings['encounter']> & {
+    recommendedSlotLabel?: string;
+    memoryGrantedLabel?: string;
+  };
   simulator?: Partial<{
     title: string;
     subtitle: string;
-    resetRecommended: string;
-    slot1: string;
-    slot2: string;
-    slot3: string;
-    slot4: string;
     activeMemory: string;
     orbLocation: string;
     whenActive: string;
-    koregosOrder: string;
-    koregosStartingNote: string;
     difficultyEasy: string;
-    difficultyStandard: string;
-    difficultyHard: string;
-    swapHint: string;
   }>;
-  footer?: Partial<{
-    disclaimer: string;
-    sourceLabel: string;
-    authorLabel: string;
-    graphicsLabel: string;
-    shoutoutsLabel: string;
-    scrollTop: string;
-  }>;
+  trackers?: Partial<UiStrings['trackers']>;
+  lightbox?: Partial<UiStrings['lightbox']>;
+  footer?: Partial<UiStrings['footer']> & { scrollTop?: string };
+  languageNames?: Partial<UiStrings['languageNames']>;
 }
 
 const contentModules = import.meta.glob<{ default: GuideContent }>(
@@ -122,67 +81,82 @@ function mapRawUiToUiStrings(base: UiStrings, raw?: RawUiJson): UiStrings {
   if (!raw) return base;
   return {
     ...base,
-    brandShort: raw.siteTitle ? base.brandShort : base.brandShort,
+    brandShort: raw.brandShort ?? base.brandShort,
+    brandTag: raw.brandTag ?? base.brandTag,
+    loadingTitle: raw.loadingTitle ?? base.loadingTitle,
+    loadingBody: raw.loadingBody ?? base.loadingBody,
     nav: {
       ...base.nav,
-      overview: raw.nav?.overview ?? base.nav.overview,
-      agraios: raw.nav?.agraios ?? base.nav.agraios,
-      epoptes: raw.nav?.epoptes ?? base.nav.epoptes,
-      iatros: raw.nav?.iatros ?? base.nav.iatros,
-      koregos: raw.nav?.koregos ?? base.nav.koregos,
+      ...(raw.nav ?? {}),
     },
     hero: {
       ...base.hero,
-      writtenBy: raw.hero?.authorLabel ?? base.hero.writtenBy,
-      graphicsBy: raw.hero?.graphicsLabel ?? base.hero.graphicsBy,
-      webBy: raw.hero?.webByLabel ?? base.hero.webBy,
-      shoutouts: raw.hero?.shoutoutsLabel ?? base.hero.shoutouts,
-      primaryCta: raw.hero?.readGuide ?? base.hero.primaryCta,
-      secondaryCta: raw.hero?.jumpToEncounters ?? base.hero.secondaryCta,
+      ...(raw.hero ?? {}),
+      writtenBy: raw.hero?.writtenBy ?? raw.hero?.authorLabel ?? base.hero.writtenBy,
+      graphicsBy: raw.hero?.graphicsBy ?? raw.hero?.graphicsLabel ?? base.hero.graphicsBy,
+      shoutouts: raw.hero?.shoutouts ?? raw.hero?.shoutoutsLabel ?? base.hero.shoutouts,
+      primaryCta: raw.hero?.primaryCta ?? raw.hero?.readGuide ?? base.hero.primaryCta,
+      secondaryCta: raw.hero?.secondaryCta ?? raw.hero?.jumpToEncounters ?? base.hero.secondaryCta,
     },
     overview: {
       ...base.overview,
-      jumpToEncounter: raw.controls?.jumpToBoss ?? base.overview.jumpToEncounter,
-      roleSplitLabel: raw.encounter?.roleSplitLabel ?? base.overview.roleSplitLabel,
-      memoryLabel: raw.encounter?.memoryGrantedLabel ?? base.overview.memoryLabel,
-      recommendedBadge: raw.simulator?.difficultyEasy ?? base.overview.recommendedBadge,
-      simulatorLabel: raw.nav?.simulator ?? base.overview.simulatorLabel,
-      selectOrderLabel: raw.simulator?.title ?? base.overview.selectOrderLabel,
-      memoryActivePrefix: raw.simulator?.activeMemory ?? base.overview.memoryActivePrefix,
-      whereLabel: raw.simulator?.orbLocation ?? base.overview.whereLabel,
-      whenLabel: raw.simulator?.whenActive ?? base.overview.whenLabel,
+      ...(raw.overview ?? {}),
+      jumpToEncounter: raw.overview?.jumpToEncounter ?? raw.controls?.jumpToBoss ?? base.overview.jumpToEncounter,
+      roleSplitLabel: raw.overview?.roleSplitLabel ?? raw.encounter?.roleSplitLabel ?? base.overview.roleSplitLabel,
+      memoryLabel: raw.overview?.memoryLabel ?? raw.encounter?.memoryGrantedLabel ?? base.overview.memoryLabel,
+      recommendedBadge: raw.overview?.recommendedBadge ?? raw.simulator?.difficultyEasy ?? base.overview.recommendedBadge,
+      selectOrderLabel: raw.overview?.selectOrderLabel ?? raw.simulator?.title ?? base.overview.selectOrderLabel,
+      memoryActivePrefix: raw.overview?.memoryActivePrefix ?? raw.simulator?.activeMemory ?? base.overview.memoryActivePrefix,
+      whereLabel: raw.overview?.whereLabel ?? raw.simulator?.orbLocation ?? base.overview.whereLabel,
+      whenLabel: raw.overview?.whenLabel ?? raw.simulator?.whenActive ?? base.overview.whenLabel,
     },
     encounter: {
       ...base.encounter,
-      bossTypeLabel: raw.encounter?.bossTypeLabel ?? base.encounter.bossTypeLabel,
-      orderLabel: raw.encounter?.recommendedSlotLabel ?? base.encounter.orderLabel,
-      memoryGivenLabel: raw.encounter?.memoryGrantedLabel ?? base.encounter.memoryGivenLabel,
-      roleSplitLabel: raw.encounter?.roleSplitLabel ?? base.encounter.roleSplitLabel,
-      banesTitle: raw.encounter?.banesTitle ?? base.encounter.banesTitle,
-      loadoutsTitle: raw.encounter?.loadoutsTitle ?? base.encounter.loadoutsTitle,
-      expandAll: raw.controls?.expandAll ?? base.encounter.expandAll,
-      collapseAll: raw.controls?.collapseAll ?? base.encounter.collapseAll,
-      clickToEnlarge: raw.controls?.viewImage ?? base.encounter.clickToEnlarge,
-      doLabel: raw.encounter?.doLabel ?? base.encounter.doLabel,
-      dontLabel: raw.encounter?.dontLabel ?? base.encounter.dontLabel,
-      previousPhase: raw.controls?.previousPhase ?? base.encounter.previousPhase,
-      nextPhase: raw.controls?.nextPhase ?? base.encounter.nextPhase,
+      ...(raw.encounter ?? {}),
+      orderLabel: raw.encounter?.orderLabel ?? raw.encounter?.recommendedSlotLabel ?? base.encounter.orderLabel,
+      memoryGivenLabel: raw.encounter?.memoryGivenLabel ?? raw.encounter?.memoryGrantedLabel ?? base.encounter.memoryGivenLabel,
+      expandAll: raw.encounter?.expandAll ?? raw.controls?.expandAll ?? base.encounter.expandAll,
+      collapseAll: raw.encounter?.collapseAll ?? raw.controls?.collapseAll ?? base.encounter.collapseAll,
+      clickToEnlarge: raw.encounter?.clickToEnlarge ?? raw.controls?.viewImage ?? base.encounter.clickToEnlarge,
+      previousPhase: raw.encounter?.previousPhase ?? raw.controls?.previousPhase ?? base.encounter.previousPhase,
+      nextPhase: raw.encounter?.nextPhase ?? raw.controls?.nextPhase ?? base.encounter.nextPhase,
+    },
+    trackers: {
+      ...base.trackers,
+      ...(raw.trackers ?? {}),
+      agraiosSides:
+        raw.trackers?.agraiosSides && raw.trackers.agraiosSides.length === 5
+          ? raw.trackers.agraiosSides
+          : base.trackers.agraiosSides,
+      epoptesChainSteps:
+        raw.trackers?.epoptesChainSteps && raw.trackers.epoptesChainSteps.length > 0
+          ? raw.trackers.epoptesChainSteps
+          : base.trackers.epoptesChainSteps,
+      koregosSteps:
+        raw.trackers?.koregosSteps && raw.trackers.koregosSteps.length > 0
+          ? raw.trackers.koregosSteps
+          : base.trackers.koregosSteps,
     },
     search: {
       ...base.search,
-      placeholder: raw.search?.placeholder ?? base.search.placeholder,
-      noResults: raw.search?.noResults ?? base.search.noResults,
-      close: raw.controls?.closeModal ?? base.search.close,
+      ...(raw.search ?? {}),
+      close: raw.search?.close ?? raw.controls?.closeModal ?? base.search.close,
     },
     lightbox: {
       ...base.lightbox,
-      close: raw.controls?.closeModal ?? base.lightbox.close,
+      ...(raw.lightbox ?? {}),
+      close: raw.lightbox?.close ?? raw.controls?.closeModal ?? base.lightbox.close,
     },
     footer: {
       ...base.footer,
-      languageTitle: raw.controls?.language ?? base.footer.languageTitle,
-      backToTop: raw.footer?.scrollTop ?? raw.controls?.backToTop ?? base.footer.backToTop,
+      ...(raw.footer ?? {}),
+      languageTitle: raw.footer?.languageTitle ?? raw.controls?.language ?? base.footer.languageTitle,
+      backToTop: raw.footer?.backToTop ?? raw.footer?.scrollTop ?? raw.controls?.backToTop ?? base.footer.backToTop,
       disclaimer: raw.footer?.disclaimer ?? base.footer.disclaimer,
+    },
+    languageNames: {
+      ...base.languageNames,
+      ...(raw.languageNames ?? {}),
     },
   };
 }

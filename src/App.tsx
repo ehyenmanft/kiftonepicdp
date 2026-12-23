@@ -100,12 +100,10 @@ export default function App() {
       <div className="min-h-screen bg-[#0B0A0C] text-[#F3EDE2] flex items-center justify-center p-6">
         <div className="max-w-md text-center rounded-2xl border border-[#D9AE62]/25 bg-[#131115] p-8">
           <div className="font-mono-tech text-xs uppercase tracking-[0.2em] text-[#D9AE62] mb-2">
-            Epic DP · Tactical Codex
+            {ui.brandShort} · {ui.brandTag}
           </div>
-          <h1 className="font-display text-2xl font-bold mb-2">Loading Guide Content</h1>
-          <p className="text-sm text-[#B2A796]">
-            Waiting for <code className="font-mono-tech text-[#F0CF8E]">src/data/content/en.json</code>.
-          </p>
+          <h1 className="font-display text-2xl font-bold mb-2">{ui.loadingTitle}</h1>
+          <p className="text-sm text-[#B2A796]">{ui.loadingBody}</p>
         </div>
       </div>
     );

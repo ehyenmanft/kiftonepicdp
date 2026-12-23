@@ -183,7 +183,7 @@ export function OverviewSection({
                           href={`#${id}`}
                           className="text-[11px] font-mono-tech text-[#B2A796] hover:text-[#F0CF8E] transition-colors"
                         >
-                          Jump →
+                          {ui.overview.jumpArrow}
                         </a>
                       </div>
                       <div className="font-display text-lg font-semibold text-[#F3EDE2]">
@@ -194,7 +194,7 @@ export function OverviewSection({
                         {activeMemories.length === 0 ? (
                           <div className="rounded-lg border border-[#47D18C]/25 bg-[#47D18C]/8 px-3 py-2.5 text-xs text-[#B8F5D4] flex items-center gap-2">
                             <CheckCircle2 className="w-3.5 h-3.5 text-[#47D18C] shrink-0" />
-                            Clean base mechanics — no extra memory orb active.
+                            {ui.overview.cleanBaseMechanics}
                           </div>
                         ) : (
                           activeMemories.map((srcId) => {

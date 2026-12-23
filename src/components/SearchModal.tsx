@@ -59,7 +59,7 @@ export function SearchModal({ open, onClose, content, ui }: Props) {
       items.push({
         id: `note-${note.title}`,
         sectionId: 'overview',
-        badge: note.tag || 'Overview',
+        badge: note.tag || ui.nav.overview,
         title: note.title,
         snippet: note.body,
       });
@@ -69,7 +69,7 @@ export function SearchModal({ open, onClose, content, ui }: Props) {
       items.push({
         id: `mem-${mem.source}`,
         sectionId: 'fading-memories',
-        badge: 'Memory',
+        badge: ui.search.memoryBadge,
         title: mem.memoryName,
         snippet: `${mem.summary} ${mem.whereItAppears} ${mem.whenItTriggers}`,
       });
@@ -88,7 +88,7 @@ export function SearchModal({ open, onClose, content, ui }: Props) {
         items.push({
           id: `bane-${enc.id}-${bane.name}`,
           sectionId: enc.id,
-          badge: `${enc.name.split(',')[0]} · Bane`,
+          badge: `${enc.name.split(',')[0]} · ${ui.search.baneBadge}`,
           title: bane.name,
           snippet: bane.effect,
         });

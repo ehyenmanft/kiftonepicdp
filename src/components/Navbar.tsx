@@ -63,7 +63,7 @@ export function Navbar({
         </a>
 
         {/* Desktop Nav Links */}
-        <nav className="hidden md:flex items-center gap-1" aria-label="Encounter navigation">
+        <nav className="hidden md:flex items-center gap-1" aria-label={ui.nav.ariaNav}>
           {NAV_IDS.map((id) => {
             const active = activeSection === id;
             return (
@@ -103,7 +103,7 @@ export function Navbar({
               className="inline-flex items-center gap-1.5 rounded-lg border border-[#D9AE62]/25 bg-[#1A171C] px-2.5 py-1.5 text-xs font-mono-tech font-medium text-[#F3EDE2] hover:border-[#D9AE62]/60 transition-colors cursor-pointer"
               aria-haspopup="listbox"
               aria-expanded={langOpen}
-              aria-label="Select language"
+              aria-label={ui.nav.ariaLanguage}
             >
               <Globe className="w-3.5 h-3.5 text-[#D9AE62]" />
               <span>{currentLangObj.short}</span>
@@ -145,7 +145,7 @@ export function Navbar({
           <button
             onClick={() => setMobileOpen((o) => !o)}
             className="md:hidden inline-flex items-center justify-center rounded-lg border border-[#D9AE62]/20 bg-[#1A171C] p-1.5 text-[#F3EDE2] cursor-pointer"
-            aria-label="Toggle menu"
+            aria-label={ui.nav.ariaToggleMenu}
           >
             {mobileOpen ? <X className="w-4 h-4" /> : <Menu className="w-4 h-4" />}
           </button>

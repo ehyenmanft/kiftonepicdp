@@ -8,14 +8,6 @@ interface Props {
   memoriesBySource: FadingMemoryItem[];
 }
 
-const STEP_LABELS = [
-  { id: 'intro', label: 'Intro', title: 'Destroy Temporal Locus', desc: 'Open triangle doors, break the locus, set up initial stability.' },
-  { id: 'p1', label: 'Phase 1', title: 'Failed Experiment #1', desc: 'Complete first banished room minigame & dunk chronon energy.' },
-  { id: 'p2', label: 'Phase 2', title: 'Failed Experiment #2', desc: 'Clear second room + overlapping memory orb mechanic.' },
-  { id: 'p3', label: 'Phase 3', title: 'Long-Range 3-Plate DPS', desc: 'Coordinate all three damage plates from range and maximize extend.' },
-  { id: 'final', label: 'Final Phase', title: 'Cube Path & Decoherence', desc: 'Ascend vanishing temporal cubes before Decoherence Imminent wipes the team.' },
-];
-
 const BOSS_NAMES: Record<EncounterId, string> = {
   agraios: 'Agraios',
   epoptes: 'Epoptes',
@@ -27,26 +19,27 @@ export function KoregosWorldlineTracker({ ui, encounterOrder, memoriesBySource }
   const [activeIdx, setActiveIdx] = useState(0);
   const [escapeImgOk, setEscapeImgOk] = useState(true);
 
+  const steps = ui.trackers.koregosSteps;
+  const safeIdx = Math.min(activeIdx, Math.max(0, steps.length - 1));
+  const currentStep = steps[safeIdx];
   const memoryLookup = new Map(memoriesBySource.map((m) => [m.source, m]));
 
-  // Map step to synced boss memory hint
   const stepMemory =
-    activeIdx === 1
+    safeIdx === 1
       ? memoryLookup.get(encounterOrder[0])
-      : activeIdx === 2
+      : safeIdx === 2
         ? memoryLookup.get(encounterOrder[1])
-        : activeIdx === 3
+        : safeIdx === 3
           ? memoryLookup.get(encounterOrder[2])
           : undefined;
 
   return (
     <div className="rounded-2xl border border-[#D9AE62]/25 bg-[#131115] overflow-hidden">
-      {/* Subtle Final Phase Artwork Header */}
       {escapeImgOk && (
         <div className="relative h-28 sm:h-36 w-full overflow-hidden border-b border-[#D9AE62]/15">
           <img
             src="./art/art-koregos-escape.png"
-            alt="Koregos vanishing cube ascent"
+            alt={ui.trackers.koregosEscapeAlt}
             onError={() => setEscapeImgOk(false)}
             className="w-full h-full object-cover object-center opacity-75"
           />
@@ -55,7 +48,7 @@ export function KoregosWorldlineTracker({ ui, encounterOrder, memoriesBySource }
             <div>
               <div className="flex items-center gap-2 text-[11px] font-mono-tech uppercase tracking-[0.18em] text-[#D9AE62]">
                 <Sparkles className="w-3.5 h-3.5" />
-                Interactive Tool · Koregos
+                {ui.trackers.koregosBadge}
               </div>
               <h3 className="font-display text-lg md:text-xl font-semibold text-[#F3EDE2]">
                 {ui.trackers.koregosTitle}
@@ -90,11 +83,10 @@ export function KoregosWorldlineTracker({ ui, encounterOrder, memoriesBySource }
 
         <p className="text-sm text-[#B2A796] mb-5">{ui.trackers.koregosSubtitle}</p>
 
-        {/* Horizontal Stepper */}
         <div className="grid grid-cols-2 sm:grid-cols-5 gap-2 mb-5">
-          {STEP_LABELS.map((step, idx) => {
-            const active = idx === activeIdx;
-            const passed = idx < activeIdx;
+          {steps.map((step, idx) => {
+            const active = idx === safeIdx;
+            const passed = idx < safeIdx;
             return (
               <button
                 key={step.id}
@@ -116,32 +108,33 @@ export function KoregosWorldlineTracker({ ui, encounterOrder, memoriesBySource }
           })}
         </div>
 
-        {/* Active Step Details */}
-        <div className="rounded-xl border border-[#D9AE62]/15 bg-[#0B0A0C] p-4 flex flex-col md:flex-row md:items-center justify-between gap-4">
-          <div>
-            <div className="font-mono-tech text-[11px] uppercase tracking-wider text-[#D9AE62]">
-              {STEP_LABELS[activeIdx].label}
+        {currentStep && (
+          <div className="rounded-xl border border-[#D9AE62]/15 bg-[#0B0A0C] p-4 flex flex-col md:flex-row md:items-center justify-between gap-4">
+            <div>
+              <div className="font-mono-tech text-[11px] uppercase tracking-wider text-[#D9AE62]">
+                {currentStep.label}
+              </div>
+              <div className="font-display text-base font-semibold text-[#F3EDE2] mt-0.5">
+                {currentStep.title}
+              </div>
+              <p className="text-sm text-[#B2A796] mt-1">{currentStep.desc}</p>
             </div>
-            <div className="font-display text-base font-semibold text-[#F3EDE2] mt-0.5">
-              {STEP_LABELS[activeIdx].title}
-            </div>
-            <p className="text-sm text-[#B2A796] mt-1">{STEP_LABELS[activeIdx].desc}</p>
-          </div>
 
-          {stepMemory && (
-            <div className="shrink-0 md:max-w-xs rounded-xl border border-[#4C8DF6]/35 bg-[#4C8DF6]/10 px-4 py-3">
-              <div className="text-[10px] font-mono-tech uppercase tracking-wider text-[#9AC0FC]">
-                {ui.trackers.koregosSyncedFrom} ({BOSS_NAMES[stepMemory.source]})
+            {stepMemory && (
+              <div className="shrink-0 md:max-w-xs rounded-xl border border-[#4C8DF6]/35 bg-[#4C8DF6]/10 px-4 py-3">
+                <div className="text-[10px] font-mono-tech uppercase tracking-wider text-[#9AC0FC]">
+                  {ui.trackers.koregosSyncedFrom} ({BOSS_NAMES[stepMemory.source]})
+                </div>
+                <div className="text-sm font-semibold text-[#F3EDE2] mt-0.5">
+                  {stepMemory.memoryName}
+                </div>
+                <div className="text-xs text-[#B2A796] mt-1 line-clamp-2">
+                  {stepMemory.whenItTriggers}
+                </div>
               </div>
-              <div className="text-sm font-semibold text-[#F3EDE2] mt-0.5">
-                {stepMemory.memoryName}
-              </div>
-              <div className="text-xs text-[#B2A796] mt-1 line-clamp-2">
-                {stepMemory.whenItTriggers}
-              </div>
-            </div>
-          )}
-        </div>
+            )}
+          </div>
+        )}
       </div>
     </div>
   );

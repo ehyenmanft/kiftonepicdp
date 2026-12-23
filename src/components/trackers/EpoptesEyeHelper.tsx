@@ -2,30 +2,6 @@ import { useState } from 'react';
 import { Eye, FlipHorizontal2, ChevronLeft, ChevronRight, Sparkles } from 'lucide-react';
 import type { UiStrings } from '../../types';
 
-const CHAIN_STEPS = [
-  {
-    step: '1',
-    caller: 'Kronk',
-    sees: 'Kifton’s lit eyes',
-    calls: '"Kifton — Top Left & Mid Right"',
-    note: 'Nobody reads their own plate. The caller looks across to the teammate’s shield.',
-  },
-  {
-    step: '2',
-    caller: 'Kifton',
-    sees: 'Froggy’s lit eyes',
-    calls: '"Froggy — Bottom Center & Top Right"',
-    note: 'Kifton shoots the eyes Kronk called, while immediately calling Froggy’s eyes.',
-  },
-  {
-    step: '3',
-    caller: 'Froggy',
-    sees: 'Kronk’s lit eyes',
-    calls: '"Kronk — Mid Left & Bottom Right"',
-    note: 'Wait for confirmation before clearing the final eye to avoid triggering the wipe.',
-  },
-];
-
 interface Props {
   ui: UiStrings;
 }
@@ -35,18 +11,21 @@ export function EpoptesEyeHelper({ ui }: Props) {
   const [triangleSide, setTriangleSide] = useState<'front' | 'back'>('front');
   const [chainIdx, setChainIdx] = useState(0);
 
+  const steps = ui.trackers.epoptesChainSteps;
+  const safeIdx = chainIdx % Math.max(1, steps.length);
+  const currentStep = steps[safeIdx];
+
   const activeCellsStandard = [true, false, true, false, true, false, false, true, false];
   const activeCellsTilted = [false, true, false, true, false, false, true, false, true];
   const cells = gridMode === 'standard' ? activeCellsStandard : activeCellsTilted;
   const labels = ['TL', 'TC', 'TR', 'ML', 'MC', 'MR', 'BL', 'BC', 'BR'];
-  const currentStep = CHAIN_STEPS[chainIdx];
 
   return (
     <div className="rounded-2xl border border-[#D9AE62]/25 bg-[#131115] p-5 md:p-6">
       <div className="mb-5">
         <div className="flex items-center gap-2 text-[11px] font-mono-tech uppercase tracking-[0.18em] text-[#D9AE62] mb-1">
           <Sparkles className="w-3.5 h-3.5" />
-          Interactive Tool · Epoptes
+          {ui.trackers.epoptesBadge}
         </div>
         <h3 className="font-display text-lg md:text-xl font-semibold text-[#F3EDE2]">
           {ui.trackers.epoptesTitle}
@@ -60,7 +39,7 @@ export function EpoptesEyeHelper({ ui }: Props) {
           <div className="flex items-center justify-between gap-2 mb-4">
             <div className="flex items-center gap-1.5 text-xs font-mono-tech uppercase tracking-wider text-[#B2A796]">
               <Eye className="w-3.5 h-3.5 text-[#D9AE62]" />
-              Eye Filter Orientation
+              {ui.trackers.epoptesGridHeader}
             </div>
             <div className="inline-flex rounded-lg border border-[#D9AE62]/20 bg-[#1A171C] p-0.5 text-xs">
               <button
@@ -116,8 +95,8 @@ export function EpoptesEyeHelper({ ui }: Props) {
           </div>
           <p className="text-xs text-[#7E7467] text-center">
             {gridMode === 'standard'
-              ? 'Read Top/Mid/Bottom & Left/Right square to the shield.'
-              : 'Outside-left shield sits tilted — mentally square the grid before calling.'}
+              ? ui.trackers.epoptesGridStandardNote
+              : ui.trackers.epoptesGridTiltedNote}
           </p>
         </div>
 
@@ -126,7 +105,7 @@ export function EpoptesEyeHelper({ ui }: Props) {
           <div>
             <div className="flex items-center gap-1.5 text-xs font-mono-tech uppercase tracking-wider text-[#B2A796] mb-3">
               <FlipHorizontal2 className="w-3.5 h-3.5 text-[#D9AE62]" />
-              Triangle Wipe Flip Rule
+              {ui.trackers.epoptesFlipHeader}
             </div>
 
             <div className="grid grid-cols-2 gap-2 mb-4">
@@ -153,7 +132,6 @@ export function EpoptesEyeHelper({ ui }: Props) {
             </div>
 
             <div className="flex items-center gap-4 rounded-xl border border-[#D9AE62]/15 bg-[#1A171C] p-3.5">
-              {/* Visual triangle */}
               <svg viewBox="0 0 80 70" className="w-20 h-16 shrink-0" aria-hidden="true">
                 <polygon
                   points="40,6 74,62 6,62"
@@ -189,7 +167,9 @@ export function EpoptesEyeHelper({ ui }: Props) {
                     triangleSide === 'front' ? 'text-[#47D18C]' : 'text-[#E04F44]'
                   }`}
                 >
-                  {triangleSide === 'front' ? 'Direct Read' : 'Invert L ↔ R'}
+                  {triangleSide === 'front'
+                    ? ui.trackers.epoptesFlipFrontTitle
+                    : ui.trackers.epoptesFlipBackTitle}
                 </div>
                 <p className="text-sm text-[#F3EDE2] leading-snug">
                   {triangleSide === 'front'
@@ -201,40 +181,42 @@ export function EpoptesEyeHelper({ ui }: Props) {
           </div>
 
           {/* Callout Chain Example Stepper */}
-          <div className="mt-4 pt-4 border-t border-[#D9AE62]/15">
-            <div className="flex items-center justify-between mb-2">
-              <span className="text-[11px] font-mono-tech uppercase tracking-wider text-[#D9AE62]">
-                {ui.trackers.epoptesChainTitle}
-              </span>
-              <div className="flex items-center gap-1">
-                <button
-                  onClick={() => setChainIdx((i) => (i - 1 + CHAIN_STEPS.length) % CHAIN_STEPS.length)}
-                  className="p-1 rounded border border-[#D9AE62]/20 bg-[#1A171C] text-[#F3EDE2] hover:border-[#D9AE62]/60 cursor-pointer"
-                  aria-label={ui.trackers.epoptesChainPrev}
-                >
-                  <ChevronLeft className="w-3.5 h-3.5" />
-                </button>
-                <span className="font-mono-tech text-[11px] text-[#B2A796] px-1.5">
-                  {chainIdx + 1}/{CHAIN_STEPS.length}
+          {currentStep && (
+            <div className="mt-4 pt-4 border-t border-[#D9AE62]/15">
+              <div className="flex items-center justify-between mb-2">
+                <span className="text-[11px] font-mono-tech uppercase tracking-wider text-[#D9AE62]">
+                  {ui.trackers.epoptesChainTitle}
                 </span>
-                <button
-                  onClick={() => setChainIdx((i) => (i + 1) % CHAIN_STEPS.length)}
-                  className="p-1 rounded border border-[#D9AE62]/20 bg-[#1A171C] text-[#F3EDE2] hover:border-[#D9AE62]/60 cursor-pointer"
-                  aria-label={ui.trackers.epoptesChainNext}
-                >
-                  <ChevronRight className="w-3.5 h-3.5" />
-                </button>
+                <div className="flex items-center gap-1">
+                  <button
+                    onClick={() => setChainIdx((i) => (i - 1 + steps.length) % steps.length)}
+                    className="p-1 rounded border border-[#D9AE62]/20 bg-[#1A171C] text-[#F3EDE2] hover:border-[#D9AE62]/60 cursor-pointer"
+                    aria-label={ui.trackers.epoptesChainPrev}
+                  >
+                    <ChevronLeft className="w-3.5 h-3.5" />
+                  </button>
+                  <span className="font-mono-tech text-[11px] text-[#B2A796] px-1.5">
+                    {safeIdx + 1}/{steps.length}
+                  </span>
+                  <button
+                    onClick={() => setChainIdx((i) => (i + 1) % steps.length)}
+                    className="p-1 rounded border border-[#D9AE62]/20 bg-[#1A171C] text-[#F3EDE2] hover:border-[#D9AE62]/60 cursor-pointer"
+                    aria-label={ui.trackers.epoptesChainNext}
+                  >
+                    <ChevronRight className="w-3.5 h-3.5" />
+                  </button>
+                </div>
+              </div>
+              <div className="rounded-lg bg-[#1A171C] border border-[#D9AE62]/15 px-3 py-2.5">
+                <div className="text-xs text-[#B2A796]">
+                  <span className="font-semibold text-[#F0CF8E]">{currentStep.caller}</span>{' '}
+                  {ui.trackers.epoptesChainLooksAt} {currentStep.sees} →{' '}
+                  <span className="font-mono-tech text-[#F3EDE2]">{currentStep.calls}</span>
+                </div>
+                <div className="text-[11px] text-[#7E7467] mt-1">{currentStep.note}</div>
               </div>
             </div>
-            <div className="rounded-lg bg-[#1A171C] border border-[#D9AE62]/15 px-3 py-2.5">
-              <div className="text-xs text-[#B2A796]">
-                <span className="font-semibold text-[#F0CF8E]">{currentStep.caller}</span>{' '}
-                looks at {currentStep.sees} →{' '}
-                <span className="font-mono-tech text-[#F3EDE2]">{currentStep.calls}</span>
-              </div>
-              <div className="text-[11px] text-[#7E7467] mt-1">{currentStep.note}</div>
-            </div>
-          </div>
+          )}
         </div>
       </div>
     </div>

@@ -273,7 +273,7 @@ export function BlockRenderer({ blocks, ui, onOpenLightbox }: Props) {
                 >
                   <img
                     src={entry.src}
-                    alt={caption || 'Guide diagram'}
+                    alt={caption || ui.lightbox.captionLabel}
                     loading="lazy"
                     className="w-full h-auto max-h-[460px] object-contain bg-[#0B0A0C] mx-auto group-hover:opacity-95 transition-opacity"
                   />
