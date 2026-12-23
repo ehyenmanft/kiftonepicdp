@@ -53,11 +53,11 @@ export function Navbar({
               className="w-6 h-6 object-contain"
             />
           </div>
-          <div className="leading-none">
-            <div className="font-display text-sm font-bold tracking-tight text-[#F3EDE2]">
+          <div className="leading-none min-w-0">
+            <div className="font-display text-sm font-bold tracking-tight text-[#F3EDE2] truncate max-w-[165px] sm:max-w-[230px] lg:max-w-none">
               {ui.brandShort}
             </div>
-            <div className="font-mono-tech text-[9px] uppercase tracking-[0.18em] text-[#D9AE62]">
+            <div className="font-mono-tech text-[9px] uppercase tracking-[0.18em] text-[#D9AE62] truncate">
               {ui.brandTag}
             </div>
           </div>
@@ -71,6 +71,7 @@ export function Navbar({
               <a
                 key={id}
                 href={`#${id}`}
+                aria-current={active ? 'location' : undefined}
                 className={`px-3 py-1.5 rounded-lg text-xs font-medium tracking-wide transition-all ${
                   active
                     ? 'bg-[#D9AE62]/15 text-[#F0CF8E] border border-[#D9AE62]/35'

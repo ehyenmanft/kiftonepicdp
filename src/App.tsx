@@ -1,4 +1,5 @@
 import { useCallback, useEffect, useState } from 'react';
+import { ArrowUp } from 'lucide-react';
 import type { EncounterId, GuideContent, LangCode, UiStrings } from './types';
 import {
   getFallbackEnContent,
@@ -28,6 +29,7 @@ export default function App() {
   ]);
   const [activeSection, setActiveSection] = useState<string>('overview');
   const [progress, setProgress] = useState<number>(0);
+  const [showTopBtn, setShowTopBtn] = useState<boolean>(false);
   const [searchOpen, setSearchOpen] = useState<boolean>(false);
   const [lightbox, setLightbox] = useState<{ src: string | null; caption?: string }>({
     src: null,
@@ -69,6 +71,7 @@ export default function App() {
       const docHeight =
         document.documentElement.scrollHeight - window.innerHeight;
       setProgress(docHeight > 0 ? (scrollTop / docHeight) * 100 : 0);
+      setShowTopBtn(scrollTop > 700);
 
       let current = 'overview';
       for (const id of SECTION_IDS) {
@@ -164,6 +167,20 @@ export default function App() {
         ui={ui}
         onClose={handleCloseLightbox}
       />
+
+      {/* Floating Back-to-Top button for long raid chapters */}
+      <button
+        onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}
+        aria-label={ui.footer.backToTop}
+        title={ui.footer.backToTop}
+        className={`fixed bottom-5 right-5 z-30 inline-flex items-center justify-center w-11 h-11 rounded-full border border-[#D9AE62]/40 bg-[#131115]/90 backdrop-blur-md text-[#F0CF8E] shadow-lg hover:border-[#F0CF8E] hover:bg-[#1A171C] transition-all cursor-pointer ${
+          showTopBtn
+            ? 'opacity-100 translate-y-0 pointer-events-auto'
+            : 'opacity-0 translate-y-3 pointer-events-none'
+        }`}
+      >
+        <ArrowUp className="w-4 h-4" />
+      </button>
     </div>
   );
 }

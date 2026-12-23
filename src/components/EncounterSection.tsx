@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { useRef, useState } from 'react';
 import {
   ShieldAlert,
   Sword,
@@ -34,6 +34,13 @@ export function EncounterSection({
 }: Props) {
   const [activePhaseId, setActivePhaseId] = useState(encounter.phases[0]?.id ?? '');
   const [expandAll, setExpandAll] = useState(false);
+  const phaseContainerRef = useRef<HTMLDivElement>(null);
+
+  const jumpToPhase = (phaseId: string) => {
+    setExpandAll(false);
+    setActivePhaseId(phaseId);
+    phaseContainerRef.current?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  };
 
   const activeIndex = Math.max(
     0,
@@ -56,7 +63,7 @@ export function EncounterSection({
               src={encounter.heroArt}
               alt={encounter.name}
               fallbackLabel={`${ui.encounter.encounterPrefix} ${encounter.index}`}
-              className="w-full h-full object-cover object-center"
+              className="w-full h-full object-cover object-[50%_22%]"
             />
             <div className="absolute inset-0 bg-gradient-to-t from-[#131115] via-[#131115]/55 to-[#0B0A0C]/25" />
             <div className="absolute inset-0 bg-gradient-to-r from-[#131115]/90 via-[#131115]/40 to-transparent" />
@@ -174,8 +181,11 @@ export function EncounterSection({
         )}
 
         {/* Phase Tabs + Expand All Toggle */}
-        <div className="rounded-2xl border border-[#D9AE62]/20 bg-[#131115] overflow-hidden">
-          <div className="border-b border-[#D9AE62]/15 bg-[#0B0A0C]/60 px-4 sm:px-6 py-3 flex flex-wrap items-center justify-between gap-3">
+        <div
+          ref={phaseContainerRef}
+          className="scroll-mt-20 rounded-2xl border border-[#D9AE62]/20 bg-[#131115]"
+        >
+          <div className="sticky top-16 z-20 rounded-t-2xl border-b border-[#D9AE62]/15 bg-[#0B0A0C]/92 backdrop-blur-xl px-4 sm:px-6 py-3 flex flex-wrap items-center justify-between gap-3">
             <div className="flex items-center gap-1.5 overflow-x-auto no-scrollbar py-0.5">
               {encounter.phases.map((phase) => {
                 const active = !expandAll && phase.id === currentPhase?.id;
@@ -256,7 +266,7 @@ export function EncounterSection({
                       <button
                         disabled={activeIndex === 0}
                         onClick={() =>
-                          setActivePhaseId(encounter.phases[activeIndex - 1].id)
+                          jumpToPhase(encounter.phases[activeIndex - 1].id)
                         }
                         className="inline-flex items-center gap-1.5 rounded-lg border border-[#D9AE62]/20 bg-[#1A171C] px-3.5 py-2 text-xs font-medium text-[#F3EDE2] hover:border-[#D9AE62]/50 disabled:opacity-35 disabled:cursor-not-allowed cursor-pointer"
                       >
@@ -269,7 +279,7 @@ export function EncounterSection({
                       <button
                         disabled={activeIndex === encounter.phases.length - 1}
                         onClick={() =>
-                          setActivePhaseId(encounter.phases[activeIndex + 1].id)
+                          jumpToPhase(encounter.phases[activeIndex + 1].id)
                         }
                         className="inline-flex items-center gap-1.5 rounded-lg border border-[#D9AE62]/20 bg-[#1A171C] px-3.5 py-2 text-xs font-medium text-[#F3EDE2] hover:border-[#D9AE62]/50 disabled:opacity-35 disabled:cursor-not-allowed cursor-pointer"
                       >

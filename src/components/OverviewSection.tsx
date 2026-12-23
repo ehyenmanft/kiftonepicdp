@@ -262,7 +262,7 @@ export function OverviewSection({
                     src={enc.heroArt}
                     alt={enc.name}
                     fallbackLabel={enc.name}
-                    className="w-full h-full object-cover object-center group-hover:scale-[1.03] transition-transform duration-500"
+                    className="w-full h-full object-cover object-[50%_22%] group-hover:scale-[1.03] transition-transform duration-500"
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-[#131115] via-[#131115]/35 to-transparent" />
                   <div className="absolute top-3 left-3 inline-flex items-center gap-2 rounded-lg border border-[#D9AE62]/30 bg-[#0B0A0C]/80 backdrop-blur px-2.5 py-1">
