@@ -16,6 +16,7 @@ export const DEFAULT_UI: UiStrings = {
     eyebrow: 'Destiny 2 · Epic Raid Field Manual',
     writtenBy: 'Written by',
     graphicsBy: 'Graphics by',
+    webBy: 'Web guide built by',
     shoutouts: 'Shoutouts',
     primaryCta: 'Start: Agraios → Epoptes → Iatros',
     secondaryCta: 'Jump to Koregos',

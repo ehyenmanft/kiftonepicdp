@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { ArrowRight, Compass, User, Palette, Users } from 'lucide-react';
+import { ArrowRight, Compass, User, Palette, Users, Code2 } from 'lucide-react';
 import type { GuideContent, UiStrings } from '../types';
 
 interface Props {
@@ -62,6 +62,11 @@ export function Hero({ content, ui }: Props) {
             <Palette className="w-3.5 h-3.5 text-[#D9AE62]" />
             {ui.hero.graphicsBy}{' '}
             <strong className="text-[#F3EDE2] font-semibold">{content.meta.graphicsBy}</strong>
+          </span>
+          <span className="inline-flex items-center gap-1.5">
+            <Code2 className="w-3.5 h-3.5 text-[#D9AE62]" />
+            {ui.hero.webBy}{' '}
+            <strong className="text-[#F0CF8E] font-semibold">Ehyenma.nft</strong>
           </span>
           <span className="inline-flex items-center gap-1.5">
             <Users className="w-3.5 h-3.5 text-[#D9AE62]" />

@@ -31,6 +31,7 @@ interface RawUiJson {
     jumpToEncounters: string;
     authorLabel: string;
     graphicsLabel: string;
+    webByLabel: string;
     shoutoutsLabel: string;
     recommendedOrderLabel: string;
   }>;
@@ -134,6 +135,7 @@ function mapRawUiToUiStrings(base: UiStrings, raw?: RawUiJson): UiStrings {
       ...base.hero,
       writtenBy: raw.hero?.authorLabel ?? base.hero.writtenBy,
       graphicsBy: raw.hero?.graphicsLabel ?? base.hero.graphicsBy,
+      webBy: raw.hero?.webByLabel ?? base.hero.webBy,
       shoutouts: raw.hero?.shoutoutsLabel ?? base.hero.shoutouts,
       primaryCta: raw.hero?.readGuide ?? base.hero.primaryCta,
       secondaryCta: raw.hero?.jumpToEncounters ?? base.hero.secondaryCta,

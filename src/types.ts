@@ -176,6 +176,7 @@ export interface UiStrings {
     eyebrow: string;
     writtenBy: string;
     graphicsBy: string;
+    webBy: string;
     shoutouts: string;
     primaryCta: string;
     secondaryCta: string;

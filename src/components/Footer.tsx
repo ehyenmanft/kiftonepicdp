@@ -63,6 +63,10 @@ export function Footer({ content, ui, lang, onChangeLang }: Props) {
                 <span className="text-[#F3EDE2] font-medium">{content.meta.graphicsBy}</span>
               </li>
               <li>
+                {ui.hero.webBy}:{' '}
+                <span className="text-[#F0CF8E] font-medium">Ehyenma.nft</span>
+              </li>
+              <li>
                 {ui.hero.shoutouts}:{' '}
                 <span className="text-[#F3EDE2]">{content.meta.shoutouts.join(', ')}</span>
               </li>
