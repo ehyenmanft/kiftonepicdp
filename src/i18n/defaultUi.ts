@@ -1,7 +1,7 @@
 import type { LangCode, UiStrings } from '../types';
 
 export const DEFAULT_UI: UiStrings = {
-  brandShort: 'Epic DP',
+  brandShort: 'Desert Perpetual, Epic',
   brandTag: 'Tactical Codex',
   loadingTitle: 'Loading Guide Content',
   loadingBody: 'Waiting for guide data.',

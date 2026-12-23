@@ -46,11 +46,12 @@ export function Navbar({
           href="#top"
           className="flex items-center gap-2.5 shrink-0 group focus:outline-none"
         >
-          <div className="w-8 h-8 rounded-lg border border-[#D9AE62]/45 bg-[#1A171C] flex items-center justify-center group-hover:border-[#F0CF8E] transition-colors">
-            <svg viewBox="0 0 24 24" className="w-4 h-4 text-[#D9AE62]" fill="none" stroke="currentColor" strokeWidth="1.8">
-              <polygon points="12,2 21,7 21,17 12,22 3,17 3,7" />
-              <circle cx="12" cy="12" r="3" />
-            </svg>
+          <div className="w-9 h-9 rounded-lg border border-[#D9AE62]/45 bg-[#1A171C] flex items-center justify-center group-hover:border-[#F0CF8E] transition-colors">
+            <img
+              src="./art/destiny-raid-icon.svg"
+              alt="Destiny 2 Raid"
+              className="w-6 h-6 object-contain"
+            />
           </div>
           <div className="leading-none">
             <div className="font-display text-sm font-bold tracking-tight text-[#F3EDE2]">
