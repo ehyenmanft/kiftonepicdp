@@ -1,0 +1,102 @@
+{
+  "siteTitle": "Epic Desert Perpetual Guide",
+  "nav": {
+    "overview": "Overview",
+    "agraios": "Agraios",
+    "epoptes": "Epoptes",
+    "iatros": "Iatros",
+    "koregos": "Koregos",
+    "tools": "Tools",
+    "memories": "Fading Memories",
+    "faq": "Key Notes & FAQ",
+    "tracker": "Run Tracker",
+    "simulator": "Order Simulator"
+  },
+  "search": {
+    "placeholder": "Search mechanics, buffs, callouts...",
+    "noResults": "No matching sections found.",
+    "clear": "Clear",
+    "resultsCount": "{count} results"
+  },
+  "hero": {
+    "readGuide": "Start Reading",
+    "jumpToEncounters": "Jump to Encounters",
+    "authorLabel": "Guide by",
+    "graphicsLabel": "Graphics by",
+    "shoutoutsLabel": "Shoutouts",
+    "recommendedOrderLabel": "Recommended Order"
+  },
+  "controls": {
+    "language": "Language",
+    "expandAll": "Expand All",
+    "collapseAll": "Collapse All",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "backToTop": "Back to top",
+    "viewImage": "View full image",
+    "closeModal": "Close",
+    "showImages": "Show screenshots",
+    "hideImages": "Hide screenshots",
+    "previousPhase": "Previous phase",
+    "nextPhase": "Next phase",
+    "jumpToBoss": "Jump to boss guide"
+  },
+  "encounter": {
+    "overviewTab": "Overview",
+    "banesTitle": "Banes (If Applicable)",
+    "loadoutsTitle": "Recommended Loadouts",
+    "bossTypeLabel": "Boss Type",
+    "recommendedSlotLabel": "Recommended Slot",
+    "memoryGrantedLabel": "Memory Granted",
+    "roleSplitLabel": "Role Split",
+    "doLabel": "Do",
+    "dontLabel": "Don't",
+    "phaseProgress": "Phase {current} of {total}",
+    "completedLabel": "Completed",
+    "markComplete": "Mark Complete"
+  },
+  "simulator": {
+    "title": "Encounter Order & Fading Memories Simulator",
+    "subtitle": "Pick the order you run Agraios, Epoptes, and Iatros to see which Fading Memory appears in every encounter and in Koregos.",
+    "resetRecommended": "Use Recommended Order",
+    "slot1": "1st Encounter",
+    "slot2": "2nd Encounter",
+    "slot3": "3rd Encounter",
+    "slot4": "Final Boss",
+    "activeMemory": "Active Memory",
+    "orbLocation": "Orb Location",
+    "whenActive": "When It Triggers",
+    "koregosOrder": "Koregos Room & Memory Sequence",
+    "koregosStartingNote": "Starting with Koregos directly randomizes the room order on every wipe.",
+    "difficultyEasy": "Recommended",
+    "difficultyStandard": "Standard",
+    "difficultyHard": "Challenging",
+    "swapHint": "Select encounters above to reorder them."
+  },
+  "tracker": {
+    "title": "Fireteam Run & Checklist Tracker",
+    "subtitle": "Track encounter clears, puzzle progress, and key reminders during your run. Saved locally in your browser.",
+    "resetProgress": "Reset Tracker",
+    "progressLabel": "Progress",
+    "encountersHeading": "Encounters Cleared",
+    "checklistHeading": "Pre-Run & Mechanic Checklist",
+    "notesHeading": "Chronon / Callout Scratchpad",
+    "notesPlaceholder": "Jot down coil colors (1-5), Iatros order (R/B/W), or Koregos canisters here...",
+    "clearNotes": "Clear Notes"
+  },
+  "calloutLabels": {
+    "info": "Note",
+    "warning": "Warning",
+    "bug": "Known Bug / Recovery",
+    "tip": "Tip",
+    "example": "Example"
+  },
+  "footer": {
+    "disclaimer": "Fan-made raid guide built for the Destiny 2 community. All game terms, mechanics, and trademarks belong to Bungie.",
+    "sourceLabel": "Based on The Complete Epic Desert Perpetual Guide",
+    "authorLabel": "Written by",
+    "graphicsLabel": "Graphics by",
+    "shoutoutsLabel": "Shoutouts",
+    "scrollTop": "Back to top"
+  }
+}

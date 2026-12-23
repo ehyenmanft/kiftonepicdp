@@ -1,0 +1,102 @@
+{
+  "siteTitle": "Epic Desert Perpetual Guide",
+  "nav": {
+    "overview": "Übersicht",
+    "agraios": "Agraios",
+    "epoptes": "Epoptes",
+    "iatros": "Iatros",
+    "koregos": "Koregos",
+    "tools": "Tools",
+    "memories": "Schwindende Erinnerungen",
+    "faq": "Hinweise & FAQ",
+    "tracker": "Run-Tracker",
+    "simulator": "Reihenfolge-Simulator"
+  },
+  "search": {
+    "placeholder": "Mechaniken, Buffs, Callouts suchen...",
+    "noResults": "Keine passenden Abschnitte gefunden.",
+    "clear": "Löschen",
+    "resultsCount": "{count} Ergebnisse"
+  },
+  "hero": {
+    "readGuide": "Guide lesen",
+    "jumpToEncounters": "Zu den Encountern",
+    "authorLabel": "Guide von",
+    "graphicsLabel": "Grafiken von",
+    "shoutoutsLabel": "Danke an",
+    "recommendedOrderLabel": "Empfohlene Reihenfolge"
+  },
+  "controls": {
+    "language": "Sprache",
+    "expandAll": "Alle aufklappen",
+    "collapseAll": "Alle zuklappen",
+    "openMenu": "Menü öffnen",
+    "closeMenu": "Menü schließen",
+    "backToTop": "Nach oben",
+    "viewImage": "Vollbild ansehen",
+    "closeModal": "Schließen",
+    "showImages": "Screenshots anzeigen",
+    "hideImages": "Screenshots ausblenden",
+    "previousPhase": "Vorherige Phase",
+    "nextPhase": "Nächste Phase",
+    "jumpToBoss": "Zum Boss-Guide"
+  },
+  "encounter": {
+    "overviewTab": "Übersicht",
+    "banesTitle": "Flüche (falls aktiv)",
+    "loadoutsTitle": "Empfohlene Loadouts",
+    "bossTypeLabel": "Boss-Typ",
+    "recommendedSlotLabel": "Empfohlener Slot",
+    "memoryGrantedLabel": "Verliehene Erinnerung",
+    "roleSplitLabel": "Rollenverteilung",
+    "doLabel": "Machen",
+    "dontLabel": "Vermeiden",
+    "phaseProgress": "Phase {current} von {total}",
+    "completedLabel": "Erledigt",
+    "markComplete": "Als erledigt markieren"
+  },
+  "simulator": {
+    "title": "Encounter-Reihenfolge & Erinnerungs-Simulator",
+    "subtitle": "Wähle die Reihenfolge für Agraios, Epoptes und Iatros, um zu sehen, welche Schwindende Erinnerung in jedem Encounter und bei Koregos erscheint.",
+    "resetRecommended": "Empfohlene Reihenfolge nutzen",
+    "slot1": "1. Encounter",
+    "slot2": "2. Encounter",
+    "slot3": "3. Encounter",
+    "slot4": "Endboss",
+    "activeMemory": "Aktive Erinnerung",
+    "orbLocation": "Orb-Position",
+    "whenActive": "Wann sie auslöst",
+    "koregosOrder": "Koregos Raum- & Erinnerungsreihenfolge",
+    "koregosStartingNote": "Wenn du direkt mit Koregos startest, wird die Raumreihenfolge bei jedem Wipe neu ausgewürfelt.",
+    "difficultyEasy": "Empfohlen",
+    "difficultyStandard": "Standard",
+    "difficultyHard": "Anspruchsvoll",
+    "swapHint": "Wähle oben Encounter aus, um sie neu anzuordnen."
+  },
+  "tracker": {
+    "title": "Einsatztrupp Run- & Checklisten-Tracker",
+    "subtitle": "Verfolge abgeschlossene Encounter, Puzzle-Fortschritt und wichtige Erinnerungen während deines Runs. Wird lokal im Browser gespeichert.",
+    "resetProgress": "Tracker zurücksetzen",
+    "progressLabel": "Fortschritt",
+    "encountersHeading": "Abgeschlossene Encounter",
+    "checklistHeading": "Pre-Run- & Mechanik-Checkliste",
+    "notesHeading": "Chronon- / Callout-Notizblock",
+    "notesPlaceholder": "Notiere hier Spulenfarben (1–5), Iatros-Reihenfolge (R/B/W) oder Koregos-Kanister...",
+    "clearNotes": "Notizen löschen"
+  },
+  "calloutLabels": {
+    "info": "Hinweis",
+    "warning": "Warnung",
+    "bug": "Bekannter Bug / Recovery",
+    "tip": "Tipp",
+    "example": "Beispiel"
+  },
+  "footer": {
+    "disclaimer": "Fan-gemachter Raid-Guide für die Destiny-2-Community. Alle Spielbegriffe, Mechaniken und Marken gehören Bungie.",
+    "sourceLabel": "Basiert auf The Complete Epic Desert Perpetual Guide",
+    "authorLabel": "Geschrieben von",
+    "graphicsLabel": "Grafiken von",
+    "shoutoutsLabel": "Danke an",
+    "scrollTop": "Nach oben"
+  }
+}

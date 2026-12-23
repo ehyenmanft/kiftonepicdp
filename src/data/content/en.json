@@ -1,0 +1,1678 @@
+{
+  "lang": "en",
+  "meta": {
+    "title": "The Complete Epic Desert Perpetual Guide",
+    "subtitle": "Every encounter explained from the base up — mechanics, colored Chronons, Fading Memories, loadouts, callouts, and bug recoveries.",
+    "author": "Kifton",
+    "graphicsBy": "Federal",
+    "shoutouts": ["Sav", "Kronk", "Froggy", "Wookie", "Time", "Vice"],
+    "quickStats": [
+      { "value": "4", "label": "Epic Encounters" },
+      { "value": "3", "label": "Chronon Colors" },
+      { "value": "70", "label": "Spoils / Secret Chest" },
+      { "value": "0", "label": "-20 Delta Removed" }
+    ]
+  },
+  "overview": {
+    "introParagraphs": [
+      "Welcome to The Complete Epic Desert Perpetual Guide. All encounters are explained from the base up, with starting notes at the top of each encounter giving a quick breakdown of what remained the same and what changed from regular Desert Perpetual.",
+      "One of the first major changes you'll notice when beginning this raid is the ability to choose your encounter order. The raid carries over specific modifiers from previous encounters called Fading Memories."
+    ],
+    "keyNotesTitle": "Key Notes & FAQ",
+    "keyNotes": [
+      {
+        "title": "Encounters Explained From Base Up",
+        "body": "All encounters will be explained from the base up. See the starting notes of each encounter for a quick breakdown of what remained the same and a brief description of the changes.",
+        "tag": "Approach"
+      },
+      {
+        "title": "-20 Delta Removed in Monument of Triumph",
+        "body": "(-20) Delta has been removed in Monument of Triumph. Boss health is lower than regular Desert Perpetual because of this.",
+        "tag": "Changes"
+      },
+      {
+        "title": "70 Spoils Per Secret Chest",
+        "body": "Tokens + Battalions will net you 70 Spoils per secret chest.",
+        "tag": "Rewards"
+      },
+      {
+        "title": "Atlas & Almanac Puzzles (Retroactive)",
+        "body": "Atlas and Almanac puzzles are retroactive and are tracked under “Network Technician” under the raid seal. They will also count as 10/12 for Map and Territory. Note: if someone in the fireteam has Map and Territory progress, there is a chance the puzzles might not spawn in the areas they've already collected. You will have to come back to them later.",
+        "tag": "Puzzles"
+      }
+    ],
+    "fadingMemories": {
+      "title": "Fading Memories & Encounter Order",
+      "description": "One of the first major changes you'll notice when beginning this raid is the ability to choose your encounters. The raid carries over certain modifiers to the next encounter, called Fading Memories. The first encounter you do will always start with the laser attack Koregos does during the DPS phase of regular Desert Perpetual. These modifications show up during lockout / wipe mechanics (i.e. Triangle for Epoptes) as well as during the damage phase. They come from a Vex / Arc-looking orb floating somewhere near the boss damage / mechanic areas.",
+      "recommendedOrder": ["agraios", "epoptes", "iatros"],
+      "recommendedNote": "I usually recommend Agraios > Epoptes > Iatros because each memory mechanic is really easy to counter in this order. Other orders such as Epoptes > Agraios > Iatros may be more difficult to adapt to. Most pages of this guide display images of the encounters being done in this order, with reminders of where the other memory orbs will be.",
+      "memoriesBySource": [
+        {
+          "source": "koregos",
+          "memoryName": "Koregos Laser",
+          "summary": "Always active during whichever encounter you choose first. Fires the sweeping laser attack from regular Desert Perpetual's Koregos DPS phase.",
+          "whereItAppears": "Agraios: Above middle plate, nearby / inside the hourglass ring. Epoptes: Nearby each boss, inside and outside (not surrounding the triangle). Iatros: Above damage plate area, slightly behind the boss.",
+          "whenItTriggers": "Epoptes: During triangle mechanic and damage phase, inside both rooms and outside. Agraios: During 2nd phase (Variable / Recharge), coming from above middle plate. Iatros: During the damage phase, above and behind the boss (paired with Diastole).",
+          "tips": [
+            "On Epoptes, the Koregos laser orb spawns nearby the boss rather than surrounding the triangle."
+          ]
+        },
+        {
+          "source": "agraios",
+          "memoryName": "Variable Elimination",
+          "summary": "A countdown laser that targets players like Seraph towers. Breaking line of sight resets the countdown to 10.",
+          "whereItAppears": "Epoptes: Above each boss, surrounding the triangle mechanic inside. Iatros: Above damage plate area, slightly behind the boss.",
+          "whenItTriggers": "Epoptes: During triangle mechanics inside and outside; during damage inside only. Iatros: During damage phase (paired with Diastole).",
+          "tips": [
+            "On Epoptes inside, getting close to the Hydra's shield breaks line of sight. Outside, crouch against the raised ledge surrounding the pit.",
+            "Because it only appears inside during Epoptes damage, outside DPS players are completely unobstructed."
+          ]
+        },
+        {
+          "source": "epoptes",
+          "memoryName": "Detain Drones",
+          "summary": "Spawns 3 detain drones that chase and trap players inside detainment bubbles. You cannot free yourself when detained on Epoptes-style drones unless noted.",
+          "whereItAppears": "Agraios: Above middle plate / hourglass and near coils on chronon deposit. Iatros: Above damage plate area, slightly behind the boss.",
+          "whenItTriggers": "Agraios: Any time you jump into a coil OR jump through the hourglass hoop with Chronons. Iatros: During damage phase (paired with Diastole), spawning sets of 3 every time Diastole resets.",
+          "tips": [
+            "Avoid doing Epoptes before Agraios unless your team is ready to constantly clear detain drones after every Chronon deposit.",
+            "On Iatros damage, placing a Ward of Dawn (Bubble) directly on the plate helps keep detain drones out."
+          ]
+        },
+        {
+          "source": "iatros",
+          "memoryName": "Diastole (Now with Suspend)",
+          "summary": "A 4-box beat indicator appears at the top of your screen. Anyone on the ground when it hits 4 gets launched upward and suspended for a few seconds.",
+          "whereItAppears": "Agraios: Above middle plate, nearby / inside the hourglass ring. Epoptes: Nearby each boss, inside and outside.",
+          "whenItTriggers": "Epoptes: During triangle mechanic and damage phase, inside both rooms and outside. Agraios: During 2nd phase (Variable / Recharge) and damage phase.",
+          "tips": [
+            "Jump as the 4th beat hits to avoid being launched and suspended."
+          ]
+        }
+      ]
+    },
+    "blocks": [
+      {
+        "type": "image",
+        "imgIndex": 1,
+        "caption": "The Complete Epic Desert Perpetual Guide banner art by Federal."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Memory Orb Locations & Triggers Reference"
+      },
+      {
+        "type": "table",
+        "headers": ["Encounter", "Memory Orb Location", "If Koregos Laser", "If Diastole", "If Variable Elimination", "If Detain Drones"],
+        "rows": [
+          [
+            "Agraios",
+            "Above middle plate, nearby / inside the hourglass ring.",
+            "2nd phase (Variable / Recharge) from above middle plate.",
+            "2nd phase (Variable / Recharge) and damage phase.",
+            "N/A (Agraios native mechanic)",
+            "Any time you jump in a coil or through the hourglass hoop with Chronons."
+          ],
+          [
+            "Epoptes",
+            "Nearby each boss, inside and outside. Can surround the triangle above the inside boss (Koregos laser stays nearby boss).",
+            "Triangle mechanic and damage phase, inside both rooms and outside.",
+            "Triangle mechanic and damage phase, inside both rooms and outside.",
+            "Triangle mechanics inside & outside; damage phase inside only.",
+            "N/A (Epoptes native mechanic)"
+          ],
+          [
+            "Iatros",
+            "Above damage plate area, slightly behind the boss.",
+            "Damage phase, above and behind the boss (paired with Diastole).",
+            "N/A (Iatros native mechanic)",
+            "Damage phase (paired with Diastole).",
+            "Damage phase (paired with Diastole)."
+          ]
+        ]
+      },
+      {
+        "type": "image",
+        "imgIndex": 2,
+        "caption": "Recommended encounter order overview: Agraios > Epoptes > Iatros."
+      },
+      {
+        "type": "image",
+        "imgIndex": 3,
+        "caption": "Agraios, Inherent — Recommended 1st encounter."
+      },
+      {
+        "type": "image",
+        "imgIndex": 4,
+        "caption": "Epoptes, Lord of Quanta — Recommended 2nd encounter."
+      },
+      {
+        "type": "image",
+        "imgIndex": 5,
+        "caption": "Koregos, Fractured In Time — Final encounter."
+      }
+    ]
+  },
+  "encounters": [
+    {
+      "id": "agraios",
+      "index": "01",
+      "name": "Agraios, Inherent",
+      "subtitle": "Colored Chronons, 5 Coils & Taycon Alignment",
+      "bossType": "Hobgoblin",
+      "recommendedSlot": "1st Encounter",
+      "memoryGranted": "Variable Elimination",
+      "roleSplit": "3 Chronon Runners / 3 Plate Buffs",
+      "heroArt": "./art/boss-agraios.png",
+      "summary": "The base of the encounter remains the same: fill all 5 coils, kill Wyverns, plate up, avoid Variable Elimination while aligning, and start damage. The main difference is colored Chronons — Cinnabar (Red), Cobalt (Blue), and Antimony (White). Each coil now requires a specific color to turn on; depositing the wrong color kills you, or wipes the team during the Recharge / Variable phase.",
+      "banes": [
+        { "name": "Hydra", "effect": "Hypernova" },
+        { "name": "Goblins / Fanatics", "effect": "Caltrops" },
+        { "name": "Wyverns", "effect": "Slow (they will sprint towards mid and not use their jump attack as often)" }
+      ],
+      "loadouts": [
+        { "role": "DPS / Burst", "items": "Close-range burst is good — do enough and you'll prevent long-range damage. Examples: Wolfsbane, Blade Barrage, Strand setups, shotgun setups, rockets, etc." },
+        { "role": "Support", "items": "A debuff and Well of Radiance are always a good idea." },
+        { "role": "Survivability", "items": "Sniper Resist + Solar Resist (or Void Resist for Wyverns) helps survival." }
+      ],
+      "phases": [
+        {
+          "id": "setup",
+          "tabLabel": "Setup",
+          "title": "Starting Notes & Arena Setup",
+          "blocks": [
+            {
+              "type": "image",
+              "imgIndex": 6,
+              "caption": "Agraios, Inherent boss graphic by Federal."
+            },
+            {
+              "type": "callout",
+              "variant": "info",
+              "title": "What Changed From Regular Desert Perpetual",
+              "body": "The base of the encounter remains the same: fill all 5 coils, kill Wyverns, plate up, avoid Variable Elimination while aligning, and start damage. The main difference is the colored Chronons: Cinnabar (Red), Cobalt (Blue), and Antimony (White). Each coil now requires a specific color to turn on. You will die if you deposit the wrong color, or wipe if you do so during the Recharge / Variable phase."
+            },
+            {
+              "type": "image",
+              "imgIndex": 7,
+              "caption": "Cinnabar (Red) Chronon reference."
+            },
+            {
+              "type": "image",
+              "imgIndex": 8,
+              "caption": "Antimony (White) Chronon reference."
+            },
+            {
+              "type": "image",
+              "imgIndex": 9,
+              "caption": "Cobalt (Blue) Chronon reference."
+            },
+            {
+              "type": "heading",
+              "level": 3,
+              "text": "Beginning the Encounter"
+            },
+            {
+              "type": "paragraph",
+              "text": "Split into 2 teams: 3 Chronon runners and 3 Plate buffs. This split is needed for the 2nd phase, and clear communication on who goes where during that time will help."
+            },
+            {
+              "type": "paragraph",
+              "text": "Looking at the middle structure, the coils can be labeled however you'd like. The usual calls are 1 through 5, with 1 being the one on the left close to the lower angle of the sundial, and 5 being on the right of the lower angle of the sundial. The entire encounter's mechanics revolve around turning these on."
+            },
+            {
+              "type": "image",
+              "imgIndex": 10,
+              "caption": "Standard coil numbering (1–5) looking at the middle sundial structure."
+            },
+            {
+              "type": "paragraph",
+              "text": "On the outer portions of the arena are 5 floating platforms — 3 on the left and 2 on the right. They usually follow the same numbering system as the coils for easy communication. Underneath each of these platforms you'll see a Vex gate and a cylinder pillar with a small Vex node embedded into it. These areas are where Minotaurs spawn to progress mechanics, with the pillar being the object one of the Plate team must interact with (Aligning)."
+            },
+            {
+              "type": "image",
+              "imgIndex": 11,
+              "caption": "Floating platform and Minotaur spawn gate area."
+            },
+            {
+              "type": "image",
+              "imgIndex": 12,
+              "caption": "Cylinder pillar with embedded Vex node used for Aligning."
+            },
+            {
+              "type": "paragraph",
+              "text": "On each coil you'll notice a canister on the outside portion of the rings. These canisters are also located by each Minotaur spawn area and show what color Chronon the Minotaur spawned from the portal is holding."
+            },
+            {
+              "type": "image",
+              "imgIndex": 13,
+              "caption": "Coil exterior canister location."
+            },
+            {
+              "type": "image",
+              "imgIndex": 14,
+              "caption": "Minotaur spawn canister showing Cinnabar (Red)."
+            },
+            {
+              "type": "image",
+              "imgIndex": 15,
+              "caption": "Minotaur spawn canister showing Cobalt (Blue)."
+            },
+            {
+              "type": "image",
+              "imgIndex": 16,
+              "caption": "Minotaur spawn canister showing Antimony (White)."
+            },
+            {
+              "type": "callout",
+              "variant": "warning",
+              "title": "Important Canister Behavior",
+              "body": "When the Minotaur canisters change colors, it will change the color the Minotaur is holding even if it is alive. If the Chronon is already on the ground, it will NOT change."
+            }
+          ]
+        },
+        {
+          "id": "phase-1",
+          "tabLabel": "Phase 1",
+          "title": "Phase 1: Charging the Coils",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Main objective: Power on all 5 coils."
+            },
+            {
+              "type": "paragraph",
+              "text": "Once you begin the encounter, take note of two things. First, the new spinning hoop spawning at the top of the sundial — this is the “Hourglass” that is present in 2 other encounters and is always used by jumping a Chronon into it. Second, the boss splits apart and teleports onto the floating platforms around the arena."
+            },
+            {
+              "type": "image",
+              "imgIndex": 17,
+              "caption": "Agraios splitting and the Hourglass ring spawning at the top of the sundial."
+            },
+            {
+              "type": "paragraph",
+              "text": "If you look up at the versions of the boss, 3 of them have unique names and one has no name above its head (that is the main boss). They match the 3 Plate buffs you'll encounter throughout the raid: Agraios Made Constant (Constant Temporality), Agraios Made Cyclical (Cyclical Temporality), and Agraios Made Absolute (Absolute Temporality). They spread out randomly."
+            },
+            {
+              "type": "image",
+              "imgIndex": 18,
+              "caption": "Agraios Made Constant."
+            },
+            {
+              "type": "image",
+              "imgIndex": 19,
+              "caption": "Agraios Made Cyclical."
+            },
+            {
+              "type": "image",
+              "imgIndex": 20,
+              "caption": "Agraios Made Absolute."
+            },
+            {
+              "type": "paragraph",
+              "text": "For the charging phase, which clone is where is largely unimportant unless you want to keep an eye on where you may be going in Phase 2, as the Plate team will need to interact with their matching boss to Align."
+            },
+            {
+              "type": "paragraph",
+              "text": "Under each platform there will be a few Goblins to kill. Once killed, a Hydra spawns in the back portion of the map in the downed ship. This Hydra controls the spawn of the Minotaurs and subsequently the Chronons."
+            },
+            {
+              "type": "steps",
+              "title": "Managing the 15-Chronon Limit (3 Waves)",
+              "steps": [
+                { "label": "Wave 1", "title": "Scout & Cycle", "detail": "All 5 Chronons get picked up and used to discover coil colors." },
+                { "label": "Wave 2", "title": "Charge Needed Coils", "detail": "Only the necessary Minotaurs get killed for their Chronons." },
+                { "label": "Wave 3", "title": "Finish & Prep Phase 2", "detail": "Finishing touches on remaining coils and holding one of each color for Phase 2." }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "text": "You always start with 3 of one color and 2 of another. Let's say Wave 1 gives 2 Red Chronons and 3 Blue Chronons. These all get picked up; one person runs either color through the Hourglass. This takes your Chronon, rotates all Minotaur canisters to be either color that wasn't the one you put in, and shows your color in either 2 or 1 of the exterior coil canisters."
+            },
+            {
+              "type": "image",
+              "imgIndex": 21,
+              "caption": "Checking a Red Chronon in the Hourglass and seeing coil 4 activate."
+            },
+            {
+              "type": "callout",
+              "variant": "warning",
+              "title": "Only Run One Chronon Through at a Time",
+              "body": "If you run two through simultaneously, it will consume an extra Chronon without giving information. Look at the Hourglass ring: if it has a colored sand animation falling off it, wait until it finishes before checking another color."
+            },
+            {
+              "type": "callout",
+              "variant": "example",
+              "title": "Deduction Logic (2 Pairs + 1 Solo)",
+              "body": "The colors required are always split into 2 pairs of 2 and 1 solo. If you throw a Red Chronon into the Hourglass, coil 4 lights up Red for 5 seconds and all Minotaur canisters cycle to White or Blue. Next, testing a Blue Chronon cycles canisters to Red and White and reveals coils 1 and 2 need Cobalt. Therefore, coils 3 and 5 MUST be White."
+            },
+            {
+              "type": "list",
+              "ordered": true,
+              "items": [
+                "You can pick up a new Chronon if 100% necessary, however it deletes your in-hand Chronon.",
+                "If this is your second encounter and you started the raid with Epoptes, every time you deposit a Chronon in the Hourglass or a coil you will spawn 3 Detain Drones.",
+                "The colors required are random and preset each charge phase.",
+                "You can dunk into the coils at any time during the charge phase, so long as they are inactive.",
+                "If you need a Blue on the field with only Red and White available, cycle what you no longer need. An easy way to avoid running out of spawns is to start by cycling the color that only has two spawns on the field."
+              ]
+            },
+            {
+              "type": "comparison",
+              "doTitle": "Do (Preserving Chronon Spawns)",
+              "doItems": [
+                "3 and 4 are charged, someone is holding a White Chronon and another one is available. Kill 1 White Minotaur and jump it through the Hourglass. You now have a spare White being held for Phase 2."
+              ],
+              "dontTitle": "Don't (Wasting Wave 3 Spawns)",
+              "dontItems": [
+                "3 and 4 are charged, you are holding White and kill another White Minotaur. You jump through the Hourglass with White, let the one on the ground despawn, and go look for Blue. If you killed Minotaurs on 1 and 5 and let them despawn, 1 and 5 are no longer available when Blue and Red cycle in — risking not having enough spawns to finish Phase 1 on Wave 3."
+              ]
+            },
+            {
+              "type": "heading",
+              "level": 3,
+              "text": "Finishing Phase 1"
+            },
+            {
+              "type": "paragraph",
+              "text": "Once all 5 coils are charged, take care of the Wyverns that spawn under all 4 copies of the boss and begin setting up for Phase 2."
+            },
+            {
+              "type": "callout",
+              "variant": "warning",
+              "title": "“Agraios grows impatient with this test”",
+              "body": "If you see this text prompt, you are 30 seconds away from being forced into Phase 2 whether or not all 5 coils are charged. In this case, plate up as soon as possible."
+            },
+            {
+              "type": "callout",
+              "variant": "tip",
+              "title": "Prepping Phase 2 Chronons",
+              "body": "Try to have your designated Phase 2 Chronon team hold one of each color: one person holds White, one holds Blue, and one holds Red. This isn't strictly necessary, but it guarantees at least 2 immediate coil charges — and possibly 3 if the solo color is called."
+            }
+          ]
+        },
+        {
+          "id": "phase-2",
+          "tabLabel": "Phase 2",
+          "title": "Phase 2: Alignment & Recharging the Coils",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Main objective: Recharge the coils with the same colors you figured out in Phase 1 while avoiding Variable Elimination. You are timed."
+            },
+            {
+              "type": "image",
+              "imgIndex": 22,
+              "caption": "Memory orb location above middle plate. In this run Agraios was 1st, so the Koregos laser appears. After Iatros you'd see Diastole; if Epoptes was earlier, Detain Drones trigger every time you deposit a Chronon."
+            },
+            {
+              "type": "callout",
+              "variant": "info",
+              "title": "Important Starting Note",
+              "body": "If you are holding the solo color (Blue in our example) and that color is not required, do NOT cycle it. Cycling it overcomplicates Phase 2 by leaving all 3 colors on the field."
+            },
+            {
+              "type": "paragraph",
+              "text": "Once all 5 coils are turned on and your team is ready, have your 3 designated Plate team players hop onto each plate. You cannot solo plate — all 3 must be on plates for them to activate. Once you get your buff, you are free (encouraged even) to leave your plate."
+            },
+            {
+              "type": "table",
+              "headers": ["Plate Position", "Temporality Buff"],
+              "rows": [
+                ["Right plate", "Constant Temporality"],
+                ["Middle plate", "Absolute Temporality"],
+                ["Left plate", "Cyclical Temporality"]
+              ]
+            },
+            {
+              "type": "callout",
+              "variant": "warning",
+              "title": "Plate Buff Rules & Timer Reset",
+              "body": "Do NOT dunk a Chronon into any portals while holding a plate buff — it will kill you (it still counts for mechanics, so only do this as a last resort to avoid a wipe). Your buff is on a timer; reaching 0 kills you. Reset it by either: (1) Running any Chronon through the spinning Hourglass hoop (even if the memory orb is inside the hoop), or (2) Rarely, if damage is ruined and you refill all 5 coils from scratch with a plate buff."
+            },
+            {
+              "type": "image",
+              "imgIndex": 23,
+              "caption": "Plate team positions and Temporality buffs overview."
+            },
+            {
+              "type": "steps",
+              "title": "Two Ways to Start Phase 2",
+              "steps": [
+                { "label": "1", "title": "Force Aligning", "detail": "Find the boss matching your plate buff (e.g., Agraios Made Constant), run underneath its floating platform, and interact with the pillar (“Align”). This immediately begins Phase 2 with Variable Elimination coming from that boss." },
+                { "label": "2", "title": "Wait for Impatient Prompt", "detail": "Wait for “Agraios grows impatient with this test.” The boss will randomly start aiming Variable Elimination at everyone. Whichever clone is aiming, the matching plate buff player runs to its tower and interacts to Align. There is no required timer for aligning." }
+              ]
+            },
+            {
+              "type": "image",
+              "imgIndex": 24,
+              "caption": "Force aligning underneath the matching Agraios clone platform."
+            },
+            {
+              "type": "heading",
+              "level": 3,
+              "text": "Chronon Team & Variable Elimination"
+            },
+            {
+              "type": "paragraph",
+              "text": "Listen for the 4 coil numbers called by the Plate team (e.g. 1, 2, 4, 5). The colors remain the same as Phase 1. Once in Phase 2, all players aside from the two non-matching Plate team players see the coils flashing red along the ramp, outer light, and interior copper/metal lining. You have 1 minute to recharge the 4 correct coils or you wipe."
+            },
+            {
+              "type": "paragraph",
+              "text": "One Agraios copy aims Variable Elimination at everyone (like Seraph towers). Breaking line of sight before it hits 0 saves you — it immediately cuts off and resets back to 10 the next time you enter line of sight. Keep an eye on which clone is aiming, since its name matches the Plate team buff."
+            },
+            {
+              "type": "image",
+              "imgIndex": 25,
+              "caption": "Phase 2 Variable Elimination beam and flashing red coil visual."
+            },
+            {
+              "type": "heading",
+              "level": 3,
+              "text": "Plate With Matching Buff"
+            },
+            {
+              "type": "paragraph",
+              "text": "Clear ads and help locate colors for the Chronon team. Try not to kill Minotaurs, as a Chronon despawning can cause a wipe. Once you run to the tower and interact with it (Align), you receive the “Alignment” buff showing 5 empty squares."
+            },
+            {
+              "type": "image",
+              "imgIndex": 26,
+              "caption": "Aligned pillar underneath the matching boss clone."
+            },
+            {
+              "type": "image",
+              "imgIndex": 27,
+              "caption": "Alignment buff icon showing 5 empty squares."
+            },
+            {
+              "type": "heading",
+              "level": 3,
+              "text": "Plates Without Matching Buff"
+            },
+            {
+              "type": "paragraph",
+              "text": "Look at the coils: 3 will be flashing red and 2 will still have the same blue lights on the ramp / outer ring that they had when turned on in Phase 1. Call out which 2 are blue as soon as you can. If you see more than 2, call them all out — that means someone already recharged one of the other calls before you checked. There will be 4 in total, and each non-matching plate player begins by seeing 2 that their partner isn't seeing."
+            },
+            {
+              "type": "image",
+              "imgIndex": 28,
+              "caption": "CALL THIS ONE — blue light active on the coil ramp / outer ring."
+            },
+            {
+              "type": "image",
+              "imgIndex": 29,
+              "caption": "DO NOT call this one — flashing red coil."
+            },
+            {
+              "type": "callout",
+              "variant": "example",
+              "title": "Phase 2 Callout & Recharge Example",
+              "body": "Phase 1 colors: 1 = Blue, 2 & 4 = Red, 3 & 5 = White. Plate team hops on, and Agraios Made Cyclical begins aiming Variable Elimination. Absolute Temporality and Constant Temporality players call out which coils aren't flashing red: 2, 3, 4, 5. The Chronon team dunks: 2 (Red), 3 (White), 4 (Red), 5 (White) in any order. Call out what you dunk to avoid double-dunking! Since 1 wasn't called, Blue isn't needed — swap to Red or White. Meanwhile, Cyclical Temporality aligns at the pillar under Agraios Made Cyclical (can be done during or after recharge; not timed). Any incorrect color or incorrect call causes an immediate wipe."
+            },
+            {
+              "type": "heading",
+              "level": 3,
+              "text": "Gaining Taycon Alignment & Deflecting the Shot"
+            },
+            {
+              "type": "paragraph",
+              "text": "Once all 4 coils are recharged, all 5 coils return to their original blue state and the wipe timer ends. Whoever has the matching plate buff (Aligned) now runs through all 5 coils in any order. Each coil deactivates and fills in one square of your buff. Running through all 5 grants “Taycon Alignment,” which grants immunity to Variable Elimination and replaces your grenade."
+            },
+            {
+              "type": "image",
+              "imgIndex": 30,
+              "caption": "Running through all 5 coils to fill the Alignment squares."
+            },
+            {
+              "type": "image",
+              "imgIndex": 31,
+              "caption": "Filled Alignment buff progress."
+            },
+            {
+              "type": "image",
+              "imgIndex": 32,
+              "caption": "Taycon Alignment buff replacing your grenade."
+            },
+            {
+              "type": "paragraph",
+              "text": "This new grenade is a one-time use that surrounds you in a detainment bubble (like Vesper's Host — you do NOT throw it). Do not waste it; if it gets wasted, you must recover by refilling all 5 coils with their respective colors, aligning, and running them again (keeping the 15 Minotaur / Chronon limit in mind)."
+            },
+            {
+              "type": "paragraph",
+              "text": "Once you have the grenade, someone stands out in the open and counts down Variable Elimination. At 3 seconds, activate your grenade while standing beside them — be careful, because the detain bubble sucks others toward you. If you pull the bait player into a spot that breaks line of sight, you'll have to do the recovery above. If done correctly, the boss shoots your bubble, the shot deflects back, breaks the clone aiming at you, and starts damage phase."
+            },
+            {
+              "type": "image",
+              "imgIndex": 33,
+              "caption": "Deflecting Variable Elimination with the Taycon Alignment bubble to break the clone."
+            }
+          ]
+        },
+        {
+          "id": "damage",
+          "tabLabel": "Damage",
+          "title": "Damage Phase & Extend",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Shortly after you deflect the shot, you'll hear a sound cue and see “Agraios loses track of variables,” meaning the boss is about to teleport onto the Absolute Temporality plate (middle). Deal damage!"
+            },
+            {
+              "type": "steps",
+              "title": "Two Ways Damage Plays Out",
+              "steps": [
+                { "label": "1", "title": "One-Phase Burst", "detail": "Agraios falls over with burst damage before teleporting away, sending you directly into Final Stand." },
+                { "label": "2", "title": "Teleport & Extend", "detail": "Agraios teleports away and you must extend the damage phase." }
+              ]
+            },
+            {
+              "type": "callout",
+              "variant": "warning",
+              "title": "How to Extend (15-Second Window)",
+              "body": "Make sure at least one player remains in the Variable Elimination beam. Everyone will get Alignment and can run through all 5 coils, so make sure ONLY ONE player does this. It grants the grenade and lets you deflect the beam back. You have 15 seconds from when he first begins aiming to deflect the shot, or damage ends and you restart at Phase 1 needing to figure out colors again."
+            },
+            {
+              "type": "paragraph",
+              "text": "Once you deflect the shot, the boss continues teleporting onto the floating platforms, putting you at long range. The boss will not teleport to a platform that is already occupied, and shows a particle effect indicating the direction it's moving."
+            }
+          ]
+        },
+        {
+          "id": "final-stand",
+          "tabLabel": "Final Stand",
+          "title": "Final Stand",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Final Stand is easy, but quick and sometimes chaotic. The easiest way to handle it: the Plate team returns to their original plates, and the Chronon team joins one person each — so 2 people hold each Temporality buff."
+            },
+            {
+              "type": "paragraph",
+              "text": "Look around for your clone of the boss. All 3 clones (regardless of which one was destroyed to start damage) appear underneath the same platform they have been sitting on during the encounter. Kill the boss that matches your buff — you cannot damage the ones that don't match. If you fail, you wipe. They briefly spawn with full health, then drop down to a smaller health bar (~1 Thundercrash worth of health). After all 3 die, the main boss becomes vulnerable again on the middle plate — quickly finish it off to clear the encounter."
+            },
+            {
+              "type": "image",
+              "imgIndex": 34,
+              "caption": "Final Stand boss clones underneath their matching platforms."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "epoptes",
+      "index": "02",
+      "name": "Epoptes, Lord of Quanta",
+      "subtitle": "Filtered Eye Calls, Triangle Wipe Mechanic & 2:45 Damage",
+      "bossType": "Hydra",
+      "recommendedSlot": "2nd Encounter",
+      "memoryGranted": "Detain Drones",
+      "roleSplit": "Inside L/R + Outside L/R + 2 Ad Clear / Detain Control",
+      "heroArt": "./art/boss-epoptes.png",
+      "summary": "The main goal remains the same: communicate which eyes to break to the opposite side, survive the lockout/wipe mechanic, finish the shields, and deal damage. The main change is that inside players call two glowing eyes and their outside partner filters them on their own pillar grid — anything shot wrong by outside resets the shields.",
+      "banes": [
+        { "name": "Minotaurs", "effect": "Rage" },
+        { "name": "Fanatics", "effect": "Drain" },
+        { "name": "Harpy", "effect": "Mines" },
+        { "name": "Harpy (Inside)", "effect": "Boss harpy spawns inside after wipe mechanics" },
+        { "name": "Cyclops", "effect": "2 extra spawn on the top of the map" }
+      ],
+      "loadouts": [
+        { "role": "Mechanics (Eye Shooting)", "items": "Trace rifles / auto rifles are recommended. Anything with splash damage may unintentionally destroy extra eyes and cause a reset." },
+        { "role": "Damage (Up to 2m 45s)", "items": "Long sustained damage is great here. Keep in mind there are 4 shields with small gaps to shoot through during damage. A Well of Radiance is a solid recommendation." },
+        { "role": "Survivability", "items": "Double Void Resist + Concussive Dampener helps with most damage. Solar Resist helps against Harpies and Goblins." }
+      ],
+      "phases": [
+        {
+          "id": "setup",
+          "tabLabel": "Setup",
+          "title": "Starting Notes & Beginning the Encounter",
+          "blocks": [
+            {
+              "type": "image",
+              "imgIndex": 35,
+              "caption": "Epoptes, Lord of Quanta boss graphic by Federal."
+            },
+            {
+              "type": "callout",
+              "variant": "info",
+              "title": "What Changed & Memory Orb Timing",
+              "body": "Inside teams now call two eye positions, and their outside partner filters them on their own grid of eyes. Anything shot wrong by the outside team resets the shields. Following the recommended order (Agraios first), you'll have Agraios's Variable Elimination beam above each boss: it appears everywhere during the wipe/lockout phase, and inside side rooms ONLY during damage (unobstructed outside). If Iatros or Koregos memories are active here, they WILL be active outside during damage."
+            },
+            {
+              "type": "callout",
+              "variant": "bug",
+              "title": "Ammo Generation Bug",
+              "body": "Too much ammo on the ground can cause some mechanics to bug out and not display properly. Limit ammo generation to just the ad clear roles if possible."
+            },
+            {
+              "type": "heading",
+              "level": 3,
+              "text": "Team Split & Obtaining Buffs"
+            },
+            {
+              "type": "list",
+              "ordered": false,
+              "items": [
+                "Inside Left + Outside Left",
+                "Inside Right + Outside Right",
+                "Ad Clear / Detain Control (left and right — should remain outside if possible, though play to your strengths)"
+              ]
+            },
+            {
+              "type": "paragraph",
+              "text": "You'll see 3 versions of the boss in the middle pit and a pillar facing the pit. Under this pillar is the most common DPS spot (alternatively, the yellow tent in the back of the arena). When the encounter begins, 2 Hydras split off into their respective rooms (left and right). Kill the wave of ads in the back by the tent to spawn 2 Cyclops called “Time's Magistrate.” These control the plates that grant the Temporality buff required for mechanics."
+            },
+            {
+              "type": "paragraph",
+              "text": "Plates are located in front of the entryways to both rooms: inside left is at the bottom of the ramp next to the cave; inside right is on the platform next to the building. One person must be on either plate to activate them (1 left, 1 right minimum). Both members of each team must have the buff the entire time — verify everyone has it before continuing."
+            },
+            {
+              "type": "list",
+              "ordered": false,
+              "items": [
+                "Temporality buffs (Constant and Cyclical) have 45-second timers that CANNOT be increased. Stand in front of the boss's shield spotlight to pause your timer. You MUST be in the shield spotlight to interact with mechanics in any way.",
+                "Inside teams have 1 shield; outside has 2. Outside players: look for the shield where the center eye is solid white (sometimes hard to see, but there is also a sound cue when entering your light).",
+                "Boss Hydras stop shooting so long as everyone remains in their light.",
+                "Detain bugs are very inconsistent and occasionally get trapped behind the shield or geometry. If you get detained, someone MUST free you — you cannot free yourself. They have low health and are easy to shoot.",
+                "Both players on each side share the same buff and can cover each other's role (left works inside and outside; right works inside and outside), which can salvage a last-second wipe mechanic if a teammate dies."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "phase-1",
+          "tabLabel": "Phase 1",
+          "title": "Phase 1: Destroying Shield Eyes",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Main objective: Destroy 3 (max of 4) eyes on each inside shield."
+            },
+            {
+              "type": "list",
+              "ordered": false,
+              "items": [
+                "When breaking eyes, 3 Detain Drones spawn everywhere directly above the boss, one at a time (total of 9: 3 left, 3 mid, 3 right). First set of eyes: inside right triggers the global spawn. Second set: inside left triggers it. They alternate right, left, right, left for the entire encounter. Shoot shields at the same time to avoid surprises.",
+                "If you ever see “Epoptes seeks a different state,” someone called out incorrectly or shot the wrong eye. ALL progress is lost and calls reset (counts for both inside and outside teams).",
+                "The inside team now has one Cyclops occasionally spawning inside the rooms, with or without banes."
+              ]
+            },
+            {
+              "type": "heading",
+              "level": 3,
+              "text": "Inside Team"
+            },
+            {
+              "type": "paragraph",
+              "text": "Left enters the cave on the left side of the arena; Right enters the building on the right side. Follow the Hydra's shield spotlight and make calls to your outside partner."
+            },
+            {
+              "type": "list",
+              "ordered": false,
+              "items": [
+                "Inside Left calls: Located above the boss on a double-sided pillar embedded in the ceiling. Call BOTH glowing eyes to your outside left partner.",
+                "Inside Right calls: Located on the right of the room on a double-sided chunk of pillar held up by a hoist. Call BOTH glowing eyes to your outside right partner."
+              ]
+            },
+            {
+              "type": "image",
+              "imgIndex": 36,
+              "caption": "Inside right pillar with 2 and 6 glowing."
+            },
+            {
+              "type": "paragraph",
+              "text": "Shooting: Inside Left shoots the call received from the RIGHT side team; Inside Right shoots the call received from the LEFT side team. Remember you must be in the light. Confirm both inside players are ready and shoot together. This spawns 3 detain bugs above the boss with an audio cue and the text “Epoptes calls forth lenses.”"
+            },
+            {
+              "type": "image",
+              "imgIndex": 37,
+              "caption": "Shooting eye 1 on the inside shield."
+            },
+            {
+              "type": "image",
+              "imgIndex": 38,
+              "caption": "Killing the Detain Drones that spawn above the boss."
+            },
+            {
+              "type": "heading",
+              "level": 3,
+              "text": "Outside Team"
+            },
+            {
+              "type": "callout",
+              "variant": "tip",
+              "title": "Quick Light Check",
+              "body": "If your buff timer is paused, you are in the correct light. If your timer is ticking down, you are NOT in your light."
+            },
+            {
+              "type": "list",
+              "ordered": false,
+              "items": [
+                "Outside Left: Sprint to the center Hydra and find your shield (always starts at the tent side). Filter the calls from inside left and shoot them on the pillar on the left side of the arena (this grid is TILTED — see image). After shooting both, eyes respawn and one glows for 3 seconds. Call that single glowing eye to INSIDE RIGHT.",
+                "Outside Right: Sprint to the center Hydra and find your shield (always starts at the wipe pillar side). Filter the calls from inside right and shoot them on the grid on the building on the right side of the arena. After shooting both, eyes respawn and one glows for 3 seconds. Call that single glowing eye to INSIDE LEFT."
+              ]
+            },
+            {
+              "type": "paragraph",
+              "text": "Goal: Try to complete this 3 times prior to the wipe / lockout mechanic if possible. Stay in the light and clear ads after calling."
+            },
+            {
+              "type": "image",
+              "imgIndex": 39,
+              "caption": "Outside left tilted eye grid on the pillar."
+            },
+            {
+              "type": "image",
+              "imgIndex": 40,
+              "caption": "Outside right eye grid on the building."
+            },
+            {
+              "type": "callout",
+              "variant": "example",
+              "title": "Phase 1 Callout Flow Example",
+              "body": "Right chain: Froggy (IR) > Sav (OR) > Kronk (IL). Left chain: Kronk (IL) > Kifton (OL) > Froggy (IR). Kronk sees 2 and 6, calls “Kifton 2 6.” Froggy sees 2 and 3, calls “Sav 2 3.” Kifton shoots 2 & 6 on outside left — 6 lights up — calls “Froggy 6.” Sav shoots 2 & 3 on outside right — 3 lights up — calls “Kronk 3.” Kronk and Froggy confirm ready, shoot their shields simultaneously, watch for Detain Drones, and continue."
+            },
+            {
+              "type": "image",
+              "imgIndex": 41,
+              "caption": "Example of shooting 2 and 6 on outside left, with 6 being the correct glowing call."
+            }
+          ]
+        },
+        {
+          "id": "phase-2",
+          "tabLabel": "Phase 2",
+          "title": "Phase 2: Lockout / Wipe Mechanic",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Main objective: Outside reads the middle pillar, calling one position (Top, Left, or Right) to their OWN inside partner. Inside shoots this call, and outside breaks the opposite side of the pillar — shooting the two eyes that the other outside player did NOT call out."
+            },
+            {
+              "type": "list",
+              "ordered": false,
+              "items": [
+                "Triggers automatically after rotating around the boss 3 times OR breaking the 4th eye on either shield. Stop at 3 — you must do one wipe mechanic regardless, and doing 4 spawns Detain Drones directly in the wipe mechanic triangle location.",
+                "You have THREE wipe mechanics TOTAL (your enrage counter). Hitting a 4th wipe mechanic immediately wipes.",
+                "Outside shields despawn and respawn at their original starting locations.",
+                "The Memory mechanic appears here. With Agraios first, the orb surrounds the wipe triangle (you can shoot through it). Inside: get close to the Hydra's shield to break line of sight. Outside: crouch against the raised ledge surrounding the pit. With Koregos first you'll have the Koregos laser; after Iatros you'll have Diastole.",
+                "Shooting the wrong eye during the wipe mechanic immediately wipes the run (“Function collapse imminent”). You have one full rotation around the boss to complete it."
+              ]
+            },
+            {
+              "type": "paragraph",
+              "text": "The phase begins with a sound cue and text prompt: “Epoptes judges parameters exceeded and prompts functions collapse.”"
+            },
+            {
+              "type": "heading",
+              "level": 3,
+              "text": "Outside Team"
+            },
+            {
+              "type": "image",
+              "imgIndex": 42,
+              "caption": "Triangle call locations looking directly at the middle pillar facing towards spawn."
+            },
+            {
+              "type": "paragraph",
+              "text": "Look at the center pillar: one side has two eyes lit up and one is dark. Call the eye that is NOT glowing to your OWN inside partner (left to left, right to right). Listen for the opposite outside player's call. The two glowing eyes on the opposite side of the pillar must be destroyed by the player with the opposite buff."
+            },
+            {
+              "type": "callout",
+              "variant": "example",
+              "title": "Triangle Wipe Callout Example",
+              "body": "Outside Left calls “Left” for Inside Left. Outside Right calls “Top” for Inside Right. Now Outside Left shoots Right and Left on the opposite (right) side of the pillar from their own light, and Outside Right shoots Top and Right on the opposite (left) side from their own light. Correct shots display “Functions partially restored.”"
+            },
+            {
+              "type": "image",
+              "imgIndex": 43,
+              "caption": "Outside team memory mechanic and pillar call “Left” for inside left. Crouch next to the pit ledge to hide from the Agraios laser."
+            },
+            {
+              "type": "image",
+              "imgIndex": 44,
+              "caption": "Outside left shooting Left and Right on the right side (since right side's call was Top)."
+            },
+            {
+              "type": "heading",
+              "level": 3,
+              "text": "Inside Team"
+            },
+            {
+              "type": "paragraph",
+              "text": "Shoot the triangle above the boss's head based on your outside partner's call (Top, Left, or Right). Stay in your light. Important: the triangle does NOT rotate with you — it is stationary and you rotate around it."
+            },
+            {
+              "type": "image",
+              "imgIndex": 45,
+              "caption": "When facing the front of the triangle, you can see a white dot inside each floating eye. From behind, you won't see the dots and must flip Left and Right."
+            },
+            {
+              "type": "image",
+              "imgIndex": 46,
+              "caption": "Shooting “Left” above the boss inside right with the memory orb visible."
+            },
+            {
+              "type": "paragraph",
+              "text": "Once both teams shoot their correct eyes, “Functions collapse suppressed” appears, all Temporality buffs clear, and the Agraios laser memory orb immediately despawns."
+            }
+          ]
+        },
+        {
+          "id": "phase-3",
+          "tabLabel": "Phase 3",
+          "title": "Phase 3: Break the Shield & Start Damage",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Main goal: Finish your remaining eyes on the inside, shoot the middle eye producing the beam of light, then break the exterior shields outside to start damage."
+            },
+            {
+              "type": "list",
+              "ordered": false,
+              "items": [
+                "No matter how far along you are, any wrong eye resets everything back to square one.",
+                "Repeating calls can skip outside (e.g., inside right already shot 5, inside left sees 2 and 5, so it must be 2). Only do this if you're sure your outside partner hasn't shot one of those eyes yet, otherwise the call changes while broken and triggers a different state reset.",
+                "Keep inside teams in sync — confirm both have the same number of eyes remaining before continuing. Breaking one shield fully while the other still has 2 eyes left is a 50/50 gamble to wipe.",
+                "If you die with the Prophetic Lancet buff, you must plate up again before breaking outside shields (outside team is low priority during recovery).",
+                "If a wipe mechanic starts while someone has Prophetic Lancet, you can override and cancel the wipe mechanic immediately by breaking the center of the shield."
+              ]
+            },
+            {
+              "type": "paragraph",
+              "text": "Outside continues filtering in mid. Inside continues calling and shooting (usually twice, or once if you shot 4 eyes in Phase 1). When you reach your final 2 eyes and receive one filtered call, the remaining eye doesn't need to be filtered."
+            },
+            {
+              "type": "callout",
+              "variant": "example",
+              "title": "Starting Damage Example",
+              "body": "Inside Left has 1 and 4 remaining, needs to shoot 2. Inside Right has 1 and 4, needs to shoot 2. Both confirm ready, shoot 2, then 4. Both gain “Prophetic Lancet” and “Player sees through a lens clearly,” allowing them to shoot the center flashlight eye inside (note: shooting the last 2 eyes quickly spawns 6 Detain Drones everywhere). Both run outside and break the exterior shields their partners were following ASAP (1 full rotation timer)."
+            },
+            {
+              "type": "image",
+              "imgIndex": 47,
+              "caption": "Starting damage: shooting final eyes, the center flashlight inside, and the exterior flashlight outside."
+            }
+          ]
+        },
+        {
+          "id": "damage",
+          "tabLabel": "Damage",
+          "title": "Phase 4: Damage & Extension",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Main goal: Kill the boss and stay alive. When both exterior shields break, damage begins with “Time's Unity Reveals a vulnerability.” The boss is immediately vulnerable and never goes immune during the phase."
+            },
+            {
+              "type": "paragraph",
+              "text": "A few seconds into damage, four shields surround the Hydra (anti-barrier does NOT work — shoot through the gaps). The boss then summons two players randomly into the left or right rooms. Ads and the memory orb may be present inside. With Koregos first, Koregos laser is outside and inside. With Iatros first, Diastole is outside and inside. With Agraios first, Variable Elimination is inside only."
+            },
+            {
+              "type": "callout",
+              "variant": "warning",
+              "title": "Do NOT Die Inside During Extend!",
+              "body": "Once teleported, you have 30 seconds before returning outside automatically. If you must, just stay alive and clear the room. Dying immediately ends your 30 seconds, teleports your partner out, and cuts 30 seconds of team DPS. Without extends (and with no deaths), damage lasts 1 minute 45 seconds (max 2 minutes 45 seconds with extends)."
+            },
+            {
+              "type": "list",
+              "ordered": false,
+              "items": [
+                "Known bug: if you get called and do NOT teleport, just stay outside and deal damage.",
+                "Rare bug: if you get teleported without being called, wait until you are automatically teleported back out.",
+                "If your fireteam has fewer than 6 players, the boss will call players more than once."
+              ]
+            },
+            {
+              "type": "paragraph",
+              "text": "To extend damage: stand inside the light once teleported into your room and wait for 6 eyes to appear on the shield. Break all 6 as quickly as possible, then destroy the center eye. This teleports you back outside and lets you break two of the four shields around the boss. If all four shields are broken by both summoned players, “Epoptes lenses crack” extends damage by 15 seconds (and spawns 3 Detain Drones). Failing to extend displays “Epoptes conceals a vulnerability” and the next team is pulled in."
+            },
+            {
+              "type": "image",
+              "imgIndex": 48,
+              "caption": "Teleported inside left for a damage extend."
+            },
+            {
+              "type": "image",
+              "imgIndex": 49,
+              "caption": "Finishing the extend by breaking the exterior boss shields outside."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "iatros",
+      "index": "03",
+      "name": "Iatros, Inward Turned",
+      "subtitle": "Diastole Beat Timing, Temporal Oculus & Tower Climbing",
+      "bossType": "Wyvern",
+      "recommendedSlot": "3rd Encounter",
+      "memoryGranted": "Diastole (with Suspend)",
+      "roleSplit": "3 Tower Shooters / 1 Climber / 2 Chronon Depositors",
+      "heroArt": "./art/boss-iatros.png",
+      "summary": "This Wyvern boss takes poor crit damage. A team of 3 shoots towers in sync with Diastole to build platforms for 1 climber (who also provides calls), while 2 players deposit colored Chronons into the Hourglass in a repeating order.",
+      "banes": [
+        { "name": "Hobgoblin", "effect": "Hypernova (can largely be ignored)" },
+        { "name": "Imp Swarm (Climbing)", "effect": "Shock" },
+        { "name": "Imp Swarm (Hourglass)", "effect": "Stasis field" },
+        { "name": "Harpy", "effect": "Zealous" }
+      ],
+      "loadouts": [
+        { "role": "Mechanics (Tower Shooting)", "items": "Trace rifle or auto rifle. AVOID projectile weapons (rocket pulse, rocket sidearm) — projectile delay can cause you to fail the beat even if it looks right." },
+        { "role": "Damage (Close Range Recommended)", "items": "Wolfsbane, Legend of Acrius, Stryker's Sure-Hand, or shotgun rotations. Long range (Truth or explosives) is also viable. Heavy wave-frame GL (or Dead Messenger) can stun-lock the boss during damage." },
+        { "role": "Supers & Resist Mods", "items": "Ward of Dawn (Bubble) for close range (blocks memory mechanics), or Well of Radiance for long range. Blade Barrage and burst supers work great. Double Void Resist + Concussive Dampener; Arc Resist helps the climber." }
+      ],
+      "phases": [
+        {
+          "id": "setup",
+          "tabLabel": "Setup",
+          "title": "Starting Notes & Diastole Mechanic",
+          "blocks": [
+            {
+              "type": "image",
+              "imgIndex": 50,
+              "caption": "Iatros, Inward Turned boss graphic by Federal."
+            },
+            {
+              "type": "callout",
+              "variant": "info",
+              "title": "New Boss Mechanic: Diastole",
+              "body": "Diastole displays a set of 4 boxes at the top of your screen. If you are on the ground when it hits 4, you get hit by an upward boost and suspended for a few seconds. Keep jumping when the 4th beat approaches to avoid the suspend."
+            },
+            {
+              "type": "image",
+              "imgIndex": 51,
+              "caption": "Diastole 4-box indicator at the top of the screen."
+            },
+            {
+              "type": "callout",
+              "variant": "tip",
+              "title": "Stun-Locking Iatros",
+              "body": "You can stun-lock the boss during damage using a heavy wave-frame grenade launcher to keep it from moving around too much. Dead Messenger also works!"
+            }
+          ]
+        },
+        {
+          "id": "phase-1",
+          "tabLabel": "Phase 1",
+          "title": "Beginning the Encounter: Chronon Order & Hourglass",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Main goal: Determine the Chronon deposit order and fill the Hourglass."
+            },
+            {
+              "type": "paragraph",
+              "text": "Immediately notice the large clear orb with a rotating ring — this is the Hourglass. Next to it is one of the towers with a Vex pool on the ground called “Temporal Oculus.” Standing in this pool grants the Temporal Oculus buff, letting you see the required color of the Hourglass (Red, White, or Blue)."
+            },
+            {
+              "type": "image",
+              "imgIndex": 52,
+              "caption": "Checking the top Temporal Oculus pool showing Blue."
+            },
+            {
+              "type": "list",
+              "ordered": false,
+              "items": [
+                "You can collect the Oculus by the spawn area before starting the encounter.",
+                "You only get 4 Oculus pools total — you only need 2, so don't waste them."
+              ]
+            },
+            {
+              "type": "image",
+              "imgIndex": 53,
+              "caption": "Empty Hourglass."
+            },
+            {
+              "type": "image",
+              "imgIndex": 54,
+              "caption": "Full Hourglass."
+            },
+            {
+              "type": "paragraph",
+              "text": "Split into 3 teams of 2. Each team visits a tower to kill Minotaurs (“Time's Burden”), which drop Antimony (White), Cobalt (Blue), or Cinnabar (Red) Chronons. Note which tower spawns which color (top, mid, or bottom) — those spawn locations stay fixed for Phase 2. Both players pick up their Chronons and return to the flag/Hourglass (6 Chronons held total, 2 of each color)."
+            },
+            {
+              "type": "paragraph",
+              "text": "Read the starting color with Temporal Oculus, and that team jumps into the Hourglass together. You can dunk a max of 5 Chronons at once (the game blocks dunking all 6 of one color at once so you must learn the order). If one player misses the tight window: you either get “Chronons misaligned” (harmless, move to next color) or die. You can dunk more than 2 at once with the next team to catch up. Use a second Oculus pool to read the next color."
+            },
+            {
+              "type": "callout",
+              "variant": "example",
+              "title": "Example Order: RBW",
+              "body": "Red is first — Red team deposits 2, checks Oculus and sees Blue is next. Blue deposits 2, leaving White as the only color left. White deposits 2. The repeating order is RBW (Red → Blue → White → Red...). Once filled, shoot the Vex diamond/oracle underneath the Hourglass to begin Phase 2."
+            },
+            {
+              "type": "list",
+              "ordered": false,
+              "items": [
+                "If you see “Neomutation,” shoot the diamond before it hits 0 or you wipe.",
+                "If you are NOT on the Chronon team for Phase 2, try not to hold a Chronon after the initial deposit — it slows down Minotaur spawns."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "phase-2",
+          "tabLabel": "Phase 2",
+          "title": "Phase 2: Building the Towers",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Main goal: The tower team shoots in time with Diastole in a specific combination to generate platforms for the climber. Repeat three times to start damage."
+            },
+            {
+              "type": "heading",
+              "level": 3,
+              "text": "Chronon Team (2 Players)"
+            },
+            {
+              "type": "paragraph",
+              "text": "Keep jumping Chronons into the Hourglass in the repeating order from Phase 1. Minotaur spawns drop to one per area. Alternating deposits works best (e.g., for RBW: Player 1 does R, W, B, R, W, B; Player 2 does B, R, W, B, R, W)."
+            },
+            {
+              "type": "list",
+              "ordered": false,
+              "items": [
+                "Every time Diastole hits 4, one Chronon is removed from the Hourglass. Don't waste deposits when it's full.",
+                "If the tower team fails to shoot properly (“Chronons dissipate due to instability”), that also drains a Chronon."
+              ]
+            },
+            {
+              "type": "heading",
+              "level": 3,
+              "text": "Climber (1 Player)"
+            },
+            {
+              "type": "paragraph",
+              "text": "When Phase 2 starts, Chronon canisters appear on one random plate — that is your starting plate and first call. Make sure you do NOT pick up a plate buff (if you do, jump off the map or swap with a tower teammate)."
+            },
+            {
+              "type": "table",
+              "headers": ["Canister Color", "Tower Level", "Sand Direction"],
+              "rows": [
+                ["Blue (Cobalt)", "Top", "Sand flows up"],
+                ["White (Antimony)", "Middle", "Sand flows up and down"],
+                ["Red (Cinnabar)", "Bottom", "Sand flows down"]
+              ]
+            },
+            {
+              "type": "image",
+              "imgIndex": 55,
+              "caption": "Example of “Blue Blue Blue” (Top Top Top) starting on the Constant plate."
+            },
+            {
+              "type": "comparison",
+              "doTitle": "Do",
+              "doItems": [
+                "Call colors in sequence (e.g. “Red Red Blue”) unless all three are the same — this helps the tower team know exactly who shoots what."
+              ],
+              "dontTitle": "Don't",
+              "dontItems": [
+                "Don't say “2 Red and a Blue.”"
+              ]
+            },
+            {
+              "type": "list",
+              "ordered": false,
+              "items": [
+                "Look above the plates for a Vex cloud connected to a light beam — that is where your platforms spawn after a correct tower shot. Platforms despawn once the next set spawns.",
+                "If Imp swarms overwhelm you, leave the first group alive; this prevents swarms on platforms 2 and 3 from spawning.",
+                "Climb and collect the Vex node on the 3rd platform BEFORE the next set of platforms spawns. Call the next combination AFTER collecting the node.",
+                "The Vex node uses Trials-style interaction reset: taking damage resets the interact bar. Hide behind the canisters while interacting.",
+                "Collecting the Vex node briefly grants Temporal Oculus."
+              ]
+            },
+            {
+              "type": "image",
+              "imgIndex": 56,
+              "caption": "Climbing the first two levels on the Constant plate. Remember the tower only builds after the team shoots the combination."
+            },
+            {
+              "type": "callout",
+              "variant": "bug",
+              "title": "Platform Rebuild & Duplicate Combination Bug",
+              "body": "If the tower team generates set 2 or 3 before you grab the node (or if you fall), they can rebuild the lower set using its same combination. Also, if two combinations are identical (e.g. set 1 is all Blue and set 3 is all Blue), it may rebuild set 1 instead of spawning set 3 — just keep calling and rebuilding."
+            },
+            {
+              "type": "image",
+              "imgIndex": 57,
+              "caption": "Vex clouds connected by beams showing your climbing path on each plate."
+            },
+            {
+              "type": "heading",
+              "level": 3,
+              "text": "Tower Team (3 Players)"
+            },
+            {
+              "type": "table",
+              "headers": ["Buff", "Plate", "Tower Location"],
+              "rows": [
+                ["Cyclical Temporality", "Spawn plate", "Highest tower (to the right of spawn facing the boss)"],
+                ["Absolute Temporality", "Mid plate", "Middle tower (next to the Hourglass, left of spawn facing the boss)"],
+                ["Constant Temporality", "Lowest plate", "Lowest tower (center pillar facing the boss from spawn)"]
+              ]
+            },
+            {
+              "type": "image",
+              "imgIndex": 58,
+              "caption": "Cyclical Temporality — spawn plate."
+            },
+            {
+              "type": "image",
+              "imgIndex": 59,
+              "caption": "Cyclical Temporality — highest tower."
+            },
+            {
+              "type": "image",
+              "imgIndex": 60,
+              "caption": "Absolute Temporality — mid plate."
+            },
+            {
+              "type": "image",
+              "imgIndex": 61,
+              "caption": "Absolute Temporality — middle tower."
+            },
+            {
+              "type": "image",
+              "imgIndex": 62,
+              "caption": "Constant Temporality — lowest plate."
+            },
+            {
+              "type": "image",
+              "imgIndex": 63,
+              "caption": "Constant Temporality — lowest tower."
+            },
+            {
+              "type": "paragraph",
+              "text": "Move to your assigned plate after the initial Phase 1 dunk (plates stay inactive until Phase 2). Grab your buff, leave the plate, and locate your tower. Shooting the wrong tower shows immune. Successfully finishing a tower set resets your buff timer — and can SWAP your Temporality buff!"
+            },
+            {
+              "type": "callout",
+              "variant": "example",
+              "title": "Fixed Callout Slot Strategy (1 / 2 / 3)",
+              "body": "Assign each tower shooter a permanent slot (e.g., Kifton = 1, Kronk = 2, Sav = 3). Your buff/tower may change after each completed set, but your slot number NEVER changes. If the climber calls “Blue, Red, White” (Top, Bottom, Middle), Kifton shoots Top on their current tower, Kronk shoots Bottom on theirs, and Sav shoots Middle on theirs. After “Iatros loses control of space,” check your buff immediately! If Kifton changed to Absolute, Kronk to Cyclical, and Sav to Constant, the next call “White, White, Blue” means Kifton shoots Middle (Absolute), Kronk shoots Middle (Cyclical), and Sav shoots Top (Constant)."
+            },
+            {
+              "type": "paragraph",
+              "text": "All three players must shoot their tower position simultaneously on the 4th beat of Diastole (“3, 2, 1, SHOOT”). Jump and shoot at the same time to avoid getting suspended. On time turns the box into a diamond; too early or late spawns a red cloud. Assign one caller to say “shoot on this set” or “shoot on next set.” Do NOT continuously spam a box — shooting wrong or missing a shooter drains the Hourglass."
+            },
+            {
+              "type": "image",
+              "imgIndex": 64,
+              "caption": "Shooting “Top” on the Constant tower on time with Diastole."
+            },
+            {
+              "type": "image",
+              "imgIndex": 65,
+              "caption": "Shot ON TIME — box turns into a diamond."
+            },
+            {
+              "type": "image",
+              "imgIndex": 66,
+              "caption": "Shot too early or too late — red cloud appears and drains the Hourglass."
+            }
+          ]
+        },
+        {
+          "id": "damage",
+          "tabLabel": "Damage",
+          "title": "Phase 3: Damage",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Main goal: Kill the boss, avoid the memory mechanic, and top off the Hourglass if needed. Once the climber grabs the node on the 3rd platform, damage begins with “Inimical dark matter disorders radiolaria.” Damage starts directly on the plate where the climber started."
+            },
+            {
+              "type": "paragraph",
+              "text": "Chronon team: check the Hourglass right away. If it is below half, be ready to dunk 1 extra Chronon to avoid a wipe. The boss travels in one of three paths depending on spawn:"
+            },
+            {
+              "type": "list",
+              "ordered": true,
+              "items": [
+                "From bottom (Constant plate) towards middle.",
+                "From middle (Absolute plate) towards spawn.",
+                "From spawn (Cyclical plate) towards middle."
+              ]
+            },
+            {
+              "type": "paragraph",
+              "text": "The memory orb appears above and behind the boss. In the recommended order, Detain Drones spawn in sets of 3 every time Diastole resets. Placing a Ward of Dawn (Bubble) directly on the plate helps keep them out."
+            },
+            {
+              "type": "image",
+              "imgIndex": 67,
+              "caption": "Starting damage at the Constant plate with a Bubble and full view of the memory orb."
+            },
+            {
+              "type": "list",
+              "ordered": false,
+              "items": [
+                "If Neomutation begins, jump the next Chronon in the order into the Hourglass to prevent a wipe.",
+                "If you don't one-phase, go back to teams of 3 filling the Hourglass. The order resets back to the BEGINNING regardless of what was previously dunked (and stays the same order)."
+              ]
+            },
+            {
+              "type": "callout",
+              "variant": "bug",
+              "title": "Hourglass Refuses All 3 Colors",
+              "body": "An uncommon bug can cause the Hourglass to refuse all 3 colors. If this happens, just wipe."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "koregos",
+      "index": "04",
+      "name": "Koregos, Fractured In Time",
+      "subtitle": "Banishment, Temporal Locus, 3 Failed Experiments & Final Climb",
+      "bossType": "Set-Piece Boss",
+      "recommendedSlot": "4th Encounter (Final Boss)",
+      "memoryGranted": "Koregos Laser (when starting raid)",
+      "roleSplit": "2 Inside (per phase) / 4 Outside Box Team",
+      "heroArt": "./art/boss-koregos.png",
+      "summary": "A massive multi-phase final encounter where the entire central sphere hitbox is a crit. Clear Banishment, enter the room linked to the active Temporal Locus, defeat each Failed Experiment in your raid's encounter order, and survive all Fading Memories during Phase 3 long-range DPS and Final Phase.",
+      "banes": [
+        { "name": "Epoptes, Failed Experiment", "effect": "Meteor" },
+        { "name": "Iatros, Failed Experiment", "effect": "Meteor" },
+        { "name": "Agraios, Failed Experiment", "effect": "Meteor" },
+        { "name": "Time's Burden (Wyvern)", "effect": "Hypernova" }
+      ],
+      "loadouts": [
+        { "role": "Damage (All Crit Hitbox)", "items": "Anything you want — the entire central sphere is a crit. As of writing, the “Good Shout + Heirloom” rotation is very strong. Well of Radiance and/or Ward of Dawn help." },
+        { "role": "Debuff Warning", "items": "Tether does NOT apply a debuff to Koregos (set-piece boss, same as Zoetic Lockset in Sundered Doctrine). Fafnir, Tractor Cannon, and Bubble still work." },
+        { "role": "Phase Limit Modifier", "items": "With Phase Limit on, you are limited to 15 minutes total — not actual phases." }
+      ],
+      "phases": [
+        {
+          "id": "setup",
+          "tabLabel": "Setup",
+          "title": "Beginning the Encounter: Banishment & First Locus",
+          "blocks": [
+            {
+              "type": "image",
+              "imgIndex": 68,
+              "caption": "Koregos, Fractured In Time boss graphic by Federal."
+            },
+            {
+              "type": "paragraph",
+              "text": "Main goal: Clear Banishment, get your buff, and shatter the Temporal Locus."
+            },
+            {
+              "type": "list",
+              "ordered": false,
+              "items": [
+                "3 triangle doors around the arena: closed shows ascending Vex squares; open shows starry open space.",
+                "3 “branches” in the middle connect to the main structure, housing the green Temporal Locus crystal and an empty canister per branch.",
+                "1 colored canister per color around the map: below/right of spawn = Blue; further left = Red; across from spawn = White (ignored at the very beginning).",
+                "Behind the White canister is a platform with 3 plates — ignore this until Phase 3.",
+                "Next to the Red canister is the Hourglass (starts with 2 Chronons already inside).",
+                "The floor and the boss's wings are fully solid and can be walked on."
+              ]
+            },
+            {
+              "type": "image",
+              "imgIndex": 69,
+              "caption": "All three branches and middle canister locations."
+            },
+            {
+              "type": "image",
+              "imgIndex": 70,
+              "caption": "Hourglass location next to the Red canister."
+            },
+            {
+              "type": "paragraph",
+              "text": "When the encounter begins, one branch spawns a green Temporal Locus with a beam connecting to its nearest door — that door is the ONLY one you care about. The “Worldline Stability” bar appears in your buff section and acts as your timer."
+            },
+            {
+              "type": "image",
+              "imgIndex": 71,
+              "caption": "Temporal Locus crystal with beam pointing to the active door."
+            },
+            {
+              "type": "image",
+              "imgIndex": 72,
+              "caption": "Worldline Stability timer bar."
+            },
+            {
+              "type": "callout",
+              "variant": "warning",
+              "title": "Only 4 Vex Cubes in Middle!",
+              "body": "If you are assigned to collect a box, ONLY GRAB ONE. If you are assigned to the inside room, DO NOT GRAB A BOX. You only have 4 cubes total."
+            },
+            {
+              "type": "paragraph",
+              "text": "As Worldline Stability drops, the boss picks 2 players at random to “exclude from reality” with a 30-second “Banishment” debuff and opens one of the 3 doors."
+            },
+            {
+              "type": "image",
+              "imgIndex": 73,
+              "caption": "The 4 small white Vex cubes in the center of the arena."
+            },
+            {
+              "type": "image",
+              "imgIndex": 74,
+              "caption": "Wrong door opens — banished players (Kronk and Wookie) each grab ONE cube in middle."
+            },
+            {
+              "type": "image",
+              "imgIndex": 75,
+              "caption": "Banishment debuff indicator."
+            },
+            {
+              "type": "paragraph",
+              "text": "If a door WITHOUT the Locus opens, grab ONE cube in middle to clear Banishment. Once both banished players clear it, the next pair gets banished. If the door WITH the Locus opens, both banished players enter the room — this clears Banishment and closes the door behind them. Encounter order dictates which room appears first (starting Koregos directly randomizes the room order every wipe)."
+            },
+            {
+              "type": "image",
+              "imgIndex": 76,
+              "caption": "Correct door with Locus opens — entering leads into the Agraios arena first in the recommended order."
+            },
+            {
+              "type": "callout",
+              "variant": "bug",
+              "title": "Missing Cube Recovery",
+              "body": "If someone accidentally grabbed an extra cube and you can't find one while banished, enter whichever door is open to clear Banishment, kill the Cyclops inside, and exit the back door."
+            },
+            {
+              "type": "heading",
+              "level": 3,
+              "text": "Outside / Box Team & Inside Team (Agraios Opening)"
+            },
+            {
+              "type": "paragraph",
+              "text": "Outside: Kill all Cyclops, prioritizing the one guarding the door attached to the Locus (it keeps the inside team locked in)."
+            },
+            {
+              "type": "paragraph",
+              "text": "Inside (Agraios): Climb the left side of the hill while avoiding Variable Elimination. Either or both players can grab the solo-activated plate buff on the left. Kill the Cyclops at the top of the hill to open the exit door (once the outside Cyclops is also dead). Once all banishments clear, an Imp swarm called “Harbinger of Burdens” spawns (can be ignored during Setup; killing it spawns a Time's Burden Wyvern outside)."
+            },
+            {
+              "type": "image",
+              "imgIndex": 77,
+              "caption": "Inside Agraios room route up the left hill past the plate buff."
+            },
+            {
+              "type": "paragraph",
+              "text": "Exit back into the main arena. Whoever holds the Temporality buff looks up at the Temporal Locus and interacts (“Destroy temporal locus”). Standing further back with a clear view of the middle helps with its weird interact angle. Destroying it grants “Bound to Worldline” and speeds up Worldline Stability drain."
+            },
+            {
+              "type": "image",
+              "imgIndex": 78,
+              "caption": "Interacting with the Temporal Locus to shatter it."
+            },
+            {
+              "type": "image",
+              "imgIndex": 79,
+              "caption": "Bound to Worldline buff."
+            },
+            {
+              "type": "paragraph",
+              "text": "At 20% Worldline Stability, the memory orb appears (Agraios = Variable Elimination). Hide from it and note the color displayed on all three branch canisters — they all light up the SAME color. Remember that color for Phase 1, then wait for Worldline Stability to end."
+            },
+            {
+              "type": "image",
+              "imgIndex": 80,
+              "caption": "All 3 branch canisters glowing White at 20% Worldline Stability."
+            }
+          ]
+        },
+        {
+          "id": "phase-1",
+          "tabLabel": "Phase 1",
+          "title": "Phase 1: Agraios Failed Experiment & Damage",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Main goal: Deposit Chronons, complete the Agraios minigame, kill the Failed Experiment, and damage Koregos."
+            },
+            {
+              "type": "callout",
+              "variant": "info",
+              "title": "Worldline Stability & Aligning",
+              "body": "Worldline Stability is your TOTAL time for this phase, INCLUDING damage — start faster for more DPS time. After stability ends, you reset to the rally flag (unless Phase Limit is active with a continuous 15-minute clock). Revive tokens do NOT reset. Interact with the matching color canister from Setup (“Align”). If it says “Locked,” either it's already aligned, the phase hasn't begun, or Time's Burden (Wyvern) is alive (kill the Wyvern to re-align if needed)."
+            },
+            {
+              "type": "paragraph",
+              "text": "Banishment calls follow the EXACT same order as Setup. Remember: outside grabs only ONE cube per player; inside grabs ZERO cubes."
+            },
+            {
+              "type": "heading",
+              "level": 3,
+              "text": "Outside Team"
+            },
+            {
+              "type": "paragraph",
+              "text": "Grab your single cube when banished and kill all Cyclops guarding doors. When the inside team kills their Imp swarm, a Time's Burden Wyvern spawns outside — kill it and gather the Chronons (if it drops none, you haven't aligned to a color yet). Dunk all 4 Chronons into the Hourglass on the left (wrong color kills you) and immediately shoot the diamond underneath to trigger the inside minigame."
+            },
+            {
+              "type": "image",
+              "imgIndex": 81,
+              "caption": "Filling the Hourglass and shooting the diamond underneath to trigger the inside minigame."
+            },
+            {
+              "type": "paragraph",
+              "text": "Extra Wyverns spawn after this, though Agraios rarely needs more Chronons unless the Hourglass empties before inside finishes. The Hourglass only enables the minigame — it does NOT extend phase time. Once inside exits and opens the Temporal Locus, shoot the inside part of the crystal to start damage."
+            },
+            {
+              "type": "heading",
+              "level": 3,
+              "text": "Inside Team (Agraios Minigame)"
+            },
+            {
+              "type": "callout",
+              "variant": "warning",
+              "title": "Only ONE Player Grabs the Plate Buff",
+              "body": "The player WITH the buff reads the call; the player WITHOUT the buff shoots the eyes. You cannot shoot the mechanics while holding the buff. If both players grab it, either one dies to drop the buff or an outside player enters later to shoot."
+            },
+            {
+              "type": "paragraph",
+              "text": "Go up the hill, kill the Cyclops, and kill the Imp swarm on the left to spawn Time's Burden Wyverns outside. Wait near the bottom of the hill while avoiding Variable Elimination. When outside fills and shoots the Hourglass, 3 Epoptes eyes appear on the ledge right below Agraios. The buff holder calls the glowing eye (Left, Middle, or Right); the non-buff partner shoots it. Repeat for all 3."
+            },
+            {
+              "type": "image",
+              "imgIndex": 82,
+              "caption": "Agraios minigame: shooting Right, Left, Middle eyes."
+            },
+            {
+              "type": "paragraph",
+              "text": "Breaking all 3 eyes grants “Undoing of Agraios,” allowing you to kill “Agraios, Failed Experiment” on the hill (low health; heavy/special drops it fast). Whoever gets the final blow receives the Temporality buff (fine, just means they can't shoot the inside of the Locus outside). Run out the back door, shatter the linked Temporal Locus with Temporality, and have a non-buff player shoot inside to start damage."
+            },
+            {
+              "type": "image",
+              "imgIndex": 83,
+              "caption": "Agraios, Failed Experiment boss."
+            },
+            {
+              "type": "image",
+              "imgIndex": 84,
+              "caption": "Undoing of Agraios buff."
+            },
+            {
+              "type": "heading",
+              "level": 3,
+              "text": "Damage Phase 1"
+            },
+            {
+              "type": "paragraph",
+              "text": "Dump damage into the huge central sphere — the entire hitbox is a crit. Bubble + close range is recommended (Tether does NOT weaken Koregos). The memory orb of the NEXT failed experiment appears (Epoptes Detain Drones in recommended order; Variable Elimination if Agraios next; Diastole if Iatros next). Watch the branch canisters during damage for the Chronon color needed in Phase 2! It is possible to one-phase straight to Final Stand if you reach the Final Stand bar."
+            },
+            {
+              "type": "image",
+              "imgIndex": 85,
+              "caption": "Phase 1 damage against Koregos's central sphere."
+            }
+          ]
+        },
+        {
+          "id": "phase-2",
+          "tabLabel": "Phase 2",
+          "title": "Phase 2: Epoptes Failed Experiment & Damage",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Main goal: Kill the first Failed Experiment again in the main arena, deposit Chronons, complete the Epoptes minigame, and deal damage."
+            },
+            {
+              "type": "paragraph",
+              "text": "The Phase 1 inside team starts with “Undoing of Agraios” (or whichever boss you cleared first). Kill that Failed Experiment in the main arena right away — final blow grants Temporality. Use it to open the same Temporal Locus you broke last phase (there are now TWO Locus crystals; open the one WITHOUT a door laser). Align to the Phase 2 Chronon color as early as possible. If the Failed Experiment teleports out before you kill it, re-enter its door, grab the buff, and finish it inside."
+            },
+            {
+              "type": "paragraph",
+              "text": "Outside plays the exact same role: grab single cubes when banished, kill door Cyclops, kill Wyvern, and dunk Chronons to start the minigame."
+            },
+            {
+              "type": "heading",
+              "level": 3,
+              "text": "Inside Team (Epoptes Minigame)"
+            },
+            {
+              "type": "callout",
+              "variant": "warning",
+              "title": "DO NOT Run Through the Rings!",
+              "body": "Running through any of the 3 Agraios rings around the Hydra kills you, and your revive stays an instant-death trap until everyone leaves the room (which teleports the revive outside)."
+            },
+            {
+              "type": "paragraph",
+              "text": "Go right, kill the Cyclops and Imp swarm (spawning Time's Burden outside), and wait inside for the minigame. Whoever has Temporality stands in the shield flashlight and follows the rotation (both players having buff is fine here). You'll see a Vex cube on top of each ring: two rings are solid blue and one flashes red. Intended method: buff holder calls the blue ring, partner interacts with its cube. Shortcut: there is zero penalty for interacting with the wrong box, so just interact with BOTH blue rings (as long as one buff holder is in the light so boxes appear)."
+            },
+            {
+              "type": "paragraph",
+              "text": "Once the right box is collected, all rings turn blue. The buff holder breaks Epoptes's shield and kills it, then sprints out to shatter the linked Temporal Locus. A non-buff player shoots the inside to start damage. Watch the branch canisters during damage for Phase 3's Chronon color. Memory orb during Phase 2 DPS is your 3rd encounter (Diastole in recommended order)."
+            },
+            {
+              "type": "image",
+              "imgIndex": 86,
+              "caption": "Inside the Epoptes Failed Experiment room with the 3 surrounding rings."
+            }
+          ]
+        },
+        {
+          "id": "phase-3",
+          "tabLabel": "Phase 3",
+          "title": "Phase 3: Iatros Minigame & Long-Range Damage",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Main goal: Kill the previous two Failed Experiments, clear both Temporal Locus crystals, complete the final minigame (Iatros), and deal maximum long-range damage."
+            },
+            {
+              "type": "list",
+              "ordered": false,
+              "items": [
+                "Players holding Undoing of Agraios / Undoing of Epoptes (or whichever two you did) kill their matching Failed Experiments in the main arena. Final blow grants Temporality to open the matching Temporal Locus (if it lets you interact, it's the correct one).",
+                "Everyone without Temporality shoots the inside of opened Temporal Locus crystals.",
+                "In Phase 3, Worldline Stability is NO LONGER tied to your damage timer — it is only the phase setup timer. Damage moves to the 3 plates behind the White canister and has its own timer."
+              ]
+            },
+            {
+              "type": "image",
+              "imgIndex": 87,
+              "caption": "The 3 long-range damage plates located behind the White Chronon canister."
+            },
+            {
+              "type": "heading",
+              "level": 3,
+              "text": "Outside Team & Inside Team (Iatros Minigame)"
+            },
+            {
+              "type": "paragraph",
+              "text": "Outside collects cubes, kills Cyclops, and fills the Hourglass (depositing extra Chronons helps inside because wrong shots drain the Hourglass). Inside runs past Iatros down the hill, grabs Temporality from the right plate (both grabbing it is fine), and kills the Cyclops and Harbinger of Burdens Imp. When the minigame starts, Diastole activates and two floating boxes appear. Shoot both boxes at the SAME time when Diastole hits 4 (spawns 3 Detain Drones you CAN break yourself out of). Complete 3 sets, kill Iatros, and exit."
+            },
+            {
+              "type": "image",
+              "imgIndex": 88,
+              "caption": "Time and Froggy completing the Iatros minigame inside."
+            },
+            {
+              "type": "heading",
+              "level": 3,
+              "text": "Long-Range Damage Phase"
+            },
+            {
+              "type": "callout",
+              "variant": "warning",
+              "title": "Move Out of the Center Arena!",
+              "body": "Move toward the White canister plates BEFORE shooting the final Locus — if you're in the middle of the arena when Koregos teleports, you may fall through the floor. Shoot the open Locus before Worldline Stability hits 0."
+            },
+            {
+              "type": "paragraph",
+              "text": "Stand 1 player per plate to make Koregos vulnerable immediately while it fires a laser toward the plates. Koregos then summons Temporal Locus crystals on the plates and cycles through Fading Memories in your raid's encounter order: break the first Locus (Temporality opens, non-buff shoots) to extend DPS, dodge Variable Elimination (1st memory), break two more Locus crystals, then dodge Detain Drones (2nd memory), and so on. Failing to break extend crystals triggers “Enraged” and forces Final Stand immediately regardless of remaining health."
+            },
+            {
+              "type": "image",
+              "imgIndex": 89,
+              "caption": "Starting the long-range damage phase from the 3 plates."
+            },
+            {
+              "type": "image",
+              "imgIndex": 90,
+              "caption": "Continued damage while rotating through memory orbs and spawning Temporal Locus crystals."
+            }
+          ]
+        },
+        {
+          "id": "final-phase",
+          "tabLabel": "Final Phase",
+          "title": "Final Phase: Parkour Ascent & Decoherence",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Main goal: End it. Back to close-range damage."
+            },
+            {
+              "type": "paragraph",
+              "text": "Kill the Harpy floating in the center where Koregos was, then head through the now-open door directly across from spawn."
+            },
+            {
+              "type": "callout",
+              "variant": "bug",
+              "title": "Buggy Final Door Physics",
+              "body": "This door is very buggy and can launch players across the map. Do NOT sprint, jump, slide, or follow directly behind someone else. If you fall or get thrown, sit at the top of the hill and wait for the boost pad to appear."
+            },
+            {
+              "type": "image",
+              "imgIndex": 91,
+              "caption": "The open door across from spawn leading into the Final Phase ascent."
+            },
+            {
+              "type": "paragraph",
+              "text": "Go in order 1–6 or free-for-all (just don't die to Banishment). Entering banishes you onto a platform with 1 cube. Collect it — the platform despawns and the next appears in the direction the cube was. Continue platforming up until you land on top of Koregos."
+            },
+            {
+              "type": "image",
+              "imgIndex": 92,
+              "caption": "Banishment cube platforming ascent toward the top of Koregos."
+            },
+            {
+              "type": "paragraph",
+              "text": "On top of the boss, 3 players randomly receive Temporality buffs and must open all 3 Temporal Locus crystals ASAP. The 3 non-buff players shoot them once open. Destroying all 3 begins damage while Koregos cycles through the memory mechanics in your run's order. If you don't finish fast enough, the Temporal Locus crystals reappear and must be destroyed again; failing after that wipes."
+            },
+            {
+              "type": "image",
+              "imgIndex": 93,
+              "caption": "Opening and shooting all 3 Temporal Locus crystals on top of Koregos."
+            },
+            {
+              "type": "callout",
+              "variant": "warning",
+              "title": "Escape “Decoherence imminent!”",
+              "body": "Once Koregos dies, jump down and run toward the bottom of the hill. If you see the “Decoherence imminent!” timer at the top, you are still in blast range and will die when it falls over and explodes. Enter the door and collect your loot."
+            },
+            {
+              "type": "image",
+              "imgIndex": 94,
+              "caption": "Final loot room after escaping Decoherence imminent!"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

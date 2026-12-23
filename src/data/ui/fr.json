@@ -1,0 +1,102 @@
+{
+  "siteTitle": "Guide du Désert perpétuel épique",
+  "nav": {
+    "overview": "Aperçu",
+    "agraios": "Agraios",
+    "epoptes": "Epoptes",
+    "iatros": "Iatros",
+    "koregos": "Koregos",
+    "tools": "Outils",
+    "memories": "Souvenirs fugaces",
+    "faq": "Notes clés & FAQ",
+    "tracker": "Suivi de run",
+    "simulator": "Simulateur d'ordre"
+  },
+  "search": {
+    "placeholder": "Rechercher mécaniques, buffs, calls...",
+    "noResults": "Aucune section correspondante trouvée.",
+    "clear": "Effacer",
+    "resultsCount": "{count} résultats"
+  },
+  "hero": {
+    "readGuide": "Commencer la lecture",
+    "jumpToEncounters": "Aller aux rencontres",
+    "authorLabel": "Guide par",
+    "graphicsLabel": "Graphismes par",
+    "shoutoutsLabel": "Remerciements",
+    "recommendedOrderLabel": "Ordre recommandé"
+  },
+  "controls": {
+    "language": "Langue",
+    "expandAll": "Tout développer",
+    "collapseAll": "Tout réduire",
+    "openMenu": "Ouvrir le menu",
+    "closeMenu": "Fermer le menu",
+    "backToTop": "Haut de page",
+    "viewImage": "Voir l'image en grand",
+    "closeModal": "Fermer",
+    "showImages": "Afficher les captures",
+    "hideImages": "Masquer les captures",
+    "previousPhase": "Phase précédente",
+    "nextPhase": "Phase suivante",
+    "jumpToBoss": "Aller au guide du boss"
+  },
+  "encounter": {
+    "overviewTab": "Aperçu",
+    "banesTitle": "Fléaux (si applicable)",
+    "loadoutsTitle": "Équipements recommandés",
+    "bossTypeLabel": "Type de boss",
+    "recommendedSlotLabel": "Ordre recommandé",
+    "memoryGrantedLabel": "Souvenir octroyé",
+    "roleSplitLabel": "Répartition des rôles",
+    "doLabel": "À faire",
+    "dontLabel": "À éviter",
+    "phaseProgress": "Phase {current} sur {total}",
+    "completedLabel": "Terminé",
+    "markComplete": "Marquer comme terminé"
+  },
+  "simulator": {
+    "title": "Simulateur d'ordre des rencontres et Souvenirs fugaces",
+    "subtitle": "Choisissez l'ordre dans lequel vous faites Agraios, Epoptes et Iatros pour voir quel Souvenir fugace apparaît dans chaque rencontre et chez Koregos.",
+    "resetRecommended": "Ordre recommandé",
+    "slot1": "1re rencontre",
+    "slot2": "2e rencontre",
+    "slot3": "3e rencontre",
+    "slot4": "Boss final",
+    "activeMemory": "Souvenir actif",
+    "orbLocation": "Position de l'orbe",
+    "whenActive": "Déclenchement",
+    "koregosOrder": "Séquence des salles et souvenirs de Koregos",
+    "koregosStartingNote": "Commencer directement par Koregos rend l'ordre des salles aléatoire à chaque wipe.",
+    "difficultyEasy": "Recommandé",
+    "difficultyStandard": "Standard",
+    "difficultyHard": "Difficile",
+    "swapHint": "Sélectionnez les rencontres ci-dessus pour les réorganiser."
+  },
+  "tracker": {
+    "title": "Suivi d'escouade et checklist de run",
+    "subtitle": "Suivez les rencontres terminées, la progression des énigmes et les rappels clés pendant votre run. Sauvegardé localement dans votre navigateur.",
+    "resetProgress": "Réinitialiser le suivi",
+    "progressLabel": "Progression",
+    "encountersHeading": "Rencontres terminées",
+    "checklistHeading": "Checklist pré-run & mécaniques",
+    "notesHeading": "Bloc-notes Chronons / Calls",
+    "notesPlaceholder": "Notez les couleurs des bobines (1-5), l'ordre d'Iatros (R/B/W) ou les réservoirs de Koregos ici...",
+    "clearNotes": "Effacer les notes"
+  },
+  "calloutLabels": {
+    "info": "Note",
+    "warning": "Attention",
+    "bug": "Bug connu / Récupération",
+    "tip": "Astuce",
+    "example": "Exemple"
+  },
+  "footer": {
+    "disclaimer": "Guide de raid créé par la communauté pour Destiny 2. Tous les termes, mécaniques et marques du jeu appartiennent à Bungie.",
+    "sourceLabel": "Basé sur The Complete Epic Desert Perpetual Guide",
+    "authorLabel": "Écrit par",
+    "graphicsLabel": "Graphismes par",
+    "shoutoutsLabel": "Remerciements",
+    "scrollTop": "Haut de page"
+  }
+}

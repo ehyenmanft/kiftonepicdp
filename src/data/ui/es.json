@@ -1,0 +1,102 @@
+{
+  "siteTitle": "Guía de El Desierto Perpetuo Épico",
+  "nav": {
+    "overview": "Resumen",
+    "agraios": "Agraios",
+    "epoptes": "Epoptes",
+    "iatros": "Iatros",
+    "koregos": "Koregos",
+    "tools": "Herramientas",
+    "memories": "Recuerdos Desvanecidos",
+    "faq": "Notas clave y FAQ",
+    "tracker": "Seguimiento",
+    "simulator": "Simulador de orden"
+  },
+  "search": {
+    "placeholder": "Buscar mecánicas, mejoras, callouts...",
+    "noResults": "No se encontraron secciones coincidentes.",
+    "clear": "Limpiar",
+    "resultsCount": "{count} resultados"
+  },
+  "hero": {
+    "readGuide": "Empezar a leer",
+    "jumpToEncounters": "Ir a los encuentros",
+    "authorLabel": "Guía de",
+    "graphicsLabel": "Gráficos de",
+    "shoutoutsLabel": "Agradecimientos",
+    "recommendedOrderLabel": "Orden recomendado"
+  },
+  "controls": {
+    "language": "Idioma",
+    "expandAll": "Expandir todo",
+    "collapseAll": "Contraer todo",
+    "openMenu": "Abrir menú",
+    "closeMenu": "Cerrar menú",
+    "backToTop": "Volver arriba",
+    "viewImage": "Ver imagen completa",
+    "closeModal": "Cerrar",
+    "showImages": "Mostrar capturas",
+    "hideImages": "Ocultar capturas",
+    "previousPhase": "Fase anterior",
+    "nextPhase": "Siguiente fase",
+    "jumpToBoss": "Ir a la guía del jefe"
+  },
+  "encounter": {
+    "overviewTab": "Resumen",
+    "banesTitle": "Maldiciones (si aplica)",
+    "loadoutsTitle": "Equipamiento recomendado",
+    "bossTypeLabel": "Tipo de jefe",
+    "recommendedSlotLabel": "Posición recomendada",
+    "memoryGrantedLabel": "Recuerdo otorgado",
+    "roleSplitLabel": "Reparto de roles",
+    "doLabel": "Hacer",
+    "dontLabel": "No hacer",
+    "phaseProgress": "Fase {current} de {total}",
+    "completedLabel": "Completado",
+    "markComplete": "Marcar completado"
+  },
+  "simulator": {
+    "title": "Simulador de orden y Recuerdos Desvanecidos",
+    "subtitle": "Elige el orden en el que haces Agraios, Epoptes e Iatros para ver qué Recuerdo Desvanecido aparece en cada encuentro y en Koregos.",
+    "resetRecommended": "Usar orden recomendado",
+    "slot1": "1.er encuentro",
+    "slot2": "2.º encuentro",
+    "slot3": "3.er encuentro",
+    "slot4": "Jefe final",
+    "activeMemory": "Recuerdo activo",
+    "orbLocation": "Ubicación del orbe",
+    "whenActive": "Cuándo se activa",
+    "koregosOrder": "Secuencia de salas y recuerdos de Koregos",
+    "koregosStartingNote": "Empezar directamente por Koregos aleatoriza el orden de las salas en cada wipe.",
+    "difficultyEasy": "Recomendado",
+    "difficultyStandard": "Estándar",
+    "difficultyHard": "Difícil",
+    "swapHint": "Selecciona los encuentros arriba para reordenarlos."
+  },
+  "tracker": {
+    "title": "Seguimiento de escuadra y lista de verificación",
+    "subtitle": "Registra los encuentros completados, el progreso del puzle y recordatorios clave durante la incursión. Se guarda localmente en tu navegador.",
+    "resetProgress": "Reiniciar seguimiento",
+    "progressLabel": "Progreso",
+    "encountersHeading": "Encuentros completados",
+    "checklistHeading": "Lista previa y de mecánicas",
+    "notesHeading": "Bloc de notas de Cronones / callouts",
+    "notesPlaceholder": "Anota aquí los colores de las bobinas (1-5), el orden de Iatros (R/B/W) o los cilindros de Koregos...",
+    "clearNotes": "Limpiar notas"
+  },
+  "calloutLabels": {
+    "info": "Nota",
+    "warning": "Advertencia",
+    "bug": "Error conocido / Recuperación",
+    "tip": "Consejo",
+    "example": "Ejemplo"
+  },
+  "footer": {
+    "disclaimer": "Guía de incursión creada por fans para la comunidad de Destiny 2. Todos los términos, mecánicas y marcas registradas pertenecen a Bungie.",
+    "sourceLabel": "Basado en The Complete Epic Desert Perpetual Guide",
+    "authorLabel": "Escrito por",
+    "graphicsLabel": "Gráficos de",
+    "shoutoutsLabel": "Agradecimientos",
+    "scrollTop": "Volver arriba"
+  }
+}

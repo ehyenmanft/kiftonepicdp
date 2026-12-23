@@ -1,0 +1,102 @@
+{
+  "siteTitle": "Guia Epic Desert Perpetual",
+  "nav": {
+    "overview": "Visão Geral",
+    "agraios": "Agraios",
+    "epoptes": "Epoptes",
+    "iatros": "Iatros",
+    "koregos": "Koregos",
+    "tools": "Ferramentas",
+    "memories": "Fading Memories",
+    "faq": "Notas & FAQ",
+    "tracker": "Rastreador de Run",
+    "simulator": "Simulador de Ordem"
+  },
+  "search": {
+    "placeholder": "Buscar mecânicas, buffs, callouts...",
+    "noResults": "Nenhuma seção correspondente encontrada.",
+    "clear": "Limpar",
+    "resultsCount": "{count} resultados"
+  },
+  "hero": {
+    "readGuide": "Começar a Ler",
+    "jumpToEncounters": "Ir para os Encontros",
+    "authorLabel": "Guia por",
+    "graphicsLabel": "Gráficos por",
+    "shoutoutsLabel": "Agradecimentos",
+    "recommendedOrderLabel": "Ordem Recomendada"
+  },
+  "controls": {
+    "language": "Idioma",
+    "expandAll": "Expandir Tudo",
+    "collapseAll": "Recolher Tudo",
+    "openMenu": "Abrir menu",
+    "closeMenu": "Fechar menu",
+    "backToTop": "Voltar ao topo",
+    "viewImage": "Ver imagem completa",
+    "closeModal": "Fechar",
+    "showImages": "Mostrar capturas",
+    "hideImages": "Ocultar capturas",
+    "previousPhase": "Fase anterior",
+    "nextPhase": "Próxima fase",
+    "jumpToBoss": "Ir para o guia do boss"
+  },
+  "encounter": {
+    "overviewTab": "Visão Geral",
+    "banesTitle": "Banes (Se Aplicável)",
+    "loadoutsTitle": "Loadouts Recomendados",
+    "bossTypeLabel": "Tipo de Boss",
+    "recommendedSlotLabel": "Posição Recomendada",
+    "memoryGrantedLabel": "Memory Concedida",
+    "roleSplitLabel": "Divisão de Papéis",
+    "doLabel": "Faça",
+    "dontLabel": "Não faça",
+    "phaseProgress": "Fase {current} de {total}",
+    "completedLabel": "Concluído",
+    "markComplete": "Marcar como Concluído"
+  },
+  "simulator": {
+    "title": "Simulador de Ordem dos Encontros e Fading Memories",
+    "subtitle": "Escolha a ordem em que você fará Agraios, Epoptes e Iatros para ver qual Fading Memory aparece em cada encontro e em Koregos.",
+    "resetRecommended": "Usar Ordem Recomendada",
+    "slot1": "1º Encontro",
+    "slot2": "2º Encontro",
+    "slot3": "3º Encontro",
+    "slot4": "Boss Final",
+    "activeMemory": "Memory Ativa",
+    "orbLocation": "Local da Orbe",
+    "whenActive": "Quando Ativa",
+    "koregosOrder": "Sequência de Salas e Memories em Koregos",
+    "koregosStartingNote": "Começar diretamente por Koregos randomiza a ordem das salas a cada wipe.",
+    "difficultyEasy": "Recomendado",
+    "difficultyStandard": "Padrão",
+    "difficultyHard": "Desafiador",
+    "swapHint": "Selecione os encontros acima para reordená-los."
+  },
+  "tracker": {
+    "title": "Rastreador de Run e Checklist do Esquadrão",
+    "subtitle": "Acompanhe os encontros concluídos, progresso dos puzzles e lembretes-chave durante a run. Salvo localmente no seu navegador.",
+    "resetProgress": "Resetar Rastreador",
+    "progressLabel": "Progresso",
+    "encountersHeading": "Encontros Concluídos",
+    "checklistHeading": "Checklist Pré-Run e de Mecânicas",
+    "notesHeading": "Bloco de Notas de Chronons / Callouts",
+    "notesPlaceholder": "Anote aqui as cores das bobinas (1-5), a ordem de Iatros (R/B/W) ou os canisters de Koregos...",
+    "clearNotes": "Limpar Notas"
+  },
+  "calloutLabels": {
+    "info": "Nota",
+    "warning": "Aviso",
+    "bug": "Bug Conhecido / Recuperação",
+    "tip": "Dica",
+    "example": "Exemplo"
+  },
+  "footer": {
+    "disclaimer": "Guia de raid feito por fãs para a comunidade de Destiny 2. Todos os termos, mecânicas e marcas registradas do jogo pertencem à Bungie.",
+    "sourceLabel": "Baseado em The Complete Epic Desert Perpetual Guide",
+    "authorLabel": "Escrito por",
+    "graphicsLabel": "Gráficos por",
+    "shoutoutsLabel": "Agradecimentos",
+    "scrollTop": "Voltar ao topo"
+  }
+}

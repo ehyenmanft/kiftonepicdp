@@ -1,0 +1,1678 @@
+{
+  "lang": "es",
+  "meta": {
+    "title": "La Guía Completa de El Desierto Perpetuo Épico",
+    "subtitle": "Cada encuentro explicado desde la base: mecánicas, Cronones de colores, Recuerdos Desvanecidos, equipamiento, callouts y recuperación de errores.",
+    "author": "Kifton",
+    "graphicsBy": "Federal",
+    "shoutouts": ["Sav", "Kronk", "Froggy", "Wookie", "Time", "Vice"],
+    "quickStats": [
+      { "value": "4", "label": "Encuentros Épicos" },
+      { "value": "3", "label": "Colores de Cronón" },
+      { "value": "70", "label": "Botines / Cofre Secreto" },
+      { "value": "0", "label": "Delta -20 Eliminado" }
+    ]
+  },
+  "overview": {
+    "introParagraphs": [
+      "Bienvenido a La Guía Completa de El Desierto Perpetuo Épico. Todos los encuentros se explican desde la base, con notas iniciales al principio de cada encuentro que resumen rápidamente qué se mantuvo igual y qué cambió respecto a El Desierto Perpetuo normal.",
+      "Uno de los primeros grandes cambios que notarás al empezar esta incursión es la posibilidad de elegir el orden de los encuentros. La incursión arrastra modificadores específicos de encuentros anteriores llamados Recuerdos Desvanecidos."
+    ],
+    "keyNotesTitle": "Notas Clave y FAQ",
+    "keyNotes": [
+      {
+        "title": "Encuentros explicados desde la base",
+        "body": "Todos los encuentros se explican desde la base. Revisa las notas iniciales de cada encuentro para un resumen rápido de lo que se mantuvo igual y una breve descripción de los cambios.",
+        "tag": "Enfoque"
+      },
+      {
+        "title": "Delta -20 eliminado en Monumento del Triunfo",
+        "body": "El delta (-20) se eliminó en Monumento del Triunfo. Debido a esto, la vida de los jefes es menor que en El Desierto Perpetuo normal.",
+        "tag": "Cambios"
+      },
+      {
+        "title": "70 botines por cofre secreto",
+        "body": "Las fichas y los batallones te darán 70 botines por cada cofre secreto.",
+        "tag": "Recompensas"
+      },
+      {
+        "title": "Puzles de Atlas y Almanaque (retroactivos)",
+        "body": "Los puzles de Atlas y Almanaque son retroactivos y se registran bajo «Network Technician» en el sello de la incursión. También cuentan como 10/12 para Mapa y Territorio. Nota: si alguien en la escuadra ya tiene progreso en Mapa y Territorio, existe la posibilidad de que los puzles no aparezcan en las zonas que ya completó. Tendrás que volver a por ellos más tarde.",
+        "tag": "Puzles"
+      }
+    ],
+    "fadingMemories": {
+      "title": "Recuerdos Desvanecidos y orden de encuentros",
+      "description": "Uno de los primeros grandes cambios que notarás al empezar esta incursión es la posibilidad de elegir los encuentros. La incursión traslada ciertos modificadores al siguiente encuentro, llamados Recuerdos Desvanecidos. El primer encuentro que hagas siempre empezará con el ataque láser que Koregos realiza durante la fase de DPS en El Desierto Perpetuo normal. Estas modificaciones aparecen durante las mecánicas de bloqueo / wipe (p. ej., el triángulo en Epoptes) y durante la fase de daño. Provienen de un orbe con aspecto Vex / Arco que flota cerca de las zonas de daño o mecánica del jefe.",
+      "recommendedOrder": ["agraios", "epoptes", "iatros"],
+      "recommendedNote": "Normalmente recomiendo Agraios > Epoptes > Iatros porque cada mecánica de recuerdo es muy fácil de contrarrestar en este orden. Otros órdenes como Epoptes > Agraios > Iatros pueden resultar más difíciles de adaptar. La mayoría de las páginas de esta guía muestran imágenes de los encuentros en este orden, con recordatorios de dónde aparecerán los otros orbes de recuerdo.",
+      "memoriesBySource": [
+        {
+          "source": "koregos",
+          "memoryName": "Láser de Koregos",
+          "summary": "Siempre está activo durante el primer encuentro que elijas. Dispara el ataque láser de barrido de la fase de DPS de Koregos en El Desierto Perpetuo normal.",
+          "whereItAppears": "Agraios: Encima de la placa central, cerca o dentro del aro del reloj de arena. Epoptes: Cerca de cada jefe, dentro y fuera (sin rodear el triángulo). Iatros: Encima de la zona de la placa de daño, ligeramente detrás del jefe.",
+          "whenItTriggers": "Epoptes: Durante la mecánica del triángulo y la fase de daño, dentro de ambas salas y fuera. Agraios: Durante la 2.ª fase (Variable / Recarga), desde encima de la placa central. Iatros: Durante la fase de daño, encima y detrás del jefe (junto con Diástole).",
+          "tips": [
+            "En Epoptes, el orbe del láser de Koregos aparece cerca del jefe en lugar de rodear el triángulo."
+          ]
+        },
+        {
+          "source": "agraios",
+          "memoryName": "Eliminación de Variable",
+          "summary": "Un láser con cuenta atrás que apunta a los jugadores como las torres de Serafín. Romper la línea de visión reinicia la cuenta atrás a 10.",
+          "whereItAppears": "Epoptes: Encima de cada jefe, rodeando la mecánica del triángulo en el interior. Iatros: Encima de la zona de la placa de daño, ligeramente detrás del jefe.",
+          "whenItTriggers": "Epoptes: Durante las mecánicas del triángulo dentro y fuera; durante el daño solo dentro. Iatros: Durante la fase de daño (junto con Diástole).",
+          "tips": [
+            "En el interior de Epoptes, acercarte al escudo de la Hidra rompe la línea de visión. Fuera, agáchate contra el borde elevado que rodea el foso.",
+            "Como solo aparece dentro durante el daño de Epoptes, los jugadores que hacen DPS fuera no tienen ningún estorbo."
+          ]
+        },
+        {
+          "source": "epoptes",
+          "memoryName": "Drones de detención",
+          "summary": "Genera 3 drones de detención que persiguen y atrapan a los jugadores en burbujas de detención. No puedes liberarte solo cuando te detienen estos drones estilo Epoptes, salvo que se indique lo contrario.",
+          "whereItAppears": "Agraios: Encima de la placa central / reloj de arena y cerca de las bobinas al depositar un Cronón. Iatros: Encima de la zona de la placa de daño, ligeramente detrás del jefe.",
+          "whenItTriggers": "Agraios: Cada vez que saltas a una bobina O pasas por el aro del reloj de arena con Cronones. Iatros: Durante la fase de daño (junto con Diástole), generando grupos de 3 cada vez que Diástole se reinicia.",
+          "tips": [
+            "Evita hacer Epoptes antes de Agraios a menos que tu equipo esté listo para limpiar drones de detención constantemente tras cada depósito de Cronón.",
+            "En el daño de Iatros, colocar un Amparo del Alba (burbuja) directamente en la placa ayuda a mantener fuera a los drones de detención."
+          ]
+        },
+        {
+          "source": "iatros",
+          "memoryName": "Diástole (ahora con Suspender)",
+          "summary": "Un indicador de ritmo de 4 casillas aparece en la parte superior de la pantalla. Cualquiera que esté en el suelo cuando llega a 4 sale impulsado hacia arriba y queda suspendido unos segundos.",
+          "whereItAppears": "Agraios: Encima de la placa central, cerca o dentro del aro del reloj de arena. Epoptes: Cerca de cada jefe, dentro y fuera.",
+          "whenItTriggers": "Epoptes: Durante la mecánica del triángulo y la fase de daño, dentro de ambas salas y fuera. Agraios: Durante la 2.ª fase (Variable / Recarga) y la fase de daño.",
+          "tips": [
+            "Salta cuando llegue el 4.º tiempo para evitar salir despedido y quedar suspendido."
+          ]
+        }
+      ]
+    },
+    "blocks": [
+      {
+        "type": "image",
+        "imgIndex": 1,
+        "caption": "Banner artístico de La Guía Completa de El Desierto Perpetuo Épico por Federal."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Referencia de ubicaciones y activación de orbes de recuerdo"
+      },
+      {
+        "type": "table",
+        "headers": ["Encuentro", "Ubicación del orbe de recuerdo", "Si Láser de Koregos", "Si Diástole", "Si Eliminación de Variable", "Si Drones de detención"],
+        "rows": [
+          [
+            "Agraios",
+            "Encima de la placa central, cerca o dentro del aro del reloj de arena.",
+            "2.ª fase (Variable / Recarga) desde encima de la placa central.",
+            "2.ª fase (Variable / Recarga) y fase de daño.",
+            "N/A (mecánica nativa de Agraios)",
+            "Cada vez que saltas a una bobina o por el aro del reloj de arena con Cronones."
+          ],
+          [
+            "Epoptes",
+            "Cerca de cada jefe, dentro y fuera. Puede rodear el triángulo encima del jefe interior (el láser de Koregos se queda cerca del jefe).",
+            "Mecánica del triángulo y fase de daño, dentro de ambas salas y fuera.",
+            "Mecánica del triángulo y fase de daño, dentro de ambas salas y fuera.",
+            "Mecánicas del triángulo dentro y fuera; fase de daño solo dentro.",
+            "N/A (mecánica nativa de Epoptes)"
+          ],
+          [
+            "Iatros",
+            "Encima de la zona de la placa de daño, ligeramente detrás del jefe.",
+            "Fase de daño, encima y detrás del jefe (junto con Diástole).",
+            "N/A (mecánica nativa de Iatros)",
+            "Fase de daño (junto con Diástole).",
+            "Fase de daño (junto con Diástole)."
+          ]
+        ]
+      },
+      {
+        "type": "image",
+        "imgIndex": 2,
+        "caption": "Resumen del orden de encuentros recomendado: Agraios > Epoptes > Iatros."
+      },
+      {
+        "type": "image",
+        "imgIndex": 3,
+        "caption": "Agraios, Inherent — 1.er encuentro recomendado."
+      },
+      {
+        "type": "image",
+        "imgIndex": 4,
+        "caption": "Epoptes, Lord of Quanta — 2.º encuentro recomendado."
+      },
+      {
+        "type": "image",
+        "imgIndex": 5,
+        "caption": "Koregos, Fractured In Time — Encuentro final."
+      }
+    ]
+  },
+  "encounters": [
+    {
+      "id": "agraios",
+      "index": "01",
+      "name": "Agraios, Inherent",
+      "subtitle": "Cronones de colores, 5 bobinas y alineación Taycon",
+      "bossType": "Duende",
+      "recommendedSlot": "1.er encuentro",
+      "memoryGranted": "Eliminación de Variable",
+      "roleSplit": "3 corredores de Cronones / 3 mejoras de placa",
+      "heroArt": "./art/boss-agraios.png",
+      "summary": "La base del encuentro sigue igual: llenar las 5 bobinas, matar Guivernos, subirse a las placas, evitar Eliminación de Variable mientras alineas e iniciar el daño. La diferencia principal son los Cronones de colores: Cinabrio (Rojo), Cobalto (Azul) y Antimonio (Blanco). Cada bobina ahora requiere un color específico para encenderse; depositar el color equivocado te mata, o provoca wipe en la fase de Recarga / Variable.",
+      "banes": [
+        { "name": "Hidra", "effect": "Hipernova" },
+        { "name": "Trasgos / Fanáticos", "effect": "Abrojos" },
+        { "name": "Guivernos", "effect": "Ralentización (corren hacia el centro y no usan su ataque de salto tan a menudo)" }
+      ],
+      "loadouts": [
+        { "role": "DPS / Ráfaga", "items": "El daño de ráfaga a corta distancia va muy bien; si haces suficiente, evitarás el daño a larga distancia. Ejemplos: Wolfsbane, Tromba de Cuchillas, configuraciones de Cuerda, escopetas, lanzacohetes, etc." },
+        { "role": "Soporte", "items": "Un debuff y un Manantial de Radiancia siempre son buena idea." },
+        { "role": "Supervivencia", "items": "Resistencia a francotirador + Resistencia solar (o Resistencia de vacío para los Guivernos) ayuda a sobrevivir." }
+      ],
+      "phases": [
+        {
+          "id": "setup",
+          "tabLabel": "Preparación",
+          "title": "Notas iniciales y preparación de la arena",
+          "blocks": [
+            {
+              "type": "image",
+              "imgIndex": 6,
+              "caption": "Gráfico del jefe Agraios, Inherent por Federal."
+            },
+            {
+              "type": "callout",
+              "variant": "info",
+              "title": "Qué cambió respecto a El Desierto Perpetuo normal",
+              "body": "La base del encuentro sigue siendo la misma: llena las 5 bobinas, mata Guivernos, sube a las placas, evita Eliminación de Variable mientras alineas e inicia el daño. La diferencia principal son los Cronones de colores: Cinabrio (Rojo), Cobalto (Azul) y Antimonio (Blanco). Cada bobina ahora requiere un color específico para encenderse. Morirás si depositas el color incorrecto, o provocarás wipe si lo haces durante la fase de Recarga / Variable."
+            },
+            {
+              "type": "image",
+              "imgIndex": 7,
+              "caption": "Referencia de Cronón Cinabrio (Rojo)."
+            },
+            {
+              "type": "image",
+              "imgIndex": 8,
+              "caption": "Referencia de Cronón Antimonio (Blanco)."
+            },
+            {
+              "type": "image",
+              "imgIndex": 9,
+              "caption": "Referencia de Cronón Cobalto (Azul)."
+            },
+            {
+              "type": "heading",
+              "level": 3,
+              "text": "Inicio del encuentro"
+            },
+            {
+              "type": "paragraph",
+              "text": "Divídanse en 2 equipos: 3 corredores de Cronones y 3 mejoras de placa. Esta división es necesaria para la 2.ª fase, y comunicarse con claridad sobre quién va a dónde durante ese momento ayudará mucho."
+            },
+            {
+              "type": "paragraph",
+              "text": "Mirando la estructura central, las bobinas pueden numerarse como prefieran. El callout habitual es del 1 al 5, siendo 1 la de la izquierda cerca del ángulo inferior del reloj de sol y 5 la de la derecha del ángulo inferior del reloj de sol. Toda la mecánica del encuentro gira en torno a encenderlas."
+            },
+            {
+              "type": "image",
+              "imgIndex": 10,
+              "caption": "Numeración estándar de bobinas (1–5) mirando la estructura central del reloj de sol."
+            },
+            {
+              "type": "paragraph",
+              "text": "En la parte exterior de la arena hay 5 plataformas flotantes: 3 a la izquierda y 2 a la derecha. Suelen seguir la misma numeración que las bobinas para facilitar la comunicación. Debajo de cada una verás un portal Vex y un pilar cilíndrico con un pequeño nodo Vex incrustado. En estas zonas aparecen los Minotauros para avanzar la mecánica, y el pilar es el objeto con el que debe interactuar un miembro del equipo de placas (Alinear)."
+            },
+            {
+              "type": "image",
+              "imgIndex": 11,
+              "caption": "Plataforma flotante y zona del portal de aparición de Minotauros."
+            },
+            {
+              "type": "image",
+              "imgIndex": 12,
+              "caption": "Pilar cilíndrico con nodo Vex incrustado usado para Alinear."
+            },
+            {
+              "type": "paragraph",
+              "text": "En cada bobina verás un cilindro en la parte exterior de los anillos. Estos cilindros también están ubicados junto a cada zona de aparición de Minotauros y muestran qué color de Cronón lleva el Minotauro que sale del portal."
+            },
+            {
+              "type": "image",
+              "imgIndex": 13,
+              "caption": "Ubicación del cilindro exterior de la bobina."
+            },
+            {
+              "type": "image",
+              "imgIndex": 14,
+              "caption": "Cilindro de aparición de Minotauro mostrando Cinabrio (Rojo)."
+            },
+            {
+              "type": "image",
+              "imgIndex": 15,
+              "caption": "Cilindro de aparición de Minotauro mostrando Cobalto (Azul)."
+            },
+            {
+              "type": "image",
+              "imgIndex": 16,
+              "caption": "Cilindro de aparición de Minotauro mostrando Antimonio (Blanco)."
+            },
+            {
+              "type": "callout",
+              "variant": "warning",
+              "title": "Comportamiento importante de los cilindros",
+              "body": "Cuando los cilindros de los Minotauros cambian de color, también cambia el color que lleva el Minotauro aunque siga vivo. Si el Cronón ya está en el suelo, NO cambiará."
+            }
+          ]
+        },
+        {
+          "id": "phase-1",
+          "tabLabel": "Fase 1",
+          "title": "Fase 1: Cargar las bobinas",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Objetivo principal: Encender las 5 bobinas."
+            },
+            {
+              "type": "paragraph",
+              "text": "Al empezar el encuentro, fíjate en dos cosas. Primero, el nuevo aro giratorio que aparece en lo alto del reloj de sol: es el «Reloj de arena», presente en otros 2 encuentros y que siempre se usa saltando con un Cronón dentro de él. Segundo, el jefe se divide y se teletransporta a las plataformas flotantes alrededor de la arena."
+            },
+            {
+              "type": "image",
+              "imgIndex": 17,
+              "caption": "Agraios dividiéndose y el aro del Reloj de arena apareciendo en la cima del reloj de sol."
+            },
+            {
+              "type": "paragraph",
+              "text": "Si miras hacia arriba a las versiones del jefe, 3 tienen nombres únicos y una no tiene nombre encima de la cabeza (ese es el jefe principal). Coinciden con las 3 mejoras de placa que encontrarás en la incursión: Agraios Made Constant (Temporalidad Constante), Agraios Made Cyclical (Temporalidad Cíclica) y Agraios Made Absolute (Temporalidad Absoluta). Se reparten al azar."
+            },
+            {
+              "type": "image",
+              "imgIndex": 18,
+              "caption": "Agraios Made Constant."
+            },
+            {
+              "type": "image",
+              "imgIndex": 19,
+              "caption": "Agraios Made Cyclical."
+            },
+            {
+              "type": "image",
+              "imgIndex": 20,
+              "caption": "Agraios Made Absolute."
+            },
+            {
+              "type": "paragraph",
+              "text": "Para la fase de carga, no importa demasiado qué clon esté en cada sitio, salvo que quieras vigilar a dónde tendrás que ir en la Fase 2, ya que el equipo de placas necesitará interactuar con el jefe que coincida con su mejora para Alinear."
+            },
+            {
+              "type": "paragraph",
+              "text": "Debajo de cada plataforma habrá algunos Trasgos que eliminar. Al matarlos, aparece una Hidra en la parte trasera del mapa, en la nave derribada. Esta Hidra controla la aparición de los Minotauros y, por tanto, de los Cronones."
+            },
+            {
+              "type": "steps",
+              "title": "Cómo gestionar el límite de 15 Cronones (3 oleadas)",
+              "steps": [
+                { "label": "Oleada 1", "title": "Explorar y rotar", "detail": "Se recogen los 5 Cronones y se usan para descubrir los colores de las bobinas." },
+                { "label": "Oleada 2", "title": "Cargar bobinas necesarias", "detail": "Solo se matan los Minotauros necesarios por sus Cronones." },
+                { "label": "Oleada 3", "title": "Rematar y preparar Fase 2", "detail": "Últimos ajustes en las bobinas restantes y guardar uno de cada color para la Fase 2." }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "text": "Siempre empiezas con 3 de un color y 2 de otro. Supongamos que la Oleada 1 da 2 Cronones Rojos y 3 Azules. Se recogen todos; una persona pasa cualquiera de los dos colores por el Reloj de arena. Esto consume tu Cronón, rota todos los cilindros de Minotauros a los colores que no metiste y muestra tu color en 2 o 1 de los cilindros exteriores de las bobinas."
+            },
+            {
+              "type": "image",
+              "imgIndex": 21,
+              "caption": "Comprobando un Cronón Rojo en el Reloj de arena y viendo activarse la bobina 4."
+            },
+            {
+              "type": "callout",
+              "variant": "warning",
+              "title": "Pasa solo un Cronón cada vez",
+              "body": "Si pasas dos a la vez, se consumirá un Cronón extra sin darte información. Mira el aro del Reloj de arena: si tiene una animación de arena de color cayendo, espera a que termine antes de comprobar otro color."
+            },
+            {
+              "type": "callout",
+              "variant": "example",
+              "title": "Lógica de deducción (2 parejas + 1 suelto)",
+              "body": "Los colores requeridos siempre se dividen en 2 parejas de 2 y 1 suelto. Si metes un Cronón Rojo en el Reloj de arena, la bobina 4 se ilumina en Rojo durante 5 segundos y todos los cilindros de Minotauros rotan a Blanco o Azul. Luego, probar un Cronón Azul rota los cilindros a Rojo y Blanco y revela que las bobinas 1 y 2 necesitan Cobalto. Por lo tanto, las bobinas 3 y 5 DEBEN ser Blancas."
+            },
+            {
+              "type": "list",
+              "ordered": true,
+              "items": [
+                "Puedes recoger un nuevo Cronón si es 100 % necesario, pero borrará el Cronón que llevas en la mano.",
+                "Si este es tu segundo encuentro y empezaste la incursión por Epoptes, cada vez que deposites un Cronón en el Reloj de arena o en una bobina aparecerán 3 Drones de detención.",
+                "Los colores requeridos son aleatorios y se fijan al inicio de cada fase de carga.",
+                "Puedes depositar en las bobinas en cualquier momento de la fase de carga, siempre que estén inactivas.",
+                "Si necesitas Azul en el campo y solo hay Rojo y Blanco disponibles, rota el color que ya no necesitas. Una forma fácil de no quedarte sin apariciones es empezar rotando el color que solo tiene dos apariciones en el campo."
+              ]
+            },
+            {
+              "type": "comparison",
+              "doTitle": "Hacer (conservar apariciones de Cronones)",
+              "doItems": [
+                "3 y 4 están cargadas, alguien lleva un Cronón Blanco y hay otro disponible. Mata 1 Minotauro Blanco y pásalo por el Reloj de arena. Ahora tienes un Blanco de sobra guardado para la Fase 2."
+              ],
+              "dontTitle": "No hacer (desperdiciar apariciones de la Oleada 3)",
+              "dontItems": [
+                "3 y 4 están cargadas, llevas Blanco y matas a otro Minotauro Blanco. Saltas por el Reloj de arena con Blanco, dejas que el del suelo desaparezca y vas a buscar Azul. Si mataste Minotauros en 1 y 5 y los dejaste desaparecer, 1 y 5 ya no estarán disponibles cuando entren Azul y Rojo, arriesgándote a quedarte sin apariciones para terminar la Fase 1 en la Oleada 3."
+              ]
+            },
+            {
+              "type": "heading",
+              "level": 3,
+              "text": "Terminar la Fase 1"
+            },
+            {
+              "type": "paragraph",
+              "text": "Cuando las 5 bobinas estén cargadas, encárgate de los Guivernos que aparecen debajo de las 4 copias del jefe y empieza a prepararte para la Fase 2."
+            },
+            {
+              "type": "callout",
+              "variant": "warning",
+              "title": "«Agraios grows impatient with this test»",
+              "body": "Si ves este aviso en pantalla, te quedan 30 segundos antes de ser forzado a la Fase 2, estén o no cargadas las 5 bobinas. En ese caso, súbanse a las placas cuanto antes."
+            },
+            {
+              "type": "callout",
+              "variant": "tip",
+              "title": "Preparar Cronones para la Fase 2",
+              "body": "Intenta que tu equipo designado de Cronones de Fase 2 lleve uno de cada color: una persona Blanco, una Azul y una Rojo. No es estrictamente obligatorio, pero garantiza al menos 2 cargas inmediatas de bobina, y posiblemente 3 si se pide el color suelto."
+            }
+          ]
+        },
+        {
+          "id": "phase-2",
+          "tabLabel": "Fase 2",
+          "title": "Fase 2: Alineación y recarga de bobinas",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Objetivo principal: Recargar las bobinas con los mismos colores que descubriste en la Fase 1 mientras evitas Eliminación de Variable. Tienes tiempo limitado."
+            },
+            {
+              "type": "image",
+              "imgIndex": 22,
+              "caption": "Ubicación del orbe de recuerdo encima de la placa central. En esta partida Agraios fue 1.º, así que aparece el láser de Koregos. Tras Iatros verías Diástole; si Epoptes fue antes, aparecen Drones de detención cada vez que depositas un Cronón."
+            },
+            {
+              "type": "callout",
+              "variant": "info",
+              "title": "Nota inicial importante",
+              "body": "Si llevas el color suelto (Azul en nuestro ejemplo) y ese color no se pide, NO lo rotes. Rotarlo complica la Fase 2 innecesariamente dejando los 3 colores en el campo."
+            },
+            {
+              "type": "paragraph",
+              "text": "Cuando las 5 bobinas estén encendidas y el equipo esté listo, haz que los 3 jugadores designados de placas suban a cada placa. No se puede activar en solitario: los 3 deben estar en las placas para que se activen. En cuanto recibas tu mejora, puedes (y conviene) bajarte de la placa."
+            },
+            {
+              "type": "table",
+              "headers": ["Posición de la placa", "Mejora de Temporalidad"],
+              "rows": [
+                ["Placa derecha", "Temporalidad Constante"],
+                ["Placa central", "Temporalidad Absoluta"],
+                ["Placa izquierda", "Temporalidad Cíclica"]
+              ]
+            },
+            {
+              "type": "callout",
+              "variant": "warning",
+              "title": "Reglas de la mejora de placa y reinicio del temporizador",
+              "body": "NO deposites un Cronón en ningún portal mientras tengas una mejora de placa: te matará (aunque cuenta para la mecánica, úsalo solo como último recurso para evitar un wipe). Tu mejora tiene un temporizador; llegar a 0 te mata. Reinícialo de una de estas dos formas: (1) Pasando cualquier Cronón por el aro giratorio del Reloj de arena (incluso si el orbe de recuerdo está dentro del aro), o (2) En casos raros, si se arruina el daño y rellenas las 5 bobinas desde cero con una mejora de placa."
+            },
+            {
+              "type": "image",
+              "imgIndex": 23,
+              "caption": "Resumen de posiciones del equipo de placas y mejoras de Temporalidad."
+            },
+            {
+              "type": "steps",
+              "title": "Dos formas de iniciar la Fase 2",
+              "steps": [
+                { "label": "1", "title": "Forzar la alineación", "detail": "Encuentra al jefe que coincide con tu mejora de placa (p. ej., Agraios Made Constant), corre debajo de su plataforma flotante e interactúa con el pilar («Alinear»). Esto inicia de inmediato la Fase 2 con Eliminación de Variable disparando desde ese jefe." },
+                { "label": "2", "title": "Esperar el aviso de impaciencia", "detail": "Espera a «Agraios grows impatient with this test». El jefe empezará a apuntar al azar Eliminación de Variable a todos. Sea cual sea el clon que apunte, el jugador con la mejora de placa coincidente corre a su torre e interactúa para Alinear. No hay temporizador obligatorio para alinear." }
+              ]
+            },
+            {
+              "type": "image",
+              "imgIndex": 24,
+              "caption": "Forzando la alineación debajo de la plataforma del clon de Agraios correspondiente."
+            },
+            {
+              "type": "heading",
+              "level": 3,
+              "text": "Equipo de Cronones y Eliminación de Variable"
+            },
+            {
+              "type": "paragraph",
+              "text": "Escucha los 4 números de bobina que cante el equipo de placas (p. ej., 1, 2, 4, 5). Los colores siguen siendo los mismos que en la Fase 1. Al entrar en la Fase 2, todos los jugadores excepto los dos de placas que no coinciden ven las bobinas parpadeando en rojo en la rampa, la luz exterior y el revestimiento interior de cobre/metal. Tienes 1 minuto para recargar las 4 bobinas correctas o es wipe."
+            },
+            {
+              "type": "paragraph",
+              "text": "Una copia de Agraios apunta Eliminación de Variable a todos (como las torres de Serafín). Romper la línea de visión antes de que llegue a 0 te salva: se corta inmediatamente y se reinicia a 10 la próxima vez que entres en su línea de visión. Vigila qué clon está apuntando, ya que su nombre coincide con la mejora del equipo de placas."
+            },
+            {
+              "type": "image",
+              "imgIndex": 25,
+              "caption": "Rayo de Eliminación de Variable en la Fase 2 y aspecto de la bobina parpadeando en rojo."
+            },
+            {
+              "type": "heading",
+              "level": 3,
+              "text": "Placa con la mejora coincidente"
+            },
+            {
+              "type": "paragraph",
+              "text": "Limpia enemigos y ayuda a localizar colores para el equipo de Cronones. Intenta no matar Minotauros, ya que si un Cronón desaparece puede provocar wipe. Cuando corras a la torre e interactúes con ella (Alinear), recibirás la mejora «Alignment», que muestra 5 cuadrados vacíos."
+            },
+            {
+              "type": "image",
+              "imgIndex": 26,
+              "caption": "Pilar alineado debajo del clon del jefe correspondiente."
+            },
+            {
+              "type": "image",
+              "imgIndex": 27,
+              "caption": "Icono de la mejora Alignment mostrando 5 cuadrados vacíos."
+            },
+            {
+              "type": "heading",
+              "level": 3,
+              "text": "Placas sin la mejora coincidente"
+            },
+            {
+              "type": "paragraph",
+              "text": "Mira las bobinas: 3 parpadearán en rojo y 2 seguirán teniendo las mismas luces azules en la rampa / anillo exterior que cuando se encendieron en la Fase 1. Canta cuáles 2 están en azul cuanto antes. Si ves más de 2, cántalas todas: significa que alguien ya recargó una de las otras antes de que miraras. Habrá 4 en total, y cada jugador de placa no coincidente empieza viendo 2 que su compañero no ve."
+            },
+            {
+              "type": "image",
+              "imgIndex": 28,
+              "caption": "CANTA ESTA — luz azul activa en la rampa / anillo exterior de la bobina."
+            },
+            {
+              "type": "image",
+              "imgIndex": 29,
+              "caption": "NO cantes esta — bobina parpadeando en rojo."
+            },
+            {
+              "type": "callout",
+              "variant": "example",
+              "title": "Ejemplo de callout y recarga en Fase 2",
+              "body": "Colores de Fase 1: 1 = Azul, 2 y 4 = Rojo, 3 y 5 = Blanco. El equipo de placas sube y Agraios Made Cyclical empieza a apuntar Eliminación de Variable. Los jugadores de Temporalidad Absoluta y Temporalidad Constante cantan las bobinas que NO parpadean en rojo: 2, 3, 4, 5. El equipo de Cronones deposita: 2 (Rojo), 3 (Blanco), 4 (Rojo), 5 (Blanco) en cualquier orden. ¡Avisa qué depositas para no depositar doble! Como 1 no se cantó, el Azul no hace falta: cambia a Rojo o Blanco. Mientras tanto, Temporalidad Cíclica se alinea en el pilar bajo Agraios Made Cyclical (puede hacerse durante o después de la recarga; no tiene tiempo). Cualquier color o callout incorrecto provoca wipe inmediato."
+            },
+            {
+              "type": "heading",
+              "level": 3,
+              "text": "Conseguir Alineación Taycon y desviar el disparo"
+            },
+            {
+              "type": "paragraph",
+              "text": "Una vez recargadas las 4 bobinas, las 5 vuelven a su estado azul original y el temporizador de wipe termina. Quien tenga la mejora de placa coincidente (Alineado) ahora corre a través de las 5 bobinas en cualquier orden. Cada bobina se desactiva y rellena un cuadrado de tu mejora. Pasar por las 5 otorga «Taycon Alignment», que concede inmunidad a Eliminación de Variable y reemplaza tu granada."
+            },
+            {
+              "type": "image",
+              "imgIndex": 30,
+              "caption": "Atravesando las 5 bobinas para rellenar los cuadrados de Alignment."
+            },
+            {
+              "type": "image",
+              "imgIndex": 31,
+              "caption": "Progreso de la mejora Alignment completada."
+            },
+            {
+              "type": "image",
+              "imgIndex": 32,
+              "caption": "Mejora Taycon Alignment reemplazando tu granada."
+            },
+            {
+              "type": "paragraph",
+              "text": "Esta nueva granada es de un solo uso y te rodea con una burbuja de detención (como en Huésped de Véspero; NO la lanzas). No la desperdicies; si se desperdicia, debes recuperarte rellenando las 5 bobinas con sus colores respectivos, volviendo a alinear y atravesándolas de nuevo (teniendo en cuenta el límite de 15 Minotauros / Cronones)."
+            },
+            {
+              "type": "paragraph",
+              "text": "En cuanto tengas la granada, alguien se queda al descubierto y cuenta hacia atrás Eliminación de Variable. A los 3 segundos, activa tu granada estando a su lado — cuidado, porque la burbuja de detención atrae a los demás hacia ti. Si arrastras al cebo a un punto que rompe la línea de visión, tendrás que hacer la recuperación de arriba. Si sale bien, el jefe dispara a tu burbuja, el tiro rebota, rompe al clon que apunta e inicia la fase de daño."
+            },
+            {
+              "type": "image",
+              "imgIndex": 33,
+              "caption": "Desviando Eliminación de Variable con la burbuja de Taycon Alignment para romper el clon."
+            }
+          ]
+        },
+        {
+          "id": "damage",
+          "tabLabel": "Daño",
+          "title": "Fase de daño y extensión",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Poco después de desviar el disparo, oirás una señal sonora y verás «Agraios loses track of variables», lo que significa que el jefe está a punto de teletransportarse a la placa de Temporalidad Absoluta (centro). ¡A hacer daño!"
+            },
+            {
+              "type": "steps",
+              "title": "Dos formas en que se desarrolla el daño",
+              "steps": [
+                { "label": "1", "title": "Ráfaga en una fase", "detail": "Agraios cae con daño de ráfaga antes de teletransportarse y pasáis directamente a Última Resistencia." },
+                { "label": "2", "title": "Teletransporte y extensión", "detail": "Agraios se teletransporta y debéis extender la fase de daño." }
+              ]
+            },
+            {
+              "type": "callout",
+              "variant": "warning",
+              "title": "Cómo extender (ventana de 15 segundos)",
+              "body": "Asegúrense de que al menos un jugador permanezca dentro del rayo de Eliminación de Variable. Todos obtendrán Alignment y podrán pasar por las 5 bobinas, así que asegúrense de que SOLO UN jugador lo haga. Eso otorga la granada y permite desviar el rayo de vuelta. Tenéis 15 segundos desde que empieza a apuntar para desviar el tiro, o el daño terminará y reiniciaréis en la Fase 1 teniendo que averiguar los colores otra vez."
+            },
+            {
+              "type": "paragraph",
+              "text": "Una vez desvías el disparo, el jefe sigue teletransportándose a las plataformas flotantes, colocándoos a larga distancia. El jefe no se teletransportará a una plataforma ya ocupada y muestra un efecto de partículas indicando hacia dónde se mueve."
+            }
+          ]
+        },
+        {
+          "id": "final-stand",
+          "tabLabel": "Última Resistencia",
+          "title": "Última Resistencia",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Última Resistencia es fácil, pero rápida y a veces caótica. La forma más sencilla de gestionarla: el equipo de placas vuelve a sus placas originales y el equipo de Cronones se une uno a cada uno, de modo que 2 personas llevan cada mejora de Temporalidad."
+            },
+            {
+              "type": "paragraph",
+              "text": "Busca tu clon del jefe. Los 3 clones (sin importar cuál fue destruido para iniciar el daño) aparecen debajo de la misma plataforma en la que estuvieron durante el encuentro. Mata al jefe que coincida con tu mejora: no puedes dañar a los que no coinciden. Si falláis, es wipe. Aparecen brevemente con vida completa y luego bajan a una barra pequeña (~1 Impacto Trueno de vida). Cuando mueran los 3, el jefe principal vuelve a ser vulnerable en la placa central: remátalo rápido para completar el encuentro."
+            },
+            {
+              "type": "image",
+              "imgIndex": 34,
+              "caption": "Clones del jefe en Última Resistencia debajo de sus plataformas correspondientes."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "epoptes",
+      "index": "02",
+      "name": "Epoptes, Lord of Quanta",
+      "subtitle": "Callouts de ojos filtrados, mecánica del triángulo y daño de 2:45",
+      "bossType": "Hidra",
+      "recommendedSlot": "2.º encuentro",
+      "memoryGranted": "Drones de detención",
+      "roleSplit": "Interior Izq./Der. + Exterior Izq./Der. + 2 Limpieza / Control de detención",
+      "heroArt": "./art/boss-epoptes.png",
+      "summary": "El objetivo principal sigue siendo el mismo: comunicar al lado opuesto qué ojos romper, sobrevivir a la mecánica de bloqueo/wipe, terminar los escudos y hacer daño. El cambio principal es que los jugadores de interior cantan dos ojos brillantes y su compañero de exterior los filtra en su propia cuadrícula de pilar: si exterior dispara mal, los escudos se reinician.",
+      "banes": [
+        { "name": "Minotauros", "effect": "Furia" },
+        { "name": "Fanáticos", "effect": "Drenaje" },
+        { "name": "Arpía", "effect": "Minas" },
+        { "name": "Arpía (Interior)", "effect": "Una arpía jefe aparece dentro tras las mecánicas de wipe" },
+        { "name": "Cíclope", "effect": "Aparecen 2 adicionales en la parte superior del mapa" }
+      ],
+      "loadouts": [
+        { "role": "Mecánicas (disparo a ojos)", "items": "Se recomiendan fusiles de rastreo o fusiles automáticos. Cualquier arma con daño de área puede destruir ojos extra por accidente y provocar un reinicio." },
+        { "role": "Daño (hasta 2m 45s)", "items": "El daño sostenido largo va genial aquí. Ten en cuenta que hay 4 escudos con pequeños huecos por los que disparar durante el daño. Un Manantial de Radiancia es una recomendación sólida." },
+        { "role": "Supervivencia", "items": "Doble Resistencia de vacío + Amortiguador de impactos ayuda contra casi todo el daño. Resistencia solar ayuda contra Arpías y Trasgos." }
+      ],
+      "phases": [
+        {
+          "id": "setup",
+          "tabLabel": "Preparación",
+          "title": "Notas iniciales e inicio del encuentro",
+          "blocks": [
+            {
+              "type": "image",
+              "imgIndex": 35,
+              "caption": "Gráfico del jefe Epoptes, Lord of Quanta por Federal."
+            },
+            {
+              "type": "callout",
+              "variant": "info",
+              "title": "Qué cambió y momento del orbe de recuerdo",
+              "body": "Los equipos interiores ahora cantan dos posiciones de ojo, y su compañero exterior las filtra en su propia cuadrícula de ojos. Cualquier error al disparar desde fuera reinicia los escudos. Siguiendo el orden recomendado (Agraios primero), tendrás el rayo de Eliminación de Variable de Agraios encima de cada jefe: aparece en todas partes durante la fase de wipe/bloqueo, y SOLO dentro de las salas laterales durante el daño (fuera queda totalmente despejado). Si los recuerdos de Iatros o Koregos están activos aquí, SÍ estarán activos fuera durante el daño."
+            },
+            {
+              "type": "callout",
+              "variant": "bug",
+              "title": "Error de generación de munición",
+              "body": "Demasiada munición en el suelo puede hacer que algunas mecánicas fallen y no se muestren bien. Si es posible, limiten la generación de munición solo a los roles de limpieza."
+            },
+            {
+              "type": "heading",
+              "level": 3,
+              "text": "Reparto del equipo y obtención de mejoras"
+            },
+            {
+              "type": "list",
+              "ordered": false,
+              "items": [
+                "Interior Izquierda + Exterior Izquierda",
+                "Interior Derecha + Exterior Derecha",
+                "Limpieza / Control de detención (izquierda y derecha; conviene quedarse fuera si es posible, aunque jueguen a sus puntos fuertes)"
+              ]
+            },
+            {
+              "type": "paragraph",
+              "text": "Verás 3 versiones del jefe en el foso central y un pilar orientado hacia el foso. Debajo de ese pilar está el punto de DPS más habitual (o bien la carpa amarilla al fondo de la arena). Al empezar el encuentro, 2 Hidras se separan hacia sus respectivas salas (izquierda y derecha). Mata la oleada de enemigos al fondo junto a la carpa para que aparezcan 2 Cíclopes llamados «Time's Magistrate». Estos controlan las placas que otorgan la mejora de Temporalidad necesaria para las mecánicas."
+            },
+            {
+              "type": "paragraph",
+              "text": "Las placas están frente a la entrada de ambas salas: la interior izquierda está al final de la rampa junto a la cueva; la interior derecha está en la plataforma junto al edificio. Una persona debe estar en cada placa para activarlas (mínimo 1 izq., 1 der.). Ambos miembros de cada equipo deben tener la mejora todo el tiempo: verifiquen que todos la tengan antes de seguir."
+            },
+            {
+              "type": "list",
+              "ordered": false,
+              "items": [
+                "Las mejoras de Temporalidad (Constante y Cíclica) tienen temporizadores de 45 segundos que NO se pueden aumentar. Quédate frente al foco del escudo del jefe para pausar tu temporizador. DEBES estar dentro del foco del escudo para interactuar con las mecánicas de cualquier forma.",
+                "Los equipos interiores tienen 1 escudo; los exteriores tienen 2. Jugadores exteriores: busquen el escudo cuyo ojo central es blanco sólido (a veces cuesta verlo, pero también hay una señal sonora al entrar en tu luz).",
+                "Las Hidras jefe dejan de disparar mientras todos permanezcan en su luz.",
+                "Los drones de detención son muy inconsistentes y a veces quedan atrapados tras el escudo o el escenario. Si te detienen, alguien DEBE liberarte — no puedes liberarte solo. Tienen poca vida y se destruyen fácil.",
+                "Ambos jugadores de cada lado comparten la misma mejora y pueden cubrirse el rol (izquierda sirve dentro y fuera; derecha sirve dentro y fuera), lo que puede salvar una mecánica de wipe en el último segundo si muere un compañero."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "phase-1",
+          "tabLabel": "Fase 1",
+          "title": "Fase 1: Destruir los ojos del escudo",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Objetivo principal: Destruir 3 ojos (máximo 4) en cada escudo interior."
+            },
+            {
+              "type": "list",
+              "ordered": false,
+              "items": [
+                "Al romper ojos, aparecen 3 Drones de detención en todas partes justo encima del jefe, de uno en uno (total de 9: 3 izq., 3 centro, 3 der.). Primer grupo de ojos: interior derecha activa la aparición global. Segundo grupo: interior izquierda la activa. Alternan derecha, izquierda, derecha, izquierda durante todo el encuentro. Disparen los escudos a la vez para evitar sorpresas.",
+                "Si alguna vez ves «Epoptes seeks a different state», alguien cantó mal o disparó el ojo equivocado. Se pierde TODO el progreso y los callouts se reinician (aplica a equipos interiores y exteriores).",
+                "El equipo interior ahora tiene un Cíclope que aparece ocasionalmente dentro de las salas, con o sin maldiciones."
+              ]
+            },
+            {
+              "type": "heading",
+              "level": 3,
+              "text": "Equipo interior"
+            },
+            {
+              "type": "paragraph",
+              "text": "Izquierda entra a la cueva del lado izquierdo de la arena; Derecha entra al edificio del lado derecho. Sigue el foco del escudo de la Hidra y canta las posiciones a tu compañero exterior."
+            },
+            {
+              "type": "list",
+              "ordered": false,
+              "items": [
+                "Callouts de Interior Izquierda: Están encima del jefe en un pilar de doble cara incrustado en el techo. Canta AMBOS ojos brillantes a tu compañero de exterior izquierda.",
+                "Callouts de Interior Derecha: Están a la derecha de la sala en un trozo de pilar de doble cara sujeto por un polipasto. Canta AMBOS ojos brillantes a tu compañero de exterior derecha."
+              ]
+            },
+            {
+              "type": "image",
+              "imgIndex": 36,
+              "caption": "Pilar de interior derecha con 2 y 6 brillando."
+            },
+            {
+              "type": "paragraph",
+              "text": "Disparo: Interior Izquierda dispara el callout recibido del equipo DERECHO; Interior Derecha dispara el callout recibido del equipo IZQUIERDO. Recuerda que debes estar en la luz. Confirmen que ambos jugadores interiores están listos y disparen juntos. Esto genera 3 drones de detención encima del jefe con una señal sonora y el texto «Epoptes calls forth lenses»."
+            },
+            {
+              "type": "image",
+              "imgIndex": 37,
+              "caption": "Disparando al ojo 1 en el escudo interior."
+            },
+            {
+              "type": "image",
+              "imgIndex": 38,
+              "caption": "Destruyendo los Drones de detención que aparecen encima del jefe."
+            },
+            {
+              "type": "heading",
+              "level": 3,
+              "text": "Equipo exterior"
+            },
+            {
+              "type": "callout",
+              "variant": "tip",
+              "title": "Comprobación rápida de la luz",
+              "body": "Si el temporizador de tu mejora está pausado, estás en la luz correcta. Si sigue bajando, NO estás en tu luz."
+            },
+            {
+              "type": "list",
+              "ordered": false,
+              "items": [
+                "Exterior Izquierda: Corre hacia la Hidra central y encuentra tu escudo (siempre empieza en el lado de la carpa). Filtra los callouts de interior izquierda y dispáralos en el pilar del lado izquierdo de la arena (esta cuadrícula está INCLINADA — ver imagen). Tras disparar ambos, los ojos reaparecen y uno brilla 3 segundos. Canta ese único ojo brillante a INTERIOR DERECHA.",
+                "Exterior Derecha: Corre hacia la Hidra central y encuentra tu escudo (siempre empieza en el lado del pilar de wipe). Filtra los callouts de interior derecha y dispáralos en la cuadrícula del edificio del lado derecho de la arena. Tras disparar ambos, los ojos reaparecen y uno brilla 3 segundos. Canta ese único ojo brillante a INTERIOR IZQUIERDA."
+              ]
+            },
+            {
+              "type": "paragraph",
+              "text": "Meta: Intentar completar esto 3 veces antes de la mecánica de wipe / bloqueo si es posible. Quédate en la luz y limpia enemigos tras cantar."
+            },
+            {
+              "type": "image",
+              "imgIndex": 39,
+              "caption": "Cuadrícula inclinada de ojos de exterior izquierda en el pilar."
+            },
+            {
+              "type": "image",
+              "imgIndex": 40,
+              "caption": "Cuadrícula de ojos de exterior derecha en el edificio."
+            },
+            {
+              "type": "callout",
+              "variant": "example",
+              "title": "Ejemplo del flujo de callouts en Fase 1",
+              "body": "Cadena derecha: Froggy (IR) > Sav (OR) > Kronk (IL). Cadena izquierda: Kronk (IL) > Kifton (OL) > Froggy (IR). Kronk ve 2 y 6, canta «Kifton 2 6». Froggy ve 2 y 3, canta «Sav 2 3». Kifton dispara 2 y 6 en exterior izquierda — se ilumina 6 — canta «Froggy 6». Sav dispara 2 y 3 en exterior derecha — se ilumina 3 — canta «Kronk 3». Kronk y Froggy confirman estar listos, disparan sus escudos a la vez, vigilan los Drones de detención y siguen."
+            },
+            {
+              "type": "image",
+              "imgIndex": 41,
+              "caption": "Ejemplo de disparo a 2 y 6 en exterior izquierda, siendo 6 el callout brillante correcto."
+            }
+          ]
+        },
+        {
+          "id": "phase-2",
+          "tabLabel": "Fase 2",
+          "title": "Fase 2: Mecánica de bloqueo / wipe",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Objetivo principal: Exterior lee el pilar central y canta una posición (Arriba, Izquierda o Derecha) a su PROPIO compañero interior. Interior dispara ese callout y exterior rompe el lado opuesto del pilar, disparando los dos ojos que el otro jugador exterior NO cantó."
+            },
+            {
+              "type": "list",
+              "ordered": false,
+              "items": [
+                "Se activa automáticamente tras girar alrededor del jefe 3 veces O al romper el 4.º ojo en cualquier escudo. Deténganse en 3: tendrán que hacer una mecánica de wipe de todos modos, y hacer 4 genera Drones de detención justo en la ubicación del triángulo de wipe.",
+                "Tienen TRES mecánicas de wipe en TOTAL (vuestro contador de enfurecimiento). Llegar a una 4.ª provoca wipe inmediato.",
+                "Los escudos exteriores desaparecen y reaparecen en sus ubicaciones iniciales originales.",
+                "Aquí aparece la mecánica de recuerdo. Con Agraios primero, el orbe rodea el triángulo de wipe (se puede disparar a través). Interior: acércate al escudo de la Hidra para romper la línea de visión. Exterior: agáchate contra el borde elevado que rodea el foso. Con Koregos primero tendrás el láser de Koregos; tras Iatros tendrás Diástole.",
+                "Disparar al ojo equivocado durante la mecánica de wipe provoca wipe inmediato («Function collapse imminent»). Tienes una rotación completa alrededor del jefe para completarla."
+              ]
+            },
+            {
+              "type": "paragraph",
+              "text": "La fase comienza con una señal sonora y el texto: «Epoptes judges parameters exceeded and prompts functions collapse»."
+            },
+            {
+              "type": "heading",
+              "level": 3,
+              "text": "Equipo exterior"
+            },
+            {
+              "type": "image",
+              "imgIndex": 42,
+              "caption": "Posiciones del callout del triángulo mirando de frente al pilar central hacia el inicio."
+            },
+            {
+              "type": "paragraph",
+              "text": "Mira el pilar central: un lado tiene dos ojos encendidos y uno apagado. Canta el ojo que NO brilla a tu PROPIO compañero interior (izq. a izq., der. a der.). Escucha el callout del jugador exterior opuesto. Los dos ojos brillantes del lado opuesto del pilar deben ser destruidos por el jugador con la mejora opuesta."
+            },
+            {
+              "type": "callout",
+              "variant": "example",
+              "title": "Ejemplo de callout del triángulo de wipe",
+              "body": "Exterior Izquierda canta «Izquierda» para Interior Izquierda. Exterior Derecha canta «Arriba» para Interior Derecha. Ahora Exterior Izquierda dispara Derecha e Izquierda en el lado opuesto (derecho) del pilar desde su propia luz, y Exterior Derecha dispara Arriba y Derecha en el lado opuesto (izquierdo) desde su propia luz. Los disparos correctos muestran «Functions partially restored»."
+            },
+            {
+              "type": "image",
+              "imgIndex": 43,
+              "caption": "Mecánica de recuerdo del equipo exterior y callout «Izquierda» del pilar para interior izquierda. Agáchate junto al borde del foso para esconderte del láser de Agraios."
+            },
+            {
+              "type": "image",
+              "imgIndex": 44,
+              "caption": "Exterior izquierda disparando Izquierda y Derecha en el lado derecho (ya que el callout del lado derecho fue Arriba)."
+            },
+            {
+              "type": "heading",
+              "level": 3,
+              "text": "Equipo interior"
+            },
+            {
+              "type": "paragraph",
+              "text": "Dispara al triángulo encima de la cabeza del jefe según el callout de tu compañero exterior (Arriba, Izquierda o Derecha). Quédate en tu luz. Importante: el triángulo NO gira contigo — es fijo y tú giras a su alrededor."
+            },
+            {
+              "type": "image",
+              "imgIndex": 45,
+              "caption": "Al mirar el frente del triángulo, ves un punto blanco dentro de cada ojo flotante. Desde atrás no verás los puntos y debes invertir Izquierda y Derecha."
+            },
+            {
+              "type": "image",
+              "imgIndex": 46,
+              "caption": "Disparando «Izquierda» encima del jefe en interior derecha con el orbe de recuerdo visible."
+            },
+            {
+              "type": "paragraph",
+              "text": "Cuando ambos equipos disparen sus ojos correctos, aparece «Functions collapse suppressed», se limpian todas las mejoras de Temporalidad y el orbe de recuerdo del láser de Agraios desaparece de inmediato."
+            }
+          ]
+        },
+        {
+          "id": "phase-3",
+          "tabLabel": "Fase 3",
+          "title": "Fase 3: Romper el escudo e iniciar el daño",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Meta principal: Terminar los ojos restantes en el interior, disparar al ojo central que proyecta el haz de luz y luego romper los escudos exteriores fuera para empezar el daño."
+            },
+            {
+              "type": "list",
+              "ordered": false,
+              "items": [
+                "No importa lo avanzado que vayas: cualquier ojo incorrecto reinicia todo desde cero.",
+                "Repetir callouts permite saltarse el filtrado exterior (p. ej., interior derecha ya disparó 5, interior izquierda ve 2 y 5, así que debe ser 2). Hazlo solo si estás seguro de que tu compañero exterior aún no ha disparado ninguno de esos ojos; si no, el callout cambia mientras se rompe y provoca un reinicio.",
+                "Mantengan sincronizados a los equipos interiores: confirmen que ambos tienen la misma cantidad de ojos restantes antes de seguir. Romper un escudo por completo mientras al otro aún le quedan 2 ojos es una apuesta 50/50 al wipe.",
+                "Si mueres con la mejora Prophetic Lancet, debes volver a coger placa antes de romper escudos exteriores (el equipo exterior tiene baja prioridad durante la recuperación).",
+                "Si empieza una mecánica de wipe mientras alguien tiene Prophetic Lancet, puedes anular y cancelar el wipe al instante rompiendo el centro del escudo."
+              ]
+            },
+            {
+              "type": "paragraph",
+              "text": "Exterior sigue filtrando en el centro. Interior sigue cantando y disparando (normalmente dos veces, o una si disparaste 4 ojos en la Fase 1). Cuando llegues a los últimos 2 ojos y recibas un callout filtrado, el ojo restante no necesita filtrarse."
+            },
+            {
+              "type": "callout",
+              "variant": "example",
+              "title": "Ejemplo para iniciar el daño",
+              "body": "Interior Izquierda tiene pendientes 1 y 4, necesita disparar 2. Interior Derecha tiene 1 y 4, necesita disparar 2. Ambos confirman estar listos, disparan 2 y luego 4. Ambos obtienen «Prophetic Lancet» y «Player sees through a lens clearly», lo que les permite disparar al ojo central tipo linterna dentro (nota: disparar los últimos 2 ojos rápido genera 6 Drones de detención en todas partes). Ambos corren fuera y rompen cuanto antes los escudos exteriores que seguían sus compañeros (temporizador de 1 rotación completa)."
+            },
+            {
+              "type": "image",
+              "imgIndex": 47,
+              "caption": "Iniciando el daño: disparando los últimos ojos, la linterna central dentro y la linterna exterior fuera."
+            }
+          ]
+        },
+        {
+          "id": "damage",
+          "tabLabel": "Daño",
+          "title": "Fase 4: Daño y extensión",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Meta principal: Matar al jefe y sobrevivir. Cuando ambos escudos exteriores se rompen, el daño empieza con «Time's Unity Reveals a vulnerability». El jefe es vulnerable de inmediato y nunca se vuelve inmune durante la fase."
+            },
+            {
+              "type": "paragraph",
+              "text": "Unos segundos tras empezar el daño, cuatro escudos rodean a la Hidra (anti-barrera NO funciona: dispara a través de los huecos). Luego el jefe invoca a dos jugadores al azar hacia las salas izquierda o derecha. Puede haber enemigos y el orbe de recuerdo dentro. Con Koregos primero, el láser de Koregos está dentro y fuera. Con Iatros primero, Diástole está dentro y fuera. Con Agraios primero, Eliminación de Variable está solo dentro."
+            },
+            {
+              "type": "callout",
+              "variant": "warning",
+              "title": "¡NO mueras dentro durante la extensión!",
+              "body": "Una vez teletransportado, tienes 30 segundos antes de volver fuera automáticamente. Si hace falta, simplemente sobrevive y limpia la sala. Morir termina tus 30 segundos al instante, teletransporta a tu compañero fuera y recorta 30 segundos de DPS al equipo. Sin extensiones (y sin muertes), el daño dura 1 minuto y 45 segundos (máximo 2 minutos y 45 segundos con extensiones)."
+            },
+            {
+              "type": "list",
+              "ordered": false,
+              "items": [
+                "Error conocido: si te llaman y NO te teletransporta, simplemente quédate fuera y haz daño.",
+                "Error raro: si te teletransporta sin haber sido llamado, espera hasta que te teletransporte de vuelta automáticamente.",
+                "Si tu escuadra tiene menos de 6 jugadores, el jefe llamará a algunos jugadores más de una vez."
+              ]
+            },
+            {
+              "type": "paragraph",
+              "text": "Para extender el daño: ponte dentro de la luz al ser teletransportado a tu sala y espera a que aparezcan 6 ojos en el escudo. Rompe los 6 lo más rápido posible y luego destruye el ojo central. Esto te teletransporta de vuelta fuera y te permite romper dos de los cuatro escudos que rodean al jefe. Si ambos jugadores invocados rompen los cuatro escudos, «Epoptes lenses crack» extiende el daño 15 segundos (y genera 3 Drones de detención). Si fallas la extensión, aparece «Epoptes conceals a vulnerability» y se atrae al siguiente equipo."
+            },
+            {
+              "type": "image",
+              "imgIndex": 48,
+              "caption": "Teletransportado a interior izquierda para una extensión de daño."
+            },
+            {
+              "type": "image",
+              "imgIndex": 49,
+              "caption": "Terminando la extensión al romper los escudos exteriores del jefe fuera."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "iatros",
+      "index": "03",
+      "name": "Iatros, Inward Turned",
+      "subtitle": "Ritmo de Diástole, Óculo Temporal y escalada de torres",
+      "bossType": "Guiverno",
+      "recommendedSlot": "3.er encuentro",
+      "memoryGranted": "Diástole (con Suspender)",
+      "roleSplit": "3 tiradores de torre / 1 escalador / 2 depositadores de Cronones",
+      "heroArt": "./art/boss-iatros.png",
+      "summary": "Este jefe Guiverno recibe mal daño crítico. Un equipo de 3 dispara a las torres al ritmo de Diástole para construir plataformas a 1 escalador (que también da los callouts), mientras 2 jugadores depositan Cronones de colores en el Reloj de arena en un orden repetitivo.",
+      "banes": [
+        { "name": "Duende", "effect": "Hipernova (se puede ignorar casi por completo)" },
+        { "name": "Enjambre de Diablillos (Escalada)", "effect": "Choque" },
+        { "name": "Enjambre de Diablillos (Reloj de arena)", "effect": "Campo de estasis" },
+        { "name": "Arpía", "effect": "Fervoroso" }
+      ],
+      "loadouts": [
+        { "role": "Mecánicas (disparo a torres)", "items": "Fusil de rastreo o fusil automático. EVITA armas de proyectil (pulsos de cohetes, pistolas de cohetes): el retardo del proyectil puede hacerte fallar el ritmo aunque parezca correcto." },
+        { "role": "Daño (corta distancia recomendada)", "items": "Wolfsbane, Leyenda de Acrius, Mano Segura de Stryker o rotaciones de escopeta. Larga distancia (Verdad o explosivos) también sirve. Un lanzagranadas pesado de oleada (o Mensajero Muerto) puede aturdir al jefe continuamente durante el daño." },
+        { "role": "Súpers y mods de resistencia", "items": "Amparo del Alba (burbuja) para corta distancia (bloquea mecánicas de recuerdo), o Manantial de Radiancia para larga distancia. Tromba de Cuchillas y súpers de ráfaga van genial. Doble Resistencia de vacío + Amortiguador de impactos; Resistencia de arco ayuda al escalador." }
+      ],
+      "phases": [
+        {
+          "id": "setup",
+          "tabLabel": "Preparación",
+          "title": "Notas iniciales y mecánica de Diástole",
+          "blocks": [
+            {
+              "type": "image",
+              "imgIndex": 50,
+              "caption": "Gráfico del jefe Iatros, Inward Turned por Federal."
+            },
+            {
+              "type": "callout",
+              "variant": "info",
+              "title": "Nueva mecánica de jefe: Diástole",
+              "body": "Diástole muestra un conjunto de 4 casillas en la parte superior de la pantalla. Si estás en el suelo cuando llega a 4, recibes un impulso hacia arriba y quedas suspendido unos segundos. Sigue saltando cuando se acerque el 4.º tiempo para evitar la suspensión."
+            },
+            {
+              "type": "image",
+              "imgIndex": 51,
+              "caption": "Indicador de 4 casillas de Diástole en la parte superior de la pantalla."
+            },
+            {
+              "type": "callout",
+              "variant": "tip",
+              "title": "Aturdir continuamente a Iatros",
+              "body": "Puedes bloquear con aturdimiento al jefe durante el daño usando un lanzagranadas pesado de oleada para evitar que se mueva demasiado. ¡Mensajero Muerto también funciona!"
+            }
+          ]
+        },
+        {
+          "id": "phase-1",
+          "tabLabel": "Fase 1",
+          "title": "Inicio del encuentro: orden de Cronones y Reloj de arena",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Meta principal: Averiguar el orden de depósito de Cronones y llenar el Reloj de arena."
+            },
+            {
+              "type": "paragraph",
+              "text": "Fíjate enseguida en el gran orbe transparente con aro giratorio: es el Reloj de arena. Junto a él hay una de las torres con un charco Vex en el suelo llamado «Temporal Oculus». Ponerte en ese charco otorga la mejora Temporal Oculus, que te permite ver el color requerido del Reloj de arena (Rojo, Blanco o Azul)."
+            },
+            {
+              "type": "image",
+              "imgIndex": 52,
+              "caption": "Comprobando el charco superior de Temporal Oculus mostrando Azul."
+            },
+            {
+              "type": "list",
+              "ordered": false,
+              "items": [
+                "Puedes recoger el Oculus junto a la zona de inicio antes de comenzar el encuentro.",
+                "Solo tienes 4 charcos de Oculus en total — solo necesitas 2, así que no los desperdicies."
+              ]
+            },
+            {
+              "type": "image",
+              "imgIndex": 53,
+              "caption": "Reloj de arena vacío."
+            },
+            {
+              "type": "image",
+              "imgIndex": 54,
+              "caption": "Reloj de arena lleno."
+            },
+            {
+              "type": "paragraph",
+              "text": "Divídanse en 3 equipos de 2. Cada equipo visita una torre para matar Minotauros («Time's Burden»), que sueltan Cronones de Antimonio (Blanco), Cobalto (Azul) o Cinabrio (Rojo). Anota qué torre genera cada color (arriba, medio o abajo): esas ubicaciones son fijas para la Fase 2. Ambos jugadores recogen sus Cronones y vuelven al estandarte/Reloj de arena (6 Cronones en total, 2 de cada color)."
+            },
+            {
+              "type": "paragraph",
+              "text": "Lee el color inicial con Temporal Oculus y ese equipo salta junto al Reloj de arena. Puedes depositar un máximo de 5 Cronones a la vez (el juego impide depositar los 6 de un solo color a la vez para obligarte a aprender el orden). Si un jugador falla la ventana ajustada, obtendrás «Chronons misaligned» (inofensivo, pasa al siguiente color) o morirás. Puedes depositar más de 2 a la vez con el siguiente equipo para ponerte al día. Usa un segundo charco de Oculus para leer el siguiente color."
+            },
+            {
+              "type": "callout",
+              "variant": "example",
+              "title": "Ejemplo de orden: RBW",
+              "body": "Rojo va primero — el equipo Rojo deposita 2, comprueba el Oculus y ve que sigue Azul. Azul deposita 2, dejando Blanco como único color restante. Blanco deposita 2. El orden repetitivo es RBW (Rojo → Azul → Blanco → Rojo...). Cuando esté lleno, dispara al diamante/oráculo Vex bajo el Reloj de arena para empezar la Fase 2."
+            },
+            {
+              "type": "list",
+              "ordered": false,
+              "items": [
+                "Si ves «Neomutation», dispara al diamante antes de que llegue a 0 o es wipe.",
+                "Si NO estás en el equipo de Cronones para la Fase 2, intenta no llevar un Cronón tras el depósito inicial: ralentiza la aparición de Minotauros."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "phase-2",
+          "tabLabel": "Fase 2",
+          "title": "Fase 2: Construir las torres",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Meta principal: El equipo de torres dispara al compás de Diástole en una combinación específica para generar plataformas al escalador. Repetir tres veces para iniciar el daño."
+            },
+            {
+              "type": "heading",
+              "level": 3,
+              "text": "Equipo de Cronones (2 jugadores)"
+            },
+            {
+              "type": "paragraph",
+              "text": "Sigue saltando con Cronones al Reloj de arena en el orden repetitivo de la Fase 1. Los Minotauros bajan a uno por zona. Alternar depósitos funciona mejor (p. ej., para RBW: Jugador 1 hace R, W, B, R, W, B; Jugador 2 hace B, R, W, B, R, W)."
+            },
+            {
+              "type": "list",
+              "ordered": false,
+              "items": [
+                "Cada vez que Diástole llega a 4, se retira un Cronón del Reloj de arena. No desperdicies depósitos cuando esté lleno.",
+                "Si el equipo de torres falla al disparar («Chronons dissipate due to instability»), eso también drena un Cronón."
+              ]
+            },
+            {
+              "type": "heading",
+              "level": 3,
+              "text": "Escalador (1 jugador)"
+            },
+            {
+              "type": "paragraph",
+              "text": "Al empezar la Fase 2, aparecen cilindros de Cronón en una placa al azar: esa es tu placa inicial y tu primer callout. Asegúrate de NO recoger una mejora de placa (si lo haces, salta del mapa o cámbiala con un compañero de torre)."
+            },
+            {
+              "type": "table",
+              "headers": ["Color del cilindro", "Nivel de la torre", "Dirección de la arena"],
+              "rows": [
+                ["Azul (Cobalto)", "Arriba", "La arena fluye hacia arriba"],
+                ["Blanco (Antimonio)", "Medio", "La arena fluye arriba y abajo"],
+                ["Rojo (Cinabrio)", "Abajo", "La arena fluye hacia abajo"]
+              ]
+            },
+            {
+              "type": "image",
+              "imgIndex": 55,
+              "caption": "Ejemplo de «Azul Azul Azul» (Arriba Arriba Arriba) empezando en la placa Constante."
+            },
+            {
+              "type": "comparison",
+              "doTitle": "Hacer",
+              "doItems": [
+                "Canta los colores en secuencia (p. ej., «Rojo Rojo Azul») salvo que los tres sean iguales: esto ayuda al equipo de torres a saber exactamente quién dispara qué."
+              ],
+              "dontTitle": "No hacer",
+              "dontItems": [
+                "No digas «2 Rojos y un Azul»."
+              ]
+            },
+            {
+              "type": "list",
+              "ordered": false,
+              "items": [
+                "Mira encima de las placas una nube Vex conectada a un haz de luz: ahí es donde aparecerán tus plataformas tras un disparo correcto de torre. Las plataformas desaparecen cuando aparece el siguiente conjunto.",
+                "Si los enjambres de Diablillos te abruman, deja vivo el primer grupo; esto evita que aparezcan los enjambres en las plataformas 2 y 3.",
+                "Sube y recoge el nodo Vex en la 3.ª plataforma ANTES de que aparezca el siguiente conjunto de plataformas. Canta la siguiente combinación DESPUÉS de recoger el nodo.",
+                "El nodo Vex usa reinicio de interacción estilo Pruebas: recibir daño reinicia la barra. Escóndete detrás de los cilindros mientras interactúas.",
+                "Recoger el nodo Vex otorga brevemente Temporal Oculus."
+              ]
+            },
+            {
+              "type": "image",
+              "imgIndex": 56,
+              "caption": "Subiendo los dos primeros niveles en la placa Constante. Recuerda que la torre solo se construye cuando el equipo dispara la combinación."
+            },
+            {
+              "type": "callout",
+              "variant": "bug",
+              "title": "Reconstrucción de plataformas y error de combinación duplicada",
+              "body": "Si el equipo de torres genera el conjunto 2 o 3 antes de que recojas el nodo (o si te caes), pueden reconstruir el conjunto inferior usando su misma combinación. Además, si dos combinaciones son idénticas (p. ej., el conjunto 1 es todo Azul y el 3 es todo Azul), puede reconstruir el conjunto 1 en vez de generar el 3 — sigue cantando y reconstruyendo."
+            },
+            {
+              "type": "image",
+              "imgIndex": 57,
+              "caption": "Nubes Vex conectadas por haces que muestran tu ruta de escalada en cada placa."
+            },
+            {
+              "type": "heading",
+              "level": 3,
+              "text": "Equipo de torres (3 jugadores)"
+            },
+            {
+              "type": "table",
+              "headers": ["Mejora", "Placa", "Ubicación de la torre"],
+              "rows": [
+                ["Temporalidad Cíclica", "Placa de inicio", "Torre más alta (a la derecha del inicio mirando al jefe)"],
+                ["Temporalidad Absoluta", "Placa media", "Torre media (junto al Reloj de arena, a la izquierda del inicio mirando al jefe)"],
+                ["Temporalidad Constante", "Placa más baja", "Torre más baja (pilar central mirando al jefe desde el inicio)"]
+              ]
+            },
+            {
+              "type": "image",
+              "imgIndex": 58,
+              "caption": "Temporalidad Cíclica — placa de inicio."
+            },
+            {
+              "type": "image",
+              "imgIndex": 59,
+              "caption": "Temporalidad Cíclica — torre más alta."
+            },
+            {
+              "type": "image",
+              "imgIndex": 60,
+              "caption": "Temporalidad Absoluta — placa media."
+            },
+            {
+              "type": "image",
+              "imgIndex": 61,
+              "caption": "Temporalidad Absoluta — torre media."
+            },
+            {
+              "type": "image",
+              "imgIndex": 62,
+              "caption": "Temporalidad Constante — placa más baja."
+            },
+            {
+              "type": "image",
+              "imgIndex": 63,
+              "caption": "Temporalidad Constante — torre más baja."
+            },
+            {
+              "type": "paragraph",
+              "text": "Ve a tu placa asignada tras el depósito inicial de la Fase 1 (las placas están inactivas hasta la Fase 2). Toma tu mejora, sal de la placa y localiza tu torre. Disparar a la torre equivocada muestra inmune. Completar un conjunto de torre reinicia el temporizador de tu mejora — ¡y puede CAMBIAR tu mejora de Temporalidad!"
+            },
+            {
+              "type": "callout",
+              "variant": "example",
+              "title": "Estrategia de turno fijo de callout (1 / 2 / 3)",
+              "body": "Asigna a cada tirador de torre un número fijo (p. ej., Kifton = 1, Kronk = 2, Sav = 3). Tu mejora/torre puede cambiar tras cada conjunto completado, pero tu número NUNCA cambia. Si el escalador canta «Azul, Rojo, Blanco» (Arriba, Abajo, Medio), Kifton dispara Arriba en su torre actual, Kronk dispara Abajo en la suya y Sav dispara Medio en la suya. Tras «Iatros loses control of space», ¡revisa tu mejora de inmediato! Si Kifton cambió a Absoluta, Kronk a Cíclica y Sav a Constante, el siguiente callout «Blanco, Blanco, Azul» significa que Kifton dispara Medio (Absoluta), Kronk dispara Medio (Cíclica) y Sav dispara Arriba (Constante)."
+            },
+            {
+              "type": "paragraph",
+              "text": "Los tres jugadores deben disparar a su posición de torre simultáneamente en el 4.º tiempo de Diástole («3, 2, 1, DISPARO»). Salta y dispara a la vez para evitar quedar suspendido. A tiempo convierte la casilla en un diamante; demasiado pronto o tarde genera una nube roja. Asigna a un encargado que diga «disparamos en este» o «disparamos en el siguiente». NO dispares repetidamente a una casilla: fallar o que falte un tirador drena el Reloj de arena."
+            },
+            {
+              "type": "image",
+              "imgIndex": 64,
+              "caption": "Disparando «Arriba» en la torre Constante a tiempo con Diástole."
+            },
+            {
+              "type": "image",
+              "imgIndex": 65,
+              "caption": "Disparo A TIEMPO — la casilla se convierte en un diamante."
+            },
+            {
+              "type": "image",
+              "imgIndex": 66,
+              "caption": "Disparo demasiado pronto o tarde — aparece una nube roja y drena el Reloj de arena."
+            }
+          ]
+        },
+        {
+          "id": "damage",
+          "tabLabel": "Daño",
+          "title": "Fase 3: Daño",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Meta principal: Matar al jefe, evitar la mecánica de recuerdo y rellenar el Reloj de arena si hace falta. Cuando el escalador recoge el nodo de la 3.ª plataforma, el daño empieza con «Inimical dark matter disorders radiolaria». El daño comienza directamente en la placa donde empezó el escalador."
+            },
+            {
+              "type": "paragraph",
+              "text": "Equipo de Cronones: revisen el Reloj de arena enseguida. Si está por debajo de la mitad, prepárense para depositar 1 Cronón extra para evitar un wipe. El jefe se mueve por una de tres rutas según dónde aparezca:"
+            },
+            {
+              "type": "list",
+              "ordered": true,
+              "items": [
+                "Desde abajo (placa Constante) hacia el centro.",
+                "Desde el centro (placa Absoluta) hacia el inicio.",
+                "Desde el inicio (placa Cíclica) hacia el centro."
+              ]
+            },
+            {
+              "type": "paragraph",
+              "text": "El orbe de recuerdo aparece encima y detrás del jefe. En el orden recomendado, los Drones de detención aparecen en grupos de 3 cada vez que Diástole se reinicia. Colocar un Amparo del Alba (burbuja) directamente en la placa ayuda a mantenerlos fuera."
+            },
+            {
+              "type": "image",
+              "imgIndex": 67,
+              "caption": "Iniciando el daño en la placa Constante con una burbuja y vista completa del orbe de recuerdo."
+            },
+            {
+              "type": "list",
+              "ordered": false,
+              "items": [
+                "Si empieza Neomutation, salta con el siguiente Cronón del orden dentro del Reloj de arena para evitar un wipe.",
+                "Si no lo matan en una fase, vuelvan a los equipos de 3 para llenar el Reloj de arena. El orden se reinicia al PRINCIPIO sin importar lo que se depositó antes (y se mantiene el mismo orden)."
+              ]
+            },
+            {
+              "type": "callout",
+              "variant": "bug",
+              "title": "El Reloj de arena rechaza los 3 colores",
+              "body": "Un error poco común puede hacer que el Reloj de arena rechace los 3 colores. Si ocurre, hagan wipe."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "koregos",
+      "index": "04",
+      "name": "Koregos, Fractured In Time",
+      "subtitle": "Destierro, Locus Temporal, 3 Experimentos Fallidos y ascenso final",
+      "bossType": "Jefe de escenario",
+      "recommendedSlot": "4.º encuentro (Jefe final)",
+      "memoryGranted": "Láser de Koregos (al empezar la incursión)",
+      "roleSplit": "2 Interior (por fase) / 4 Exterior (equipo de cubos)",
+      "heroArt": "./art/boss-koregos.png",
+      "summary": "Un enorme encuentro final multifase donde toda la esfera central es punto crítico. Limpia el Destierro, entra en la sala vinculada al Locus Temporal activo, derrota a cada Experimento Fallido en el orden de encuentros de tu incursión y sobrevive a todos los Recuerdos Desvanecidos durante el DPS a larga distancia de la Fase 3 y la Fase Final.",
+      "banes": [
+        { "name": "Epoptes, Failed Experiment", "effect": "Meteoro" },
+        { "name": "Iatros, Failed Experiment", "effect": "Meteoro" },
+        { "name": "Agraios, Failed Experiment", "effect": "Meteoro" },
+        { "name": "Time's Burden (Guiverno)", "effect": "Hipernova" }
+      ],
+      "loadouts": [
+        { "role": "Daño (toda la esfera es crítico)", "items": "Lo que quieras: toda la esfera central es punto crítico. Al momento de escribir esta guía, la rotación «Good Shout + Heirloom» es muy fuerte. Manantial de Radiancia y/o Amparo del Alba ayudan." },
+        { "role": "Advertencia de debuff", "items": "Atadura NO aplica debuff a Koregos (jefe de escenario, igual que Zoetic Lockset en Doctrina Hendida). Fafnir, Cañón Tractor y la burbuja sí funcionan." },
+        { "role": "Modificador de límite de fases", "items": "Con Límite de fases activo, tienes 15 minutos en total — no fases reales." }
+      ],
+      "phases": [
+        {
+          "id": "setup",
+          "tabLabel": "Preparación",
+          "title": "Inicio del encuentro: Destierro y primer Locus",
+          "blocks": [
+            {
+              "type": "image",
+              "imgIndex": 68,
+              "caption": "Gráfico del jefe Koregos, Fractured In Time por Federal."
+            },
+            {
+              "type": "paragraph",
+              "text": "Meta principal: Limpiar el Destierro, conseguir tu mejora y romper el Locus Temporal."
+            },
+            {
+              "type": "list",
+              "ordered": false,
+              "items": [
+                "3 puertas triangulares alrededor de la arena: cerrada muestra cuadrados Vex ascendentes; abierta muestra espacio abierto estrellado.",
+                "3 «ramas» en el centro se conectan a la estructura principal, albergando el cristal verde de Locus Temporal y un cilindro vacío por rama.",
+                "1 cilindro de color por cada color en el mapa: abajo/derecha del inicio = Azul; más a la izquierda = Rojo; frente al inicio = Blanco (se ignora al principio).",
+                "Detrás del cilindro Blanco hay una plataforma con 3 placas — ignórala hasta la Fase 3.",
+                "Junto al cilindro Rojo está el Reloj de arena (empieza con 2 Cronones ya dentro).",
+                "El suelo y las alas del jefe son totalmente sólidos y se puede caminar por ellos."
+              ]
+            },
+            {
+              "type": "image",
+              "imgIndex": 69,
+              "caption": "Las tres ramas y ubicación de los cilindros centrales."
+            },
+            {
+              "type": "image",
+              "imgIndex": 70,
+              "caption": "Ubicación del Reloj de arena junto al cilindro Rojo."
+            },
+            {
+              "type": "paragraph",
+              "text": "Cuando empieza el encuentro, una rama genera un Locus Temporal verde con un rayo conectado a su puerta más cercana: esa puerta es la ÚNICA que importa. La barra «Worldline Stability» aparece en tu sección de mejoras y actúa como temporizador."
+            },
+            {
+              "type": "image",
+              "imgIndex": 71,
+              "caption": "Cristal de Locus Temporal con el rayo apuntando a la puerta activa."
+            },
+            {
+              "type": "image",
+              "imgIndex": 72,
+              "caption": "Barra de temporizador Worldline Stability."
+            },
+            {
+              "type": "callout",
+              "variant": "warning",
+              "title": "¡Solo 4 cubos Vex en el centro!",
+              "body": "Si tienes asignado recoger un cubo, RECOGE SOLO UNO. Si estás asignado a la sala interior, NO RECOJAS NINGÚN CUBO. Solo hay 4 cubos en total."
+            },
+            {
+              "type": "paragraph",
+              "text": "A medida que baja Worldline Stability, el jefe elige 2 jugadores al azar para «excluir de la realidad» con un debuff de 30 segundos llamado «Banishment» (Destierro) y abre una de las 3 puertas."
+            },
+            {
+              "type": "image",
+              "imgIndex": 73,
+              "caption": "Los 4 pequeños cubos Vex blancos en el centro de la arena."
+            },
+            {
+              "type": "image",
+              "imgIndex": 74,
+              "caption": "Se abre la puerta equivocada — los jugadores desterrados (Kronk y Wookie) cogen cada uno UN cubo en el centro."
+            },
+            {
+              "type": "image",
+              "imgIndex": 75,
+              "caption": "Indicador del debuff Banishment."
+            },
+            {
+              "type": "paragraph",
+              "text": "Si se abre una puerta SIN el Locus, coge UN cubo en el centro para limpiar el Destierro. Cuando ambos desterrados lo limpian, se destierra a la siguiente pareja. Si se abre la puerta CON el Locus, ambos jugadores desterrados entran en la sala: esto limpia el Destierro y cierra la puerta detrás de ellos. El orden de encuentros dicta qué sala aparece primero (empezar Koregos directamente aleatoriza el orden de las salas en cada wipe)."
+            },
+            {
+              "type": "image",
+              "imgIndex": 76,
+              "caption": "Se abre la puerta correcta con el Locus — entrar lleva primero a la arena de Agraios en el orden recomendado."
+            },
+            {
+              "type": "callout",
+              "variant": "bug",
+              "title": "Recuperación si falta un cubo",
+              "body": "Si alguien cogió un cubo extra por accidente y no encuentras uno estando desterrado, entra por la puerta que esté abierta para limpiar el Destierro, mata al Cíclope de dentro y sal por la puerta trasera."
+            },
+            {
+              "type": "heading",
+              "level": 3,
+              "text": "Equipo exterior / cubos y equipo interior (apertura de Agraios)"
+            },
+            {
+              "type": "paragraph",
+              "text": "Exterior: Mata a todos los Cíclopes, priorizando al que custodia la puerta conectada al Locus (mantiene encerrado al equipo interior)."
+            },
+            {
+              "type": "paragraph",
+              "text": "Interior (Agraios): Sube por el lado izquierdo de la colina evitando Eliminación de Variable. Uno o ambos jugadores pueden coger la mejora de placa de activación individual a la izquierda. Mata al Cíclope en la cima de la colina para abrir la puerta de salida (cuando el Cíclope exterior también esté muerto). Una vez limpiados todos los destierros, aparece un enjambre de Diablillos llamado «Harbinger of Burdens» (se puede ignorar en Preparación; matarlo genera un Guiverno Time's Burden fuera)."
+            },
+            {
+              "type": "image",
+              "imgIndex": 77,
+              "caption": "Ruta interior en la sala de Agraios subiendo por la colina izquierda junto a la mejora de placa."
+            },
+            {
+              "type": "paragraph",
+              "text": "Sal de vuelta a la arena principal. Quien tenga la mejora de Temporalidad mira hacia arriba al Locus Temporal e interactúa («Destroy temporal locus»). Alejarte un poco con vista despejada del centro ayuda con su ángulo de interacción algo raro. Destruirlo otorga «Bound to Worldline» y acelera el drenaje de Worldline Stability."
+            },
+            {
+              "type": "image",
+              "imgIndex": 78,
+              "caption": "Interactuando con el Locus Temporal para romperlo."
+            },
+            {
+              "type": "image",
+              "imgIndex": 79,
+              "caption": "Mejora Bound to Worldline."
+            },
+            {
+              "type": "paragraph",
+              "text": "Al 20 % de Worldline Stability aparece el orbe de recuerdo (Agraios = Eliminación de Variable). Escóndete de él y anota el color que muestran los tres cilindros de las ramas: los tres se iluminan del MISMO color. Recuerda ese color para la Fase 1 y luego espera a que termine Worldline Stability."
+            },
+            {
+              "type": "image",
+              "imgIndex": 80,
+              "caption": "Los 3 cilindros de las ramas brillando en Blanco al 20 % de Worldline Stability."
+            }
+          ]
+        },
+        {
+          "id": "phase-1",
+          "tabLabel": "Fase 1",
+          "title": "Fase 1: Experimento Fallido de Agraios y daño",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Meta principal: Depositar Cronones, completar el minijuego de Agraios, matar al Experimento Fallido y hacer daño a Koregos."
+            },
+            {
+              "type": "callout",
+              "variant": "info",
+              "title": "Worldline Stability y alineación",
+              "body": "Worldline Stability es tu tiempo TOTAL para esta fase, INCLUYENDO el daño: empezar rápido da más tiempo de DPS. Cuando termina la estabilidad, vuelves al estandarte (salvo si Límite de fases está activo con un reloj continuo de 15 minutos). Las fichas de reanimación NO se reinician. Interactúa con el cilindro del color coincidente de la Preparación («Align»). Si dice «Locked», o ya está alineado, o la fase no ha empezado, o Time's Burden (Guiverno) sigue vivo (mata al Guiverno para volver a alinear si hace falta)."
+            },
+            {
+              "type": "paragraph",
+              "text": "Las llamadas de Destierro siguen EXACTAMENTE el mismo orden que en Preparación. Recuerda: exterior coge SOLO UN cubo por jugador; interior coge CERO cubos."
+            },
+            {
+              "type": "heading",
+              "level": 3,
+              "text": "Equipo exterior"
+            },
+            {
+              "type": "paragraph",
+              "text": "Coge tu único cubo al ser desterrado y mata a todos los Cíclopes que custodian las puertas. Cuando el equipo interior mata a su enjambre de Diablillos, aparece un Guiverno Time's Burden fuera: mátalo y recoge los Cronones (si no suelta ninguno, aún no te has alineado a un color). Deposita los 4 Cronones en el Reloj de arena de la izquierda (color equivocado te mata) y dispara enseguida al diamante de debajo para activar el minijuego interior."
+            },
+            {
+              "type": "image",
+              "imgIndex": 81,
+              "caption": "Llenando el Reloj de arena y disparando al diamante de debajo para activar el minijuego interior."
+            },
+            {
+              "type": "paragraph",
+              "text": "Después aparecen Guivernos extra, aunque Agraios rara vez necesita más Cronones salvo que el Reloj de arena se vacíe antes de que interior termine. El Reloj de arena solo habilita el minijuego: NO extiende el tiempo de la fase. Cuando interior salga y abra el Locus Temporal, dispara a la parte interior del cristal para iniciar el daño."
+            },
+            {
+              "type": "heading",
+              "level": 3,
+              "text": "Equipo interior (minijuego de Agraios)"
+            },
+            {
+              "type": "callout",
+              "variant": "warning",
+              "title": "Solo UN jugador recoge la mejora de placa",
+              "body": "El jugador CON la mejora lee el callout; el jugador SIN la mejora dispara a los ojos. No puedes disparar a las mecánicas teniendo la mejora. Si ambos la cogen, o muere uno para soltarla o entra más tarde un jugador exterior a disparar."
+            },
+            {
+              "type": "paragraph",
+              "text": "Sube por la colina, mata al Cíclope y mata al enjambre de Diablillos a la izquierda para generar Guivernos Time's Burden fuera. Espera cerca de la base de la colina evitando Eliminación de Variable. Cuando exterior llena y dispara al Reloj de arena, aparecen 3 ojos de Epoptes en la repisa justo debajo de Agraios. El portador de la mejora canta el ojo brillante (Izquierda, Centro o Derecha); el compañero sin mejora le dispara. Repite con los 3."
+            },
+            {
+              "type": "image",
+              "imgIndex": 82,
+              "caption": "Minijuego de Agraios: disparando a los ojos Derecha, Izquierda, Centro."
+            },
+            {
+              "type": "paragraph",
+              "text": "Romper los 3 ojos otorga «Undoing of Agraios», permitiéndote matar a «Agraios, Failed Experiment» en la colina (poca vida; pesada/especial lo derrite rápido). Quien dé el golpe final recibe la mejora de Temporalidad (no pasa nada, solo no podrá disparar al interior del Locus fuera). Sal corriendo por la puerta trasera, rompe el Locus Temporal vinculado con Temporalidad y que un jugador sin mejora dispare dentro para iniciar el daño."
+            },
+            {
+              "type": "image",
+              "imgIndex": 83,
+              "caption": "Jefe Agraios, Failed Experiment."
+            },
+            {
+              "type": "image",
+              "imgIndex": 84,
+              "caption": "Mejora Undoing of Agraios."
+            },
+            {
+              "type": "heading",
+              "level": 3,
+              "text": "Fase de daño 1"
+            },
+            {
+              "type": "paragraph",
+              "text": "Descarga todo el daño en la enorme esfera central: toda la caja de impacto es crítico. Se recomienda burbuja + corta distancia (Atadura NO debilita a Koregos). Aparece el orbe de recuerdo del SIGUIENTE experimento fallido (Drones de detención de Epoptes en el orden recomendado; Eliminación de Variable si sigue Agraios; Diástole si sigue Iatros). ¡Vigila los cilindros de las ramas durante el daño para ver el color de Cronón de la Fase 2! Es posible pasar en una fase directo a Última Resistencia si alcanzas la barra."
+            },
+            {
+              "type": "image",
+              "imgIndex": 85,
+              "caption": "Daño de Fase 1 contra la esfera central de Koregos."
+            }
+          ]
+        },
+        {
+          "id": "phase-2",
+          "tabLabel": "Fase 2",
+          "title": "Fase 2: Experimento Fallido de Epoptes y daño",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Meta principal: Matar de nuevo al primer Experimento Fallido en la arena principal, depositar Cronones, completar el minijuego de Epoptes y hacer daño."
+            },
+            {
+              "type": "paragraph",
+              "text": "El equipo interior de la Fase 1 empieza con «Undoing of Agraios» (o el jefe que hayáis limpiado primero). Maten enseguida a ese Experimento Fallido en la arena principal: el golpe final otorga Temporalidad. Úsala para abrir el mismo Locus Temporal que rompiste en la fase anterior (ahora hay DOS cristales Locus; abre el que NO tiene láser hacia la puerta). Alinéense al color de Cronón de la Fase 2 lo antes posible. Si el Experimento Fallido se teletransporta antes de morir, vuelve a entrar por su puerta, coge la mejora y remátalo dentro."
+            },
+            {
+              "type": "paragraph",
+              "text": "Exterior cumple exactamente el mismo rol: coger un solo cubo al ser desterrado, matar al Cíclope de la puerta, matar al Guiverno y depositar Cronones para iniciar el minijuego."
+            },
+            {
+              "type": "heading",
+              "level": 3,
+              "text": "Equipo interior (minijuego de Epoptes)"
+            },
+            {
+              "type": "callout",
+              "variant": "warning",
+              "title": "¡NO cruces corriendo los anillos!",
+              "body": "Cruzar corriendo cualquiera de los 3 anillos de Agraios alrededor de la Hidra te mata, y tu fantasma queda como trampa mortal instantánea hasta que todos salgan de la sala (lo que teletransporta tu reanimación fuera)."
+            },
+            {
+              "type": "paragraph",
+              "text": "Ve a la derecha, mata al Cíclope y al enjambre de Diablillos (genera Time's Burden fuera) y espera dentro para el minijuego. Quien tenga Temporalidad se pone en la linterna del escudo y sigue la rotación (aquí no importa que ambos tengan la mejora). Verás un cubo Vex encima de cada anillo: dos anillos son azul sólido y uno parpadea en rojo. Método previsto: el portador de la mejora canta el anillo azul y el compañero interactúa con su cubo. Atajo: no hay penalización por interactuar con el cubo equivocado, así que interactúa simplemente con AMBOS anillos azules (mientras un portador de mejora esté en la luz para que aparezcan los cubos)."
+            },
+            {
+              "type": "paragraph",
+              "text": "Al recoger el cubo correcto, todos los anillos se vuelven azules. El portador de la mejora rompe el escudo de Epoptes y lo mata, luego corre fuera a romper el Locus Temporal vinculado. Un jugador sin mejora dispara al interior para empezar el daño. Vigila los cilindros de las ramas durante el daño para ver el color de Cronón de la Fase 3. El orbe de recuerdo durante el DPS de la Fase 2 es el de tu 3.er encuentro (Diástole en el orden recomendado)."
+            },
+            {
+              "type": "image",
+              "imgIndex": 86,
+              "caption": "Dentro de la sala del Experimento Fallido de Epoptes con los 3 anillos alrededor."
+            }
+          ]
+        },
+        {
+          "id": "phase-3",
+          "tabLabel": "Fase 3",
+          "title": "Fase 3: Minijuego de Iatros y daño a larga distancia",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Meta principal: Matar los dos Experimentos Fallidos anteriores, limpiar ambos cristales de Locus Temporal, completar el último minijuego (Iatros) y hacer el máximo daño posible a larga distancia."
+            },
+            {
+              "type": "list",
+              "ordered": false,
+              "items": [
+                "Los jugadores con Undoing of Agraios / Undoing of Epoptes (o los dos que hicisteis) matan a sus Experimentos Fallidos correspondientes en la arena principal. El golpe final otorga Temporalidad para abrir el Locus Temporal correspondiente (si te deja interactuar, es el correcto).",
+                "Todos los que no tengan Temporalidad disparan al interior de los cristales de Locus Temporal abiertos.",
+                "En la Fase 3, Worldline Stability YA NO está ligado a tu temporizador de daño: solo es el tiempo de preparación de la fase. El daño pasa a las 3 placas detrás del cilindro Blanco y tiene su propio temporizador."
+              ]
+            },
+            {
+              "type": "image",
+              "imgIndex": 87,
+              "caption": "Las 3 placas de daño a larga distancia situadas detrás del cilindro de Cronón Blanco."
+            },
+            {
+              "type": "heading",
+              "level": 3,
+              "text": "Equipo exterior e interior (minijuego de Iatros)"
+            },
+            {
+              "type": "paragraph",
+              "text": "Exterior recoge cubos, mata Cíclopes y llena el Reloj de arena (depositar Cronones extra ayuda dentro porque los disparos erróneos drenan el Reloj de arena). Interior pasa corriendo junto a Iatros colina abajo, recoge Temporalidad de la placa derecha (no importa si ambos la cogen) y mata al Cíclope y al Diablillo Harbinger of Burdens. Al empezar el minijuego se activa Diástole y aparecen dos casillas flotantes. Dispárenlas a la VEZ cuando Diástole llegue a 4 (genera 3 Drones de detención de los que SÍ puedes liberarte solo). Completa 3 conjuntos, mata a Iatros y sal."
+            },
+            {
+              "type": "image",
+              "imgIndex": 88,
+              "caption": "Time y Froggy completando el minijuego de Iatros en el interior."
+            },
+            {
+              "type": "heading",
+              "level": 3,
+              "text": "Fase de daño a larga distancia"
+            },
+            {
+              "type": "callout",
+              "variant": "warning",
+              "title": "¡Sal del centro de la arena!",
+              "body": "Muévete hacia las placas del cilindro Blanco ANTES de disparar al último Locus: si estás en medio de la arena cuando Koregos se teletransporta, puedes caer a través del suelo. Dispara al Locus abierto antes de que Worldline Stability llegue a 0."
+            },
+            {
+              "type": "paragraph",
+              "text": "Coloquen 1 jugador por placa para volver vulnerable a Koregos de inmediato mientras dispara un láser hacia las placas. Luego Koregos invoca cristales de Locus Temporal en las placas y va rotando los Recuerdos Desvanecidos en el orden de encuentros de tu incursión: rompe el primer Locus (Temporalidad abre, sin mejora dispara) para extender DPS, esquiva Eliminación de Variable (1.er recuerdo), rompe dos cristales de Locus más, luego esquiva Drones de detención (2.º recuerdo), y así sucesivamente. No romper los cristales de extensión activa «Enraged» y fuerza Última Resistencia de inmediato sin importar la vida restante."
+            },
+            {
+              "type": "image",
+              "imgIndex": 89,
+              "caption": "Iniciando la fase de daño a larga distancia desde las 3 placas."
+            },
+            {
+              "type": "image",
+              "imgIndex": 90,
+              "caption": "Daño continuo mientras se rotan orbes de recuerdo y aparecen cristales de Locus Temporal."
+            }
+          ]
+        },
+        {
+          "id": "final-phase",
+          "tabLabel": "Fase Final",
+          "title": "Fase Final: Ascenso de parkour y Decoherencia",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Meta principal: Terminar con él. Vuelta al daño a corta distancia."
+            },
+            {
+              "type": "paragraph",
+              "text": "Mata a la Arpía que flota en el centro donde estaba Koregos y luego cruza la puerta recién abierta justo frente al inicio."
+            },
+            {
+              "type": "callout",
+              "variant": "bug",
+              "title": "Física fallida de la puerta final",
+              "body": "Esta puerta falla mucho y puede lanzar jugadores al otro lado del mapa. NO corras, saltes, te deslices ni vayas pegado detrás de otra persona. Si te caes o sales despedido, quédate en la cima de la colina y espera a que aparezca la plataforma de impulso."
+            },
+            {
+              "type": "image",
+              "imgIndex": 91,
+              "caption": "La puerta abierta frente al inicio que lleva al ascenso de la Fase Final."
+            },
+            {
+              "type": "paragraph",
+              "text": "Vayan en orden 1–6 o cada uno por su cuenta (simplemente no mueran por Destierro). Entrar te destierra a una plataforma con 1 cubo. Recógelo: la plataforma desaparece y aparece la siguiente en la dirección en la que estaba el cubo. Sigue saltando hacia arriba hasta aterrizar encima de Koregos."
+            },
+            {
+              "type": "image",
+              "imgIndex": 92,
+              "caption": "Ascenso de plataformas con cubos de Destierro hacia la parte superior de Koregos."
+            },
+            {
+              "type": "paragraph",
+              "text": "Encima del jefe, 3 jugadores reciben al azar mejoras de Temporalidad y deben abrir los 3 cristales de Locus Temporal cuanto antes. Los 3 jugadores sin mejora les disparan en cuanto se abren. Destruir los 3 inicia el daño mientras Koregos rota las mecánicas de recuerdo en el orden de tu incursión. Si no acabáis a tiempo, los cristales de Locus Temporal reaparecen y deben destruirse otra vez; fallar después de eso provoca wipe."
+            },
+            {
+              "type": "image",
+              "imgIndex": 93,
+              "caption": "Abriendo y disparando los 3 cristales de Locus Temporal encima de Koregos."
+            },
+            {
+              "type": "callout",
+              "variant": "warning",
+              "title": "Escapa de «Decoherence imminent!»",
+              "body": "Cuando Koregos muera, salta abajo y corre hacia el pie de la colina. Si ves el temporizador «Decoherence imminent!» arriba, sigues dentro del radio de explosión y morirás cuando caiga y estalle. Entra por la puerta y recoge tu botín."
+            },
+            {
+              "type": "image",
+              "imgIndex": 94,
+              "caption": "Sala final de botín tras escapar de Decoherence imminent!"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

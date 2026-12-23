@@ -1,0 +1,660 @@
+{
+  "1": {
+    "src": "./doc-images/doc-img-001.webp",
+    "width": 800,
+    "height": 594,
+    "section": "Boss and page graphics by Federal",
+    "alt": "Boss and page graphics by Federal — Key notes / FAQ"
+  },
+  "2": {
+    "src": "./doc-images/doc-img-002.webp",
+    "width": 1160,
+    "height": 830,
+    "section": "Iatros: During damage phase (Paired with Diastole)",
+    "alt": "Iatros: During damage phase (Paired with Diastole) — Most pages of this guide will display images of the encounters being done in this order"
+  },
+  "3": {
+    "src": "./doc-images/doc-img-003.webp",
+    "width": 1040,
+    "height": 970,
+    "section": "Iatros: During damage phase (Paired with Diastole)",
+    "alt": "Iatros: During damage phase (Paired with Diastole) — Click the bosses links below to review their mechanics"
+  },
+  "4": {
+    "src": "./doc-images/doc-img-004.webp",
+    "width": 700,
+    "height": 824,
+    "section": "Iatros: During damage phase (Paired with Diastole)",
+    "alt": "Iatros: During damage phase (Paired with Diastole) — Agraios, Inherent Epoptes, Lord of Quanta Iatros, Inward turned"
+  },
+  "5": {
+    "src": "./doc-images/doc-img-005.webp",
+    "width": 1280,
+    "height": 1247,
+    "section": "Agraios, Inherent Epoptes, Lord of Quanta Iatros, Inward turned",
+    "alt": "Agraios, Inherent Epoptes, Lord of Quanta Iatros, Inward turned — Koregos, Fractured In Time"
+  },
+  "6": {
+    "src": "./doc-images/doc-img-006.webp",
+    "width": 700,
+    "height": 824,
+    "section": "Agraios, Inherent",
+    "alt": "Agraios, Inherent — Starting notes"
+  },
+  "7": {
+    "src": "./doc-images/doc-img-007.webp",
+    "width": 258,
+    "height": 711,
+    "section": "Starting notes:",
+    "alt": "Starting notes — The base of the encounter remains the same; fill all 5 coils, kill wyverns, plate up, avoid…"
+  },
+  "8": {
+    "src": "./doc-images/doc-img-008.webp",
+    "width": 341,
+    "height": 770,
+    "section": "Starting notes:",
+    "alt": "Starting notes — The base of the encounter remains the same; fill all 5 coils, kill wyverns, plate up, avoid…"
+  },
+  "9": {
+    "src": "./doc-images/doc-img-009.webp",
+    "width": 216,
+    "height": 499,
+    "section": "Starting notes:",
+    "alt": "Starting notes — The base of the encounter remains the same; fill all 5 coils, kill wyverns, plate up, avoid…"
+  },
+  "10": {
+    "src": "./doc-images/doc-img-010.webp",
+    "width": 860,
+    "height": 564,
+    "section": "Beginning the encounter",
+    "alt": "Beginning the encounter — Looking at the middle structure, the coils can be labeled as whatever you'd like. The usual…"
+  },
+  "11": {
+    "src": "./doc-images/doc-img-011.webp",
+    "width": 427,
+    "height": 681,
+    "section": "Beginning the encounter",
+    "alt": "Beginning the encounter — On the outer portions of the arena are 5 floating platforms, 3 on the left and 2 on the right…"
+  },
+  "12": {
+    "src": "./doc-images/doc-img-012.webp",
+    "width": 291,
+    "height": 437,
+    "section": "Beginning the encounter",
+    "alt": "Beginning the encounter — On the outer portions of the arena are 5 floating platforms, 3 on the left and 2 on the right…"
+  },
+  "13": {
+    "src": "./doc-images/doc-img-013.webp",
+    "width": 265,
+    "height": 254,
+    "section": "Beginning the encounter",
+    "alt": "Beginning the encounter — On each coil you'll notice a canister on the outside portion of the rings. These canisters are…"
+  },
+  "14": {
+    "src": "./doc-images/doc-img-014.webp",
+    "width": 101,
+    "height": 161,
+    "section": "Beginning the encounter",
+    "alt": "Beginning the encounter — On each coil you'll notice a canister on the outside portion of the rings. These canisters are…"
+  },
+  "15": {
+    "src": "./doc-images/doc-img-015.webp",
+    "width": 127,
+    "height": 190,
+    "section": "Beginning the encounter",
+    "alt": "Beginning the encounter — On each coil you'll notice a canister on the outside portion of the rings. These canisters are…"
+  },
+  "16": {
+    "src": "./doc-images/doc-img-016.webp",
+    "width": 102,
+    "height": 157,
+    "section": "Beginning the encounter",
+    "alt": "Beginning the encounter — On each coil you'll notice a canister on the outside portion of the rings. These canisters are…"
+  },
+  "17": {
+    "src": "./doc-images/doc-img-017.webp",
+    "width": 800,
+    "height": 416,
+    "section": "Main objective: Power on all 5 coils",
+    "alt": "Main objective: Power on all 5 coils — Once you begin the encounter, there are a few things to take note of. The first is the new…"
+  },
+  "18": {
+    "src": "./doc-images/doc-img-018.webp",
+    "width": 373,
+    "height": 373,
+    "section": "Agraios Made Constant Agraios Made Cyclical Agraios Made Absolute",
+    "alt": "Agraios Made Constant Agraios Made Cyclical Agraios Made Absolute — They will be spread out randomly, and are the same names as the 3 plate "
+  },
+  "19": {
+    "src": "./doc-images/doc-img-019.webp",
+    "width": 301,
+    "height": 256,
+    "section": "Agraios Made Constant Agraios Made Cyclical Agraios Made Absolute",
+    "alt": "Agraios Made Constant Agraios Made Cyclical Agraios Made Absolute — They will be spread out randomly, and are the same names as the 3 plate "
+  },
+  "20": {
+    "src": "./doc-images/doc-img-020.webp",
+    "width": 292,
+    "height": 317,
+    "section": "Agraios Made Constant Agraios Made Cyclical Agraios Made Absolute",
+    "alt": "Agraios Made Constant Agraios Made Cyclical Agraios Made Absolute — They will be spread out randomly, and are the same names as the 3 plate "
+  },
+  "21": {
+    "src": "./doc-images/doc-img-021.webp",
+    "width": 800,
+    "height": 450,
+    "section": "Wave 3: finishing touches / setting up 2nd phase.",
+    "alt": "Wave 3: finishing touches / setting up 2nd phase — Lets say Wave 1, we have 2 Red Chronons and 3 Blue Chronons. These all get picked up; one"
+  },
+  "22": {
+    "src": "./doc-images/doc-img-022.webp",
+    "width": 724,
+    "height": 830,
+    "section": "You are timed",
+    "alt": "You are timed — In this run, Agraios was first, so the Koregos Memory appears. If it was Second or Third after…"
+  },
+  "23": {
+    "src": "./doc-images/doc-img-023.webp",
+    "width": 890,
+    "height": 522,
+    "section": "Left plate: Cyclical Temporality",
+    "alt": "Left plate: Cyclical Temporality — A much more uncommon method, if the damage phase gets ruined you need to refill all 5 coils…"
+  },
+  "24": {
+    "src": "./doc-images/doc-img-024.webp",
+    "width": 800,
+    "height": 450,
+    "section": "You now have 2 ways of starting phase 2:",
+    "alt": "You now have 2 ways of starting phase 2 — Wait for the “Agraios grows impatient with this test” message to appear, this signifies the…"
+  },
+  "25": {
+    "src": "./doc-images/doc-img-025.webp",
+    "width": 800,
+    "height": 681,
+    "section": "Chronon team",
+    "alt": "Chronon team — One of the Agraios copies will be aiming Variable Elimination at everyone, this is like the…"
+  },
+  "26": {
+    "src": "./doc-images/doc-img-026.webp",
+    "width": 800,
+    "height": 450,
+    "section": "Plate with matching buff",
+    "alt": "Plate with matching buff — Clear ads and help locate colors for the chronon team. Try not to kill the"
+  },
+  "27": {
+    "src": "./doc-images/doc-img-027.webp",
+    "width": 144,
+    "height": 46,
+    "section": "Plate with matching buff",
+    "alt": "Plate with matching buff — Clear ads and help locate colors for the chronon team. Try not to kill the"
+  },
+  "28": {
+    "src": "./doc-images/doc-img-028.webp",
+    "width": 276,
+    "height": 264,
+    "section": "Plate without matching buff",
+    "alt": "Plate without matching buff — If you see more than 2, call them all out. This means someone has already recharged one of the…"
+  },
+  "29": {
+    "src": "./doc-images/doc-img-029.webp",
+    "width": 225,
+    "height": 296,
+    "section": "Plate without matching buff",
+    "alt": "Plate without matching buff — If you see more than 2, call them all out. This means someone has already recharged one of the…"
+  },
+  "30": {
+    "src": "./doc-images/doc-img-030.webp",
+    "width": 800,
+    "height": 449,
+    "section": "Call out what you dunk, to avoid any double dunking.",
+    "alt": "Call out what you dunk, to avoid any double dunking — Once all 4 get recharged, everyone will see all 5 coils return to the original blue st"
+  },
+  "31": {
+    "src": "./doc-images/doc-img-031.webp",
+    "width": 178,
+    "height": 58,
+    "section": "Call out what you dunk, to avoid any double dunking.",
+    "alt": "Call out what you dunk, to avoid any double dunking — Whoever has the matching plate buff should be aligned at this point, if not go do so n"
+  },
+  "32": {
+    "src": "./doc-images/doc-img-032.webp",
+    "width": 333,
+    "height": 104,
+    "section": "Call out what you dunk, to avoid any double dunking.",
+    "alt": "Call out what you dunk, to avoid any double dunking — Whoever has the matching plate buff should be aligned at this point, if not go do so n"
+  },
+  "33": {
+    "src": "./doc-images/doc-img-033.webp",
+    "width": 800,
+    "height": 450,
+    "section": "Call out what you dunk, to avoid any double dunking.",
+    "alt": "Call out what you dunk, to avoid any double dunking — If done correctly, the boss will shoot at your bubble and the shot will get deflected "
+  },
+  "34": {
+    "src": "./doc-images/doc-img-034.webp",
+    "width": 800,
+    "height": 450,
+    "section": "Final stand",
+    "alt": "Final stand — The final stand is easy, but quick and sometimes chaotic. The easiest way to manage this is as…"
+  },
+  "35": {
+    "src": "./doc-images/doc-img-035.webp",
+    "width": 1040,
+    "height": 970,
+    "section": "Epoptes, Lord of Quanta",
+    "alt": "Epoptes, Lord of Quanta — Starting notes"
+  },
+  "36": {
+    "src": "./doc-images/doc-img-036.webp",
+    "width": 414,
+    "height": 242,
+    "section": "Calls",
+    "alt": "Calls — Right: Your calls are located on the right of the room, on a chunk of pillar held up by a…"
+  },
+  "37": {
+    "src": "./doc-images/doc-img-037.webp",
+    "width": 780,
+    "height": 896,
+    "section": "Shooting",
+    "alt": "Shooting — Once you both have your calls and are ready to shoot, confirm the other inside person is ready…"
+  },
+  "38": {
+    "src": "./doc-images/doc-img-038.webp",
+    "width": 250,
+    "height": 281,
+    "section": "Shooting",
+    "alt": "Shooting — Once you both have your calls and are ready to shoot, confirm the other inside person is ready…"
+  },
+  "39": {
+    "src": "./doc-images/doc-img-039.webp",
+    "width": 276,
+    "height": 244,
+    "section": "Shooting",
+    "alt": "Shooting — Left: When you receive your calls from inside left, your job will be to shoot the pillar…"
+  },
+  "40": {
+    "src": "./doc-images/doc-img-040.webp",
+    "width": 266,
+    "height": 204,
+    "section": "Shooting",
+    "alt": "Shooting — Right: When you receive your calls from inside right, your job is to shoot the grid located on…"
+  },
+  "41": {
+    "src": "./doc-images/doc-img-041.webp",
+    "width": 586,
+    "height": 902,
+    "section": "An example of how call outs will work for phase one",
+    "alt": "An example of how call outs will work for phase one — Kronk and Froggy confirm each other are ready, shoot their eyes on the shield, watch f"
+  },
+  "42": {
+    "src": "./doc-images/doc-img-042.webp",
+    "width": 613,
+    "height": 390,
+    "section": "Phase 2 : lockout / wipe mechanic",
+    "alt": "Phase 2 : lockout / wipe mechanic — The phase begins with a sound cue and text prompt reading “epoptes judges parameters exceeded…"
+  },
+  "43": {
+    "src": "./doc-images/doc-img-043.webp",
+    "width": 800,
+    "height": 450,
+    "section": "Outside right: Calls Top for inside right",
+    "alt": "Outside right: Calls Top for inside right — Outside team memory mechanic and pillar call “left” for inside left. Outside left shooting…"
+  },
+  "44": {
+    "src": "./doc-images/doc-img-044.webp",
+    "width": 800,
+    "height": 451,
+    "section": "Outside right: Calls Top for inside right",
+    "alt": "Outside right: Calls Top for inside right — Outside team memory mechanic and pillar call “left” for inside left. Outside left shooting…"
+  },
+  "45": {
+    "src": "./doc-images/doc-img-045.webp",
+    "width": 274,
+    "height": 217,
+    "section": "Inside",
+    "alt": "Inside — As the inside team, your job is to shoot the triangle above the boss's head. Your outside…"
+  },
+  "46": {
+    "src": "./doc-images/doc-img-046.webp",
+    "width": 800,
+    "height": 452,
+    "section": "When facing the front of the triangle, you can see a white dot",
+    "alt": "When facing the front of the triangle, you can see a white dot — Inside of each floating eye. If you are behind it, you will not see these d"
+  },
+  "47": {
+    "src": "./doc-images/doc-img-047.webp",
+    "width": 800,
+    "height": 451,
+    "section": "Inside right: has 1 and 4, needs to shoot 2",
+    "alt": "Inside right: has 1 and 4, needs to shoot 2 — Both confirm ready, shoot 2, then 4. Both will obtain the “prophetic lancet” buff and a text…"
+  },
+  "48": {
+    "src": "./doc-images/doc-img-048.webp",
+    "width": 800,
+    "height": 450,
+    "section": "Main goal: kill the boss, stay alive",
+    "alt": "Main goal: kill the boss, stay alive — To extend the damage phase, you will stand inside the light once teleported into the rooms and…"
+  },
+  "49": {
+    "src": "./doc-images/doc-img-049.webp",
+    "width": 800,
+    "height": 451,
+    "section": "Main goal: kill the boss, stay alive",
+    "alt": "Main goal: kill the boss, stay alive — Iatros, Inward Turned"
+  },
+  "50": {
+    "src": "./doc-images/doc-img-050.webp",
+    "width": 1160,
+    "height": 830,
+    "section": "Iatros, Inward Turned",
+    "alt": "Iatros, Inward Turned — Starting notes"
+  },
+  "51": {
+    "src": "./doc-images/doc-img-051.webp",
+    "width": 800,
+    "height": 430,
+    "section": "Starting notes",
+    "alt": "Starting notes — The main objective of the encounter again remains very similar, a team of 3 will be…"
+  },
+  "52": {
+    "src": "./doc-images/doc-img-052.webp",
+    "width": 800,
+    "height": 450,
+    "section": "Main goal: Determine chronon order and fill the hourglass.",
+    "alt": "Main goal: Determine chronon order and fill the hourglass — Immediately you should notice a big clear orb with the same rotating ring we saw"
+  },
+  "53": {
+    "src": "./doc-images/doc-img-053.webp",
+    "width": 234,
+    "height": 471,
+    "section": "showing blue",
+    "alt": "showing blue — Empty Hourglass Full hourglass"
+  },
+  "54": {
+    "src": "./doc-images/doc-img-054.webp",
+    "width": 355,
+    "height": 507,
+    "section": "showing blue",
+    "alt": "showing blue — Empty Hourglass Full hourglass"
+  },
+  "55": {
+    "src": "./doc-images/doc-img-055.webp",
+    "width": 1280,
+    "height": 431,
+    "section": "Each color dictates a level on the towers that need to be broken:",
+    "alt": "Each color dictates a level on the towers that need to be broken — 2 red and 1 blue means towers will need to shoot the bottom on two towers"
+  },
+  "56": {
+    "src": "./doc-images/doc-img-056.webp",
+    "width": 800,
+    "height": 450,
+    "section": "Each color dictates a level on the towers that need to be broken:",
+    "alt": "Each color dictates a level on the towers that need to be broken — Once the first set of platforms appears, you'll begin climbing and see th"
+  },
+  "57": {
+    "src": "./doc-images/doc-img-057.webp",
+    "width": 694,
+    "height": 933,
+    "section": "successfully shoots your combination.",
+    "alt": "successfully shoots your combination — An uncommon yet notable bug; if two combinations are the same, say set 1 is all blue, and set…"
+  },
+  "58": {
+    "src": "./doc-images/doc-img-058.webp",
+    "width": 493,
+    "height": 463,
+    "section": "Tower team",
+    "alt": "Tower team — There are three buffs associated with the towers, we have"
+  },
+  "59": {
+    "src": "./doc-images/doc-img-059.webp",
+    "width": 523,
+    "height": 528,
+    "section": "Tower team",
+    "alt": "Tower team — Cyclical Temporality - spawn plate, highest tower (To the right of spawn facing the boss)"
+  },
+  "60": {
+    "src": "./doc-images/doc-img-060.webp",
+    "width": 530,
+    "height": 261,
+    "section": "Tower team",
+    "alt": "Tower team diagram"
+  },
+  "61": {
+    "src": "./doc-images/doc-img-061.webp",
+    "width": 545,
+    "height": 327,
+    "section": "Tower team",
+    "alt": "Tower team — Absolute Temporality - mid plate, middle tower (Next to the hourglass, left of spawn facing…"
+  },
+  "62": {
+    "src": "./doc-images/doc-img-062.webp",
+    "width": 302,
+    "height": 296,
+    "section": "Tower team",
+    "alt": "Tower team — Each player should go towards their plate following their initial dunk on phase 1. The plates…"
+  },
+  "63": {
+    "src": "./doc-images/doc-img-063.webp",
+    "width": 355,
+    "height": 357,
+    "section": "Tower team",
+    "alt": "Tower team — Each player should go towards their plate following their initial dunk on phase 1. The plates…"
+  },
+  "64": {
+    "src": "./doc-images/doc-img-064.webp",
+    "width": 800,
+    "height": 450,
+    "section": "Shooting “top” on the constant tower “on time” with Diastole",
+    "alt": "Shooting “top” on the constant tower “on time” with Diastole — Keep in mind that the 4th beat suspends you. So jump and shoot at the same ti"
+  },
+  "65": {
+    "src": "./doc-images/doc-img-065.webp",
+    "width": 166,
+    "height": 157,
+    "section": "Shooting “top” on the constant tower “on time” with Diastole",
+    "alt": "Shooting “top” on the constant tower “on time” with Diastole — Think of the timer as “3, 2, 1, shoot”. If you time it correctly, you'll see "
+  },
+  "66": {
+    "src": "./doc-images/doc-img-066.webp",
+    "width": 283,
+    "height": 218,
+    "section": "Shooting “top” on the constant tower “on time” with Diastole",
+    "alt": "Shooting “top” on the constant tower “on time” with Diastole — Think of the timer as “3, 2, 1, shoot”. If you time it correctly, you'll see "
+  },
+  "67": {
+    "src": "./doc-images/doc-img-067.webp",
+    "width": 800,
+    "height": 450,
+    "section": "Phase 3: damage",
+    "alt": "Phase 3: damage — From spawn (Cyclical plate) towards middle"
+  },
+  "68": {
+    "src": "./doc-images/doc-img-068.webp",
+    "width": 1280,
+    "height": 1247,
+    "section": "Koregos, fractured In Time",
+    "alt": "Koregos, fractured In Time — Banes if applicable"
+  },
+  "69": {
+    "src": "./doc-images/doc-img-069.webp",
+    "width": 429,
+    "height": 556,
+    "section": "All three branches Hourglass and middle canisters locations",
+    "alt": "All three branches Hourglass and middle canisters locations — Once the encounter begins you'll notice one of the branches will spawn a tempo"
+  },
+  "70": {
+    "src": "./doc-images/doc-img-070.webp",
+    "width": 1280,
+    "height": 724,
+    "section": "All three branches Hourglass and middle canisters locations",
+    "alt": "All three branches Hourglass and middle canisters locations — Once the encounter begins you'll notice one of the branches will spawn a tempo"
+  },
+  "71": {
+    "src": "./doc-images/doc-img-071.webp",
+    "width": 652,
+    "height": 329,
+    "section": "All three branches Hourglass and middle canisters locations",
+    "alt": "All three branches Hourglass and middle canisters locations — There will be a bar that appears on your buff section called “Wordline Stabili"
+  },
+  "72": {
+    "src": "./doc-images/doc-img-072.webp",
+    "width": 169,
+    "height": 59,
+    "section": "All three branches Hourglass and middle canisters locations",
+    "alt": "All three branches Hourglass and middle canisters locations — Once the encounter begins you'll notice one of the branches will spawn a tempo"
+  },
+  "73": {
+    "src": "./doc-images/doc-img-073.webp",
+    "width": 660,
+    "height": 594,
+    "section": "All three branches Hourglass and middle canisters locations",
+    "alt": "All three branches Hourglass and middle canisters locations — VERY IMPORTANT: If you are assigned to collect a box, ONLY GRAB ONE. if you ar"
+  },
+  "74": {
+    "src": "./doc-images/doc-img-074.webp",
+    "width": 800,
+    "height": 451,
+    "section": "All three branches Hourglass and middle canisters locations",
+    "alt": "All three branches Hourglass and middle canisters locations — Kronk and Wookie get banished with the wrong door opening, meaning they collec"
+  },
+  "75": {
+    "src": "./doc-images/doc-img-075.webp",
+    "width": 516,
+    "height": 142,
+    "section": "All three branches Hourglass and middle canisters locations",
+    "alt": "All three branches Hourglass and middle canisters locations — If the door with the locus opens: Head into the room, this will clear your ban"
+  },
+  "76": {
+    "src": "./doc-images/doc-img-076.webp",
+    "width": 800,
+    "height": 450,
+    "section": "All three branches Hourglass and middle canisters locations",
+    "alt": "All three branches Hourglass and middle canisters locations — If the door with the locus opens: Head into the room, this will clear your ban"
+  },
+  "77": {
+    "src": "./doc-images/doc-img-077.webp",
+    "width": 1034,
+    "height": 764,
+    "section": "Inside team (Agraios):",
+    "alt": "Inside team (Agraios) — The inside team will be sent to a room with the hobgoblin and need to avoid its variable…"
+  },
+  "78": {
+    "src": "./doc-images/doc-img-078.webp",
+    "width": 800,
+    "height": 450,
+    "section": "Inside team (Agraios):",
+    "alt": "Inside team (Agraios) — Inside the room, once all banishments have been cleared an imp swarm called “harbinger of…"
+  },
+  "79": {
+    "src": "./doc-images/doc-img-079.webp",
+    "width": 356,
+    "height": 144,
+    "section": "Inside team (Agraios):",
+    "alt": "Inside team (Agraios) — Once destroyed, you'll see a new buff appear called “bound to wordline” along with the…"
+  },
+  "80": {
+    "src": "./doc-images/doc-img-080.webp",
+    "width": 1280,
+    "height": 745,
+    "section": "Inside team (Agraios):",
+    "alt": "Inside team (Agraios) — All 3 canisters"
+  },
+  "81": {
+    "src": "./doc-images/doc-img-081.webp",
+    "width": 800,
+    "height": 450,
+    "section": "Outside Team",
+    "alt": "Outside Team — Going through with the wrong color will kill you. Depositing all 4 will fill up the hourglass…"
+  },
+  "82": {
+    "src": "./doc-images/doc-img-082.webp",
+    "width": 800,
+    "height": 450,
+    "section": "Shooting “Right, Left, Middle”",
+    "alt": "Shooting “Right, Left, Middle” — If done correctly you'll break all 3 eyes and get the “Undoing of Agraios”buff, allowing you…"
+  },
+  "83": {
+    "src": "./doc-images/doc-img-083.webp",
+    "width": 446,
+    "height": 436,
+    "section": "Shooting “Right, Left, Middle”",
+    "alt": "Shooting “Right, Left, Middle” diagram"
+  },
+  "84": {
+    "src": "./doc-images/doc-img-084.webp",
+    "width": 275,
+    "height": 46,
+    "section": "Shooting “Right, Left, Middle”",
+    "alt": "Shooting “Right, Left, Middle” — If done correctly you'll break all 3 eyes and get the “Undoing of Agraios”buff, allowing you…"
+  },
+  "85": {
+    "src": "./doc-images/doc-img-085.webp",
+    "width": 800,
+    "height": 368,
+    "section": "Damage",
+    "alt": "Damage — You have until the wordline stability bar runs out before you get pulled back to the beginning…"
+  },
+  "86": {
+    "src": "./doc-images/doc-img-086.webp",
+    "width": 800,
+    "height": 450,
+    "section": "Player with buff: stands in light, calls which are blue / good.",
+    "alt": "Player with buff: stands in light, calls which are blue / good — Once the correct box has been collected, all rings will turn blue and the p"
+  },
+  "87": {
+    "src": "./doc-images/doc-img-087.webp",
+    "width": 1280,
+    "height": 440,
+    "section": "Undoing of Iatros",
+    "alt": "Undoing of Iatros — Looking towards the white chronon canister; you may see three plates on the outside of the…"
+  },
+  "88": {
+    "src": "./doc-images/doc-img-088.webp",
+    "width": 800,
+    "height": 450,
+    "section": "Inside Team (Iatros)",
+    "alt": "Inside Team (Iatros) — Once all 3 sets of boxes are done, you are free to kill Iatros and exit the arena back into…"
+  },
+  "89": {
+    "src": "./doc-images/doc-img-089.webp",
+    "width": 800,
+    "height": 450,
+    "section": "Damage",
+    "alt": "Damage — Note: Failing to break these extend crystals will cause “Enraged” to appear, and immediately…"
+  },
+  "90": {
+    "src": "./doc-images/doc-img-090.webp",
+    "width": 800,
+    "height": 450,
+    "section": "Damage",
+    "alt": "Damage — Starting long range damage phase"
+  },
+  "91": {
+    "src": "./doc-images/doc-img-091.webp",
+    "width": 800,
+    "height": 450,
+    "section": "Notes: This will be back to close range damage.",
+    "alt": "Notes: This will be back to close range damage — This door is very buggy and can cause players to be thrown across the map upon entering. Ma"
+  },
+  "92": {
+    "src": "./doc-images/doc-img-092.webp",
+    "width": 800,
+    "height": 450,
+    "section": "Notes: This will be back to close range damage.",
+    "alt": "Notes: This will be back to close range damage — Here you can either give yourselves an order 1 through 6, or go full chaos. There is no…"
+  },
+  "93": {
+    "src": "./doc-images/doc-img-093.webp",
+    "width": 800,
+    "height": 450,
+    "section": "Notes: This will be back to close range damage.",
+    "alt": "Notes: This will be back to close range damage — Once on the boss, three players will get temporality buffs at random, and will need to open"
+  },
+  "94": {
+    "src": "./doc-images/doc-img-094.webp",
+    "width": 800,
+    "height": 450,
+    "section": "Notes: This will be back to close range damage.",
+    "alt": "Notes: This will be back to close range damage — Once you kill the boss, jump down and run towards the bottom of the hill. If you see…"
+  }
+}

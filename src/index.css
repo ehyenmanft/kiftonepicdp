@@ -1,0 +1,114 @@
+@import "tailwindcss";
+
+:root {
+  --bg-canvas: #0B0A0C;
+  --bg-surface: #131115;
+  --bg-card: #1A171C;
+  --bg-card-hover: #211D24;
+  --border-subtle: rgba(217, 174, 98, 0.16);
+  --border-strong: rgba(217, 174, 98, 0.38);
+  --text-primary: #F3EDE2;
+  --text-secondary: #B2A796;
+  --text-muted: #7E7467;
+  --accent-brass: #D9AE62;
+  --accent-brass-bright: #F0CF8E;
+  --chronon-red: #E04F44;
+  --chronon-blue: #4C8DF6;
+  --chronon-white: #EAEFF7;
+  --locus-green: #47D18C;
+  --font-display: 'Space Grotesk', system-ui, -apple-system, sans-serif;
+  --font-sans: 'Inter', system-ui, -apple-system, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+}
+
+html {
+  background-color: var(--bg-canvas);
+  color: var(--text-primary);
+  font-family: var(--font-sans);
+  scroll-padding-top: 84px;
+}
+
+body {
+  background-color: var(--bg-canvas);
+  color: var(--text-primary);
+  overflow-x: hidden;
+  min-height: 100vh;
+}
+
+/* Subtle tactical grid backdrop texture */
+.bg-vex-grid {
+  background-image:
+    linear-gradient(to right, rgba(217, 174, 98, 0.04) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(217, 174, 98, 0.04) 1px, transparent 1px);
+  background-size: 48px 48px;
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-mono-tech {
+  font-family: var(--font-mono);
+}
+
+/* Custom subtle scrollbars */
+::-webkit-scrollbar {
+  width: 9px;
+  height: 9px;
+}
+::-webkit-scrollbar-track {
+  background: #0B0A0C;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(217, 174, 98, 0.25);
+  border-radius: 999px;
+  border: 2px solid #0B0A0C;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(217, 174, 98, 0.45);
+}
+
+/* Focus ring */
+:focus-visible {
+  outline: 2px solid var(--accent-brass);
+  outline-offset: 2px;
+}
+
+@keyframes pulse-beat {
+  0%, 100% {
+    transform: scale(1);
+    box-shadow: 0 0 0 0 rgba(71, 209, 140, 0.4);
+  }
+  50% {
+    transform: scale(1.06);
+    box-shadow: 0 0 22px 2px rgba(71, 209, 140, 0.55);
+  }
+}
+
+@keyframes fade-in-up {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-in-up {
+  animation: fade-in-up 0.35s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+.animate-beat-hit {
+  animation: pulse-beat 0.65s ease-in-out infinite;
+}
+
+/* Hide scrollbars on horizontal tab strips */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
